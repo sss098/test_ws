@@ -1,0 +1,3 @@
+[console_scripts]
+hand_bridge_node = inspire_bridge.hand_bridge:main
+

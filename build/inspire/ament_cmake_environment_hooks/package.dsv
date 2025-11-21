@@ -1,0 +1,4 @@
+source;share/inspire/local_setup.bash
+source;share/inspire/local_setup.dsv
+source;share/inspire/local_setup.sh
+source;share/inspire/local_setup.zsh

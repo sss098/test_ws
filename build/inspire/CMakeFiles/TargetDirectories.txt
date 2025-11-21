@@ -1,0 +1,10 @@
+/home/s/test_ws/build/inspire/CMakeFiles/uninstall.dir
+/home/s/test_ws/build/inspire/CMakeFiles/inspire_uninstall.dir
+/home/s/test_ws/build/inspire/CMakeFiles/hand.dir
+/home/s/test_ws/build/inspire/CMakeFiles/test.dir
+/home/s/test_ws/build/inspire/CMakeFiles/edit_cache.dir
+/home/s/test_ws/build/inspire/CMakeFiles/rebuild_cache.dir
+/home/s/test_ws/build/inspire/CMakeFiles/list_install_components.dir
+/home/s/test_ws/build/inspire/CMakeFiles/install.dir
+/home/s/test_ws/build/inspire/CMakeFiles/install/local.dir
+/home/s/test_ws/build/inspire/CMakeFiles/install/strip.dir

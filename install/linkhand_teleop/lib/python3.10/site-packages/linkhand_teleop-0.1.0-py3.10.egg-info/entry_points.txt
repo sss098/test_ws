@@ -1,0 +1,4 @@
+[console_scripts]
+arm_control_node = linkhand_teleop.arm_control:main
+hand_control_node = linkhand_teleop.hand_control:main
+

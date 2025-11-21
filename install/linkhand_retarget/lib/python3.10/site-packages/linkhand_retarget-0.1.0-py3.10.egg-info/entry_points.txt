@@ -1,0 +1,3 @@
+[console_scripts]
+handretarget_node = linkhand_retarget.handretarget:main
+

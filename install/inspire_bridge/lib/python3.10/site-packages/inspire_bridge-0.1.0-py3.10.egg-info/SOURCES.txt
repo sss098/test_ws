@@ -1,0 +1,12 @@
+package.xml
+setup.py
+../../build/inspire_bridge/inspire_bridge.egg-info/PKG-INFO
+../../build/inspire_bridge/inspire_bridge.egg-info/SOURCES.txt
+../../build/inspire_bridge/inspire_bridge.egg-info/dependency_links.txt
+../../build/inspire_bridge/inspire_bridge.egg-info/entry_points.txt
+../../build/inspire_bridge/inspire_bridge.egg-info/not-zip-safe
+../../build/inspire_bridge/inspire_bridge.egg-info/requires.txt
+../../build/inspire_bridge/inspire_bridge.egg-info/top_level.txt
+inspire_bridge/__init__.py
+inspire_bridge/hand_bridge.py
+resource/inspire_bridge
