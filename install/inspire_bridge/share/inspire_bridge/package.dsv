@@ -4,3 +4,6 @@ source;share/inspire_bridge/hook/pythonpath.sh
 source;share/inspire_bridge/hook/ament_prefix_path.ps1
 source;share/inspire_bridge/hook/ament_prefix_path.dsv
 source;share/inspire_bridge/hook/ament_prefix_path.sh
+source;../../build/inspire_bridge/share/inspire_bridge/hook/pythonpath_develop.ps1
+source;../../build/inspire_bridge/share/inspire_bridge/hook/pythonpath_develop.dsv
+source;../../build/inspire_bridge/share/inspire_bridge/hook/pythonpath_develop.sh

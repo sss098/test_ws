@@ -1,0 +1,219 @@
+[27.055s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install']
+[27.055s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=20, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x74ef17c29000>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x74ef17c28b50>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x74ef17c28b50>>, mixin_verb=('build',))
+[65.415s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[65.415s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[65.416s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[65.416s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[65.416s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[65.416s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[65.416s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/s/test_ws'
+[65.416s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[65.416s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[65.416s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[65.416s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[65.416s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[65.416s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[65.416s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[65.416s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[65.416s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[66.506s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[66.506s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[66.506s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[66.506s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[66.506s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[66.506s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[66.506s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[66.506s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[66.506s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[66.506s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[66.506s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[66.506s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[66.506s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[66.506s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[66.506s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[66.506s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[66.506s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[66.506s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[66.506s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[66.506s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[66.506s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[66.507s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[66.507s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[66.507s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[66.507s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[66.507s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[66.507s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[66.507s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[66.507s] Level 1:colcon.colcon_core.package_identification:_identify(src/hand_node) by extensions ['ignore', 'ignore_ament_install']
+[66.507s] Level 1:colcon.colcon_core.package_identification:_identify(src/hand_node) by extension 'ignore'
+[66.507s] Level 1:colcon.colcon_core.package_identification:_identify(src/hand_node) by extension 'ignore_ament_install'
+[66.507s] Level 1:colcon.colcon_core.package_identification:_identify(src/hand_node) by extensions ['colcon_pkg']
+[66.507s] Level 1:colcon.colcon_core.package_identification:_identify(src/hand_node) by extension 'colcon_pkg'
+[66.507s] Level 1:colcon.colcon_core.package_identification:_identify(src/hand_node) by extensions ['colcon_meta']
+[66.507s] Level 1:colcon.colcon_core.package_identification:_identify(src/hand_node) by extension 'colcon_meta'
+[66.507s] Level 1:colcon.colcon_core.package_identification:_identify(src/hand_node) by extensions ['ros']
+[66.507s] Level 1:colcon.colcon_core.package_identification:_identify(src/hand_node) by extension 'ros'
+[66.809s] DEBUG:colcon.colcon_core.package_identification:Package 'src/hand_node' with type 'ros.ament_cmake' and name 'inspire'
+[66.810s] Level 1:colcon.colcon_core.package_identification:_identify(src/inspire_bridge) by extensions ['ignore', 'ignore_ament_install']
+[66.810s] Level 1:colcon.colcon_core.package_identification:_identify(src/inspire_bridge) by extension 'ignore'
+[66.810s] Level 1:colcon.colcon_core.package_identification:_identify(src/inspire_bridge) by extension 'ignore_ament_install'
+[66.810s] Level 1:colcon.colcon_core.package_identification:_identify(src/inspire_bridge) by extensions ['colcon_pkg']
+[66.810s] Level 1:colcon.colcon_core.package_identification:_identify(src/inspire_bridge) by extension 'colcon_pkg'
+[66.810s] Level 1:colcon.colcon_core.package_identification:_identify(src/inspire_bridge) by extensions ['colcon_meta']
+[66.810s] Level 1:colcon.colcon_core.package_identification:_identify(src/inspire_bridge) by extension 'colcon_meta'
+[66.810s] Level 1:colcon.colcon_core.package_identification:_identify(src/inspire_bridge) by extensions ['ros']
+[66.810s] Level 1:colcon.colcon_core.package_identification:_identify(src/inspire_bridge) by extension 'ros'
+[66.997s] DEBUG:colcon.colcon_core.package_identification:Package 'src/inspire_bridge' with type 'ros.ament_python' and name 'inspire_bridge'
+[67.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/inspire_interfaces) by extensions ['ignore', 'ignore_ament_install']
+[67.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/inspire_interfaces) by extension 'ignore'
+[67.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/inspire_interfaces) by extension 'ignore_ament_install'
+[67.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/inspire_interfaces) by extensions ['colcon_pkg']
+[67.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/inspire_interfaces) by extension 'colcon_pkg'
+[67.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/inspire_interfaces) by extensions ['colcon_meta']
+[67.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/inspire_interfaces) by extension 'colcon_meta'
+[67.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/inspire_interfaces) by extensions ['ros']
+[67.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/inspire_interfaces) by extension 'ros'
+[67.299s] DEBUG:colcon.colcon_core.package_identification:Package 'src/inspire_interfaces' with type 'ros.ament_cmake' and name 'inspire_interfaces'
+[67.299s] Level 1:colcon.colcon_core.package_identification:_identify(src/linkhand_retarget) by extensions ['ignore', 'ignore_ament_install']
+[67.299s] Level 1:colcon.colcon_core.package_identification:_identify(src/linkhand_retarget) by extension 'ignore'
+[67.299s] Level 1:colcon.colcon_core.package_identification:_identify(src/linkhand_retarget) by extension 'ignore_ament_install'
+[67.299s] Level 1:colcon.colcon_core.package_identification:_identify(src/linkhand_retarget) by extensions ['colcon_pkg']
+[67.299s] Level 1:colcon.colcon_core.package_identification:_identify(src/linkhand_retarget) by extension 'colcon_pkg'
+[67.299s] Level 1:colcon.colcon_core.package_identification:_identify(src/linkhand_retarget) by extensions ['colcon_meta']
+[67.299s] Level 1:colcon.colcon_core.package_identification:_identify(src/linkhand_retarget) by extension 'colcon_meta'
+[67.299s] Level 1:colcon.colcon_core.package_identification:_identify(src/linkhand_retarget) by extensions ['ros']
+[67.299s] Level 1:colcon.colcon_core.package_identification:_identify(src/linkhand_retarget) by extension 'ros'
+[67.535s] DEBUG:colcon.colcon_core.package_identification:Package 'src/linkhand_retarget' with type 'ros.ament_python' and name 'linkhand_retarget'
+[67.535s] Level 1:colcon.colcon_core.package_identification:_identify(src/linkhand_teleop) by extensions ['ignore', 'ignore_ament_install']
+[67.535s] Level 1:colcon.colcon_core.package_identification:_identify(src/linkhand_teleop) by extension 'ignore'
+[67.535s] Level 1:colcon.colcon_core.package_identification:_identify(src/linkhand_teleop) by extension 'ignore_ament_install'
+[67.535s] Level 1:colcon.colcon_core.package_identification:_identify(src/linkhand_teleop) by extensions ['colcon_pkg']
+[67.535s] Level 1:colcon.colcon_core.package_identification:_identify(src/linkhand_teleop) by extension 'colcon_pkg'
+[67.535s] Level 1:colcon.colcon_core.package_identification:_identify(src/linkhand_teleop) by extensions ['colcon_meta']
+[67.535s] Level 1:colcon.colcon_core.package_identification:_identify(src/linkhand_teleop) by extension 'colcon_meta'
+[67.535s] Level 1:colcon.colcon_core.package_identification:_identify(src/linkhand_teleop) by extensions ['ros']
+[67.535s] Level 1:colcon.colcon_core.package_identification:_identify(src/linkhand_teleop) by extension 'ros'
+[67.606s] DEBUG:colcon.colcon_core.package_identification:Package 'src/linkhand_teleop' with type 'ros.ament_python' and name 'linkhand_teleop'
+[67.606s] Level 1:colcon.colcon_core.package_identification:_identify(third_party) by extensions ['ignore', 'ignore_ament_install']
+[67.606s] Level 1:colcon.colcon_core.package_identification:_identify(third_party) by extension 'ignore'
+[67.607s] Level 1:colcon.colcon_core.package_identification:_identify(third_party) by extension 'ignore_ament_install'
+[67.607s] Level 1:colcon.colcon_core.package_identification:_identify(third_party) by extensions ['colcon_pkg']
+[67.607s] Level 1:colcon.colcon_core.package_identification:_identify(third_party) by extension 'colcon_pkg'
+[67.607s] Level 1:colcon.colcon_core.package_identification:_identify(third_party) by extensions ['colcon_meta']
+[67.607s] Level 1:colcon.colcon_core.package_identification:_identify(third_party) by extension 'colcon_meta'
+[67.607s] Level 1:colcon.colcon_core.package_identification:_identify(third_party) by extensions ['ros']
+[67.607s] Level 1:colcon.colcon_core.package_identification:_identify(third_party) by extension 'ros'
+[67.607s] Level 1:colcon.colcon_core.package_identification:_identify(third_party) by extensions ['cmake', 'python']
+[67.607s] Level 1:colcon.colcon_core.package_identification:_identify(third_party) by extension 'cmake'
+[67.607s] Level 1:colcon.colcon_core.package_identification:_identify(third_party) by extension 'python'
+[67.607s] Level 1:colcon.colcon_core.package_identification:_identify(third_party) by extensions ['python_setup_py']
+[67.607s] Level 1:colcon.colcon_core.package_identification:_identify(third_party) by extension 'python_setup_py'
+[67.607s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[67.607s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[67.607s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[67.607s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[67.607s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[74.704s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[74.704s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[76.553s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 70 installed packages in /home/s/moveit2_ws/install
+[76.554s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 399 installed packages in /opt/ros/humble
+[76.581s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[92.156s] Level 5:colcon.colcon_core.verb:set package 'inspire_interfaces' build argument 'cmake_args' from command line to 'None'
+[92.156s] Level 5:colcon.colcon_core.verb:set package 'inspire_interfaces' build argument 'cmake_target' from command line to 'None'
+[92.156s] Level 5:colcon.colcon_core.verb:set package 'inspire_interfaces' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[92.156s] Level 5:colcon.colcon_core.verb:set package 'inspire_interfaces' build argument 'cmake_clean_cache' from command line to 'False'
+[92.156s] Level 5:colcon.colcon_core.verb:set package 'inspire_interfaces' build argument 'cmake_clean_first' from command line to 'False'
+[92.156s] Level 5:colcon.colcon_core.verb:set package 'inspire_interfaces' build argument 'cmake_force_configure' from command line to 'False'
+[92.156s] Level 5:colcon.colcon_core.verb:set package 'inspire_interfaces' build argument 'ament_cmake_args' from command line to 'None'
+[92.156s] Level 5:colcon.colcon_core.verb:set package 'inspire_interfaces' build argument 'catkin_cmake_args' from command line to 'None'
+[92.156s] Level 5:colcon.colcon_core.verb:set package 'inspire_interfaces' build argument 'catkin_skip_building_tests' from command line to 'False'
+[92.156s] DEBUG:colcon.colcon_core.verb:Building package 'inspire_interfaces' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/s/test_ws/build/inspire_interfaces', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/s/test_ws/install/inspire_interfaces', 'merge_install': False, 'path': '/home/s/test_ws/src/inspire_interfaces', 'symlink_install': True, 'test_result_base': None}
+[92.156s] Level 5:colcon.colcon_core.verb:set package 'linkhand_retarget' build argument 'cmake_args' from command line to 'None'
+[92.156s] Level 5:colcon.colcon_core.verb:set package 'linkhand_retarget' build argument 'cmake_target' from command line to 'None'
+[92.156s] Level 5:colcon.colcon_core.verb:set package 'linkhand_retarget' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[92.156s] Level 5:colcon.colcon_core.verb:set package 'linkhand_retarget' build argument 'cmake_clean_cache' from command line to 'False'
+[92.156s] Level 5:colcon.colcon_core.verb:set package 'linkhand_retarget' build argument 'cmake_clean_first' from command line to 'False'
+[92.156s] Level 5:colcon.colcon_core.verb:set package 'linkhand_retarget' build argument 'cmake_force_configure' from command line to 'False'
+[92.156s] Level 5:colcon.colcon_core.verb:set package 'linkhand_retarget' build argument 'ament_cmake_args' from command line to 'None'
+[92.156s] Level 5:colcon.colcon_core.verb:set package 'linkhand_retarget' build argument 'catkin_cmake_args' from command line to 'None'
+[92.156s] Level 5:colcon.colcon_core.verb:set package 'linkhand_retarget' build argument 'catkin_skip_building_tests' from command line to 'False'
+[92.156s] DEBUG:colcon.colcon_core.verb:Building package 'linkhand_retarget' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/s/test_ws/build/linkhand_retarget', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/s/test_ws/install/linkhand_retarget', 'merge_install': False, 'path': '/home/s/test_ws/src/linkhand_retarget', 'symlink_install': True, 'test_result_base': None}
+[92.157s] Level 5:colcon.colcon_core.verb:set package 'linkhand_teleop' build argument 'cmake_args' from command line to 'None'
+[92.157s] Level 5:colcon.colcon_core.verb:set package 'linkhand_teleop' build argument 'cmake_target' from command line to 'None'
+[92.157s] Level 5:colcon.colcon_core.verb:set package 'linkhand_teleop' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[92.157s] Level 5:colcon.colcon_core.verb:set package 'linkhand_teleop' build argument 'cmake_clean_cache' from command line to 'False'
+[92.157s] Level 5:colcon.colcon_core.verb:set package 'linkhand_teleop' build argument 'cmake_clean_first' from command line to 'False'
+[92.157s] Level 5:colcon.colcon_core.verb:set package 'linkhand_teleop' build argument 'cmake_force_configure' from command line to 'False'
+[92.157s] Level 5:colcon.colcon_core.verb:set package 'linkhand_teleop' build argument 'ament_cmake_args' from command line to 'None'
+[92.157s] Level 5:colcon.colcon_core.verb:set package 'linkhand_teleop' build argument 'catkin_cmake_args' from command line to 'None'
+[92.157s] Level 5:colcon.colcon_core.verb:set package 'linkhand_teleop' build argument 'catkin_skip_building_tests' from command line to 'False'
+[92.157s] DEBUG:colcon.colcon_core.verb:Building package 'linkhand_teleop' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/s/test_ws/build/linkhand_teleop', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/s/test_ws/install/linkhand_teleop', 'merge_install': False, 'path': '/home/s/test_ws/src/linkhand_teleop', 'symlink_install': True, 'test_result_base': None}
+[92.157s] Level 5:colcon.colcon_core.verb:set package 'inspire' build argument 'cmake_args' from command line to 'None'
+[92.157s] Level 5:colcon.colcon_core.verb:set package 'inspire' build argument 'cmake_target' from command line to 'None'
+[92.157s] Level 5:colcon.colcon_core.verb:set package 'inspire' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[92.157s] Level 5:colcon.colcon_core.verb:set package 'inspire' build argument 'cmake_clean_cache' from command line to 'False'
+[92.157s] Level 5:colcon.colcon_core.verb:set package 'inspire' build argument 'cmake_clean_first' from command line to 'False'
+[92.157s] Level 5:colcon.colcon_core.verb:set package 'inspire' build argument 'cmake_force_configure' from command line to 'False'
+[92.157s] Level 5:colcon.colcon_core.verb:set package 'inspire' build argument 'ament_cmake_args' from command line to 'None'
+[92.157s] Level 5:colcon.colcon_core.verb:set package 'inspire' build argument 'catkin_cmake_args' from command line to 'None'
+[92.157s] Level 5:colcon.colcon_core.verb:set package 'inspire' build argument 'catkin_skip_building_tests' from command line to 'False'
+[92.157s] DEBUG:colcon.colcon_core.verb:Building package 'inspire' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/s/test_ws/build/inspire', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/s/test_ws/install/inspire', 'merge_install': False, 'path': '/home/s/test_ws/src/hand_node', 'symlink_install': True, 'test_result_base': None}
+[92.157s] Level 5:colcon.colcon_core.verb:set package 'inspire_bridge' build argument 'cmake_args' from command line to 'None'
+[92.157s] Level 5:colcon.colcon_core.verb:set package 'inspire_bridge' build argument 'cmake_target' from command line to 'None'
+[92.157s] Level 5:colcon.colcon_core.verb:set package 'inspire_bridge' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[92.157s] Level 5:colcon.colcon_core.verb:set package 'inspire_bridge' build argument 'cmake_clean_cache' from command line to 'False'
+[92.157s] Level 5:colcon.colcon_core.verb:set package 'inspire_bridge' build argument 'cmake_clean_first' from command line to 'False'
+[92.157s] Level 5:colcon.colcon_core.verb:set package 'inspire_bridge' build argument 'cmake_force_configure' from command line to 'False'
+[92.157s] Level 5:colcon.colcon_core.verb:set package 'inspire_bridge' build argument 'ament_cmake_args' from command line to 'None'
+[92.157s] Level 5:colcon.colcon_core.verb:set package 'inspire_bridge' build argument 'catkin_cmake_args' from command line to 'None'
+[92.157s] Level 5:colcon.colcon_core.verb:set package 'inspire_bridge' build argument 'catkin_skip_building_tests' from command line to 'False'
+[92.157s] DEBUG:colcon.colcon_core.verb:Building package 'inspire_bridge' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/s/test_ws/build/inspire_bridge', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/s/test_ws/install/inspire_bridge', 'merge_install': False, 'path': '/home/s/test_ws/src/inspire_bridge', 'symlink_install': True, 'test_result_base': None}
+[92.157s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[92.158s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[92.158s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/s/test_ws/src/inspire_interfaces' with build type 'ament_cmake'
+[92.158s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/s/test_ws/src/inspire_interfaces'
+[93.786s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[93.786s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[93.786s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[93.920s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/s/test_ws/src/linkhand_retarget' with build type 'ament_python'
+[93.920s] Level 1:colcon.colcon_core.shell:create_environment_hook('linkhand_retarget', 'ament_prefix_path')
+[93.920s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/s/test_ws/install/linkhand_retarget/share/linkhand_retarget/hook/ament_prefix_path.ps1'
+[94.104s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/s/test_ws/install/linkhand_retarget/share/linkhand_retarget/hook/ament_prefix_path.dsv'
+[94.292s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/s/test_ws/install/linkhand_retarget/share/linkhand_retarget/hook/ament_prefix_path.sh'
+[94.320s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[94.320s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[94.486s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/s/test_ws/src/linkhand_teleop' with build type 'ament_python'
+[94.486s] Level 1:colcon.colcon_core.shell:create_environment_hook('linkhand_teleop', 'ament_prefix_path')
+[94.487s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/s/test_ws/install/linkhand_teleop/share/linkhand_teleop/hook/ament_prefix_path.ps1'
+[94.504s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/s/test_ws/install/linkhand_teleop/share/linkhand_teleop/hook/ament_prefix_path.dsv'
+[94.504s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/s/test_ws/install/linkhand_teleop/share/linkhand_teleop/hook/ament_prefix_path.sh'
+[94.505s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[94.505s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[95.131s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/s/test_ws/build/inspire_interfaces': CMAKE_PREFIX_PATH=/home/s/Qt/6.10.1/gcc_64/lib/cmake:/home/s/moveit2_ws/install/robotiq_hardware_tests:/home/s/moveit2_ws/install/robotiq_driver:/home/s/moveit2_ws/install/serial:/home/s/moveit2_ws/install/moveit2_tutorials:/home/s/moveit2_ws/install/moveit_visual_tools:/home/s/moveit2_ws/install/rviz_visual_tools:/home/s/moveit2_ws/install/moveit_task_constructor_demo:/home/s/moveit2_ws/install/moveit_task_constructor_visualization:/home/s/moveit2_ws/install/moveit_task_constructor_capabilities:/home/s/moveit2_ws/install/moveit_task_constructor_core:/home/s/moveit2_ws/install/moveit_configs_utils:/opt/ros/humble:/home/s/moveit2_ws/install/rviz_marker_tools:/home/s/moveit2_ws/install/kortex_bringup:/home/s/moveit2_ws/install/kinova_gen3_lite_moveit_config:/home/s/moveit2_ws/install/kinova_gen3_7dof_robotiq_2f_85_moveit_config:/home/s/moveit2_ws/install/kinova_gen3_6dof_robotiq_2f_85_moveit_config:/home/s/moveit2_ws/install/kortex_description:/home/s/moveit2_ws/install/robotiq_description:/home/s/moveit2_ws/install/robotiq_controllers:/home/s/moveit2_ws/install/pilz_industrial_motion_planner_testutils:/home/s/moveit2_ws/install/moveit_runtime:/home/s/moveit2_ws/install/moveit:/home/s/moveit2_ws/install/moveit_planners:/home/s/moveit2_ws/install/pilz_industrial_motion_planner:/home/s/moveit2_ws/install/moveit_task_constructor_msgs:/home/s/moveit2_ws/install/moveit_ros_control_interface:/home/s/moveit2_ws/install/moveit_plugins:/home/s/moveit2_ws/install/moveit_simple_controller_manager:/home/s/moveit2_ws/install/moveit_setup_assistant:/home/s/moveit2_ws/install/moveit_setup_srdf_plugins:/home/s/moveit2_ws/install/moveit_setup_core_plugins:/home/s/moveit2_ws/install/moveit_setup_controllers:/home/s/moveit2_ws/install/moveit_setup_app_plugins:/home/s/moveit2_ws/install/moveit_setup_framework:/home/s/moveit2_ws/install/moveit_servo:/home/s/moveit2_ws/install/moveit_ros_trajectory_cache:/home/s/moveit2_ws/install/moveit_ros:/home/s/moveit2_ws/install/moveit_ros_visualization:/home/s/moveit2_ws/install/moveit_py:/home/s/moveit2_ws/install/moveit_hybrid_planning:/home/s/moveit2_ws/install/moveit_ros_planning_interface:/home/s/moveit2_ws/install/moveit_ros_benchmarks:/home/s/moveit2_ws/install/moveit_ros_warehouse:/home/s/moveit2_ws/install/moveit_ros_robot_interaction:/home/s/moveit2_ws/install/moveit_ros_perception:/home/s/moveit2_ws/install/moveit_resources_prbt_pg70_support:/home/s/moveit2_ws/install/moveit_resources_prbt_moveit_config:/home/s/moveit2_ws/install/moveit_ros_move_group:/home/s/moveit2_ws/install/moveit_planners_ompl:/home/s/moveit2_ws/install/moveit_kinematics:/home/s/moveit2_ws/install/moveit_ros_planning:/home/s/moveit2_ws/install/moveit_ros_occupancy_map_monitor:/home/s/moveit2_ws/install/moveit_resources_prbt_support:/home/s/moveit2_ws/install/moveit_resources_prbt_ikfast_manipulator_plugin:/home/s/moveit2_ws/install/moveit_resources:/home/s/moveit2_ws/install/moveit_resources_pr2_description:/home/s/moveit2_ws/install/moveit_resources_panda_moveit_config:/home/s/moveit2_ws/install/dual_arm_panda_moveit_config:/home/s/moveit2_ws/install/moveit_resources_panda_description:/home/s/moveit2_ws/install/moveit_resources_fanuc_moveit_config:/home/s/moveit2_ws/install/moveit_resources_fanuc_description:/home/s/moveit2_ws/install/moveit_planners_stomp:/home/s/moveit2_ws/install/moveit_planners_chomp:/home/s/moveit2_ws/install/chomp_motion_planner:/home/s/moveit2_ws/install/moveit_core:/home/s/moveit2_ws/install/moveit_msgs:/home/s/moveit2_ws/install/moveit_common:/home/s/moveit2_ws/install/kortex_driver:/home/s/moveit2_ws/install/kortex_api /usr/bin/cmake --build /home/s/test_ws/build/inspire_interfaces -- -j20 -l20
+[96.549s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/s/test_ws/src/linkhand_retarget'
+[96.549s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[96.549s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[97.007s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/s/test_ws/src/linkhand_teleop'
+[97.007s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[97.007s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[115.350s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete was interrupted
+[115.350s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete again
+[115.806s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/s/test_ws/build/inspire_interfaces' returned '-2': CMAKE_PREFIX_PATH=/home/s/Qt/6.10.1/gcc_64/lib/cmake:/home/s/moveit2_ws/install/robotiq_hardware_tests:/home/s/moveit2_ws/install/robotiq_driver:/home/s/moveit2_ws/install/serial:/home/s/moveit2_ws/install/moveit2_tutorials:/home/s/moveit2_ws/install/moveit_visual_tools:/home/s/moveit2_ws/install/rviz_visual_tools:/home/s/moveit2_ws/install/moveit_task_constructor_demo:/home/s/moveit2_ws/install/moveit_task_constructor_visualization:/home/s/moveit2_ws/install/moveit_task_constructor_capabilities:/home/s/moveit2_ws/install/moveit_task_constructor_core:/home/s/moveit2_ws/install/moveit_configs_utils:/opt/ros/humble:/home/s/moveit2_ws/install/rviz_marker_tools:/home/s/moveit2_ws/install/kortex_bringup:/home/s/moveit2_ws/install/kinova_gen3_lite_moveit_config:/home/s/moveit2_ws/install/kinova_gen3_7dof_robotiq_2f_85_moveit_config:/home/s/moveit2_ws/install/kinova_gen3_6dof_robotiq_2f_85_moveit_config:/home/s/moveit2_ws/install/kortex_description:/home/s/moveit2_ws/install/robotiq_description:/home/s/moveit2_ws/install/robotiq_controllers:/home/s/moveit2_ws/install/pilz_industrial_motion_planner_testutils:/home/s/moveit2_ws/install/moveit_runtime:/home/s/moveit2_ws/install/moveit:/home/s/moveit2_ws/install/moveit_planners:/home/s/moveit2_ws/install/pilz_industrial_motion_planner:/home/s/moveit2_ws/install/moveit_task_constructor_msgs:/home/s/moveit2_ws/install/moveit_ros_control_interface:/home/s/moveit2_ws/install/moveit_plugins:/home/s/moveit2_ws/install/moveit_simple_controller_manager:/home/s/moveit2_ws/install/moveit_setup_assistant:/home/s/moveit2_ws/install/moveit_setup_srdf_plugins:/home/s/moveit2_ws/install/moveit_setup_core_plugins:/home/s/moveit2_ws/install/moveit_setup_controllers:/home/s/moveit2_ws/install/moveit_setup_app_plugins:/home/s/moveit2_ws/install/moveit_setup_framework:/home/s/moveit2_ws/install/moveit_servo:/home/s/moveit2_ws/install/moveit_ros_trajectory_cache:/home/s/moveit2_ws/install/moveit_ros:/home/s/moveit2_ws/install/moveit_ros_visualization:/home/s/moveit2_ws/install/moveit_py:/home/s/moveit2_ws/install/moveit_hybrid_planning:/home/s/moveit2_ws/install/moveit_ros_planning_interface:/home/s/moveit2_ws/install/moveit_ros_benchmarks:/home/s/moveit2_ws/install/moveit_ros_warehouse:/home/s/moveit2_ws/install/moveit_ros_robot_interaction:/home/s/moveit2_ws/install/moveit_ros_perception:/home/s/moveit2_ws/install/moveit_resources_prbt_pg70_support:/home/s/moveit2_ws/install/moveit_resources_prbt_moveit_config:/home/s/moveit2_ws/install/moveit_ros_move_group:/home/s/moveit2_ws/install/moveit_planners_ompl:/home/s/moveit2_ws/install/moveit_kinematics:/home/s/moveit2_ws/install/moveit_ros_planning:/home/s/moveit2_ws/install/moveit_ros_occupancy_map_monitor:/home/s/moveit2_ws/install/moveit_resources_prbt_support:/home/s/moveit2_ws/install/moveit_resources_prbt_ikfast_manipulator_plugin:/home/s/moveit2_ws/install/moveit_resources:/home/s/moveit2_ws/install/moveit_resources_pr2_description:/home/s/moveit2_ws/install/moveit_resources_panda_moveit_config:/home/s/moveit2_ws/install/dual_arm_panda_moveit_config:/home/s/moveit2_ws/install/moveit_resources_panda_description:/home/s/moveit2_ws/install/moveit_resources_fanuc_moveit_config:/home/s/moveit2_ws/install/moveit_resources_fanuc_description:/home/s/moveit2_ws/install/moveit_planners_stomp:/home/s/moveit2_ws/install/moveit_planners_chomp:/home/s/moveit2_ws/install/chomp_motion_planner:/home/s/moveit2_ws/install/moveit_core:/home/s/moveit2_ws/install/moveit_msgs:/home/s/moveit2_ws/install/moveit_common:/home/s/moveit2_ws/install/kortex_driver:/home/s/moveit2_ws/install/kortex_api /usr/bin/cmake --build /home/s/test_ws/build/inspire_interfaces -- -j20 -l20
+[116.048s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(inspire_interfaces)
+[119.083s] Level 1:colcon.colcon_core.environment:checking '/home/s/test_ws/install/inspire_interfaces' for CMake module files
+[119.084s] Level 1:colcon.colcon_core.environment:checking '/home/s/test_ws/install/inspire_interfaces' for CMake config files
+[119.085s] Level 1:colcon.colcon_core.shell:create_environment_hook('inspire_interfaces', 'cmake_prefix_path')
+[119.085s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/s/test_ws/install/inspire_interfaces/share/inspire_interfaces/hook/cmake_prefix_path.ps1'
+[119.240s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/s/test_ws/install/inspire_interfaces/share/inspire_interfaces/hook/cmake_prefix_path.dsv'
+[119.381s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/s/test_ws/install/inspire_interfaces/share/inspire_interfaces/hook/cmake_prefix_path.sh'
+[119.382s] Level 1:colcon.colcon_core.environment:checking '/home/s/test_ws/install/inspire_interfaces/lib'
+[119.382s] Level 1:colcon.colcon_core.shell:create_environment_hook('inspire_interfaces', 'ld_library_path_lib')
+[119.382s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/s/test_ws/install/inspire_interfaces/share/inspire_interfaces/hook/ld_library_path_lib.ps1'
+[119.383s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/s/test_ws/install/inspire_interfaces/share/inspire_interfaces/hook/ld_library_path_lib.dsv'
+[119.383s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/s/test_ws/install/inspire_interfaces/share/inspire_interfaces/hook/ld_library_path_lib.sh'
+[119.383s] Level 1:colcon.colcon_core.environment:checking '/home/s/test_ws/install/inspire_interfaces/bin'
+[119.383s] Level 1:colcon.colcon_core.environment:checking '/home/s/test_ws/install/inspire_interfaces/lib/pkgconfig/inspire_interfaces.pc'
+[119.383s] Level 1:colcon.colcon_core.environment:checking '/home/s/test_ws/install/inspire_interfaces/lib/python3.10/site-packages'
+[119.383s] Level 1:colcon.colcon_core.environment:checking '/home/s/test_ws/install/inspire_interfaces/bin'
+[119.384s] INFO:colcon.colcon_core.shell:Creating package script '/home/s/test_ws/install/inspire_interfaces/share/inspire_interfaces/package.ps1'
+[119.628s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/s/test_ws/install/inspire_interfaces/share/inspire_interfaces/package.dsv'

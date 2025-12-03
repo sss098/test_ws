@@ -1,0 +1,24 @@
+[0.435s] Invoking command in '/home/s/test_ws/build/inspire_bridge': AMENT_PREFIX_PATH=/home/s/test_ws/install/inspire_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/s/test_ws/install/inspire_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/s/test_ws/install/inspire_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/s/test_ws/build/inspire_bridge/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/s/test_ws/install/inspire_bridge/lib/python3.10/site-packages:/home/s/test_ws/install/inspire_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/s/test_ws/build/inspire_bridge/build --no-deps symlink_data
+[0.585s] running develop
+[0.683s] running egg_info
+[0.683s] creating inspire_bridge.egg-info
+[0.683s] writing inspire_bridge.egg-info/PKG-INFO
+[0.683s] writing dependency_links to inspire_bridge.egg-info/dependency_links.txt
+[0.683s] writing entry points to inspire_bridge.egg-info/entry_points.txt
+[0.683s] writing requirements to inspire_bridge.egg-info/requires.txt
+[0.683s] writing top-level names to inspire_bridge.egg-info/top_level.txt
+[0.683s] writing manifest file 'inspire_bridge.egg-info/SOURCES.txt'
+[0.684s] reading manifest file 'inspire_bridge.egg-info/SOURCES.txt'
+[0.685s] writing manifest file 'inspire_bridge.egg-info/SOURCES.txt'
+[0.685s] running build_ext
+[0.685s] Creating /home/s/test_ws/install/inspire_bridge/lib/python3.10/site-packages/inspire-bridge.egg-link (link to .)
+[0.686s] Installing hand_bridge_node script to /home/s/test_ws/install/inspire_bridge/lib/inspire_bridge
+[0.686s] 
+[0.686s] Installed /home/s/test_ws/build/inspire_bridge
+[0.686s] running symlink_data
+[0.686s] creating /home/s/test_ws/install/inspire_bridge/share/ament_index
+[0.686s] creating /home/s/test_ws/install/inspire_bridge/share/ament_index/resource_index
+[0.686s] creating /home/s/test_ws/install/inspire_bridge/share/ament_index/resource_index/packages
+[0.686s] symbolically linking /home/s/test_ws/build/inspire_bridge/resource/inspire_bridge -> /home/s/test_ws/install/inspire_bridge/share/ament_index/resource_index/packages
+[0.686s] symbolically linking /home/s/test_ws/build/inspire_bridge/package.xml -> /home/s/test_ws/install/inspire_bridge/share/inspire_bridge
+[0.703s] Invoked command in '/home/s/test_ws/build/inspire_bridge' returned '0': AMENT_PREFIX_PATH=/home/s/test_ws/install/inspire_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/s/test_ws/install/inspire_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/s/test_ws/install/inspire_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/s/test_ws/build/inspire_bridge/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/s/test_ws/install/inspire_bridge/lib/python3.10/site-packages:/home/s/test_ws/install/inspire_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/s/test_ws/build/inspire_bridge/build --no-deps symlink_data

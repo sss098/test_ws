@@ -1,0 +1,19 @@
+[100%] Built target hand
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /home/s/test_ws/install/inspire/lib/inspire/hand
+-- Up-to-date symlink: /home/s/test_ws/install/inspire/share/ament_index/resource_index/package_run_dependencies/inspire
+-- Up-to-date symlink: /home/s/test_ws/install/inspire/share/ament_index/resource_index/parent_prefix_path/inspire
+-- Up-to-date symlink: /home/s/test_ws/install/inspire/share/inspire/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /home/s/test_ws/install/inspire/share/inspire/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /home/s/test_ws/install/inspire/share/inspire/environment/path.sh
+-- Up-to-date symlink: /home/s/test_ws/install/inspire/share/inspire/environment/path.dsv
+-- Up-to-date symlink: /home/s/test_ws/install/inspire/share/inspire/local_setup.bash
+-- Up-to-date symlink: /home/s/test_ws/install/inspire/share/inspire/local_setup.sh
+-- Up-to-date symlink: /home/s/test_ws/install/inspire/share/inspire/local_setup.zsh
+-- Up-to-date symlink: /home/s/test_ws/install/inspire/share/inspire/local_setup.dsv
+-- Symlinking: /home/s/test_ws/install/inspire/share/inspire/package.dsv
+-- Up-to-date symlink: /home/s/test_ws/install/inspire/share/ament_index/resource_index/packages/inspire
+-- Up-to-date symlink: /home/s/test_ws/install/inspire/share/inspire/cmake/inspireConfig.cmake
+-- Up-to-date symlink: /home/s/test_ws/install/inspire/share/inspire/cmake/inspireConfig-version.cmake
+-- Up-to-date symlink: /home/s/test_ws/install/inspire/share/inspire/package.xml

@@ -89,16 +89,33 @@ namespace inspire
         timer_ = create_wall_timer(1000ms, [=, this] {
             // joint states
             {
+                // const auto angles = inspire::get_angle(serial_, 0x01);
+
+                // auto msg         = sensor_msgs::msg::JointState{};
+                // msg.header.stamp = get_clock()->now();
+
+                // for (size_t idx = 0; idx < angles.size(); ++idx) {
+                //     msg.name.push_back(fmt::format("{}/{}/joint_{}", get_namespace(), get_name(), idx));
+                //     msg.position.push_back(angles[idx]);
+                // }
+                // pub_joint_states->publish(msg);
+
                 const auto angles = inspire::get_angle(serial_, 0x01);
 
                 auto msg         = sensor_msgs::msg::JointState{};
                 msg.header.stamp = get_clock()->now();
 
-                for (size_t idx = 0; idx < angles.size(); ++idx) {
-                    msg.name.push_back(fmt::format("{}/{}/joint_{}", get_namespace(), get_name(), idx));
-                    msg.position.push_back(angles[idx]);
+                if (angles.size() > 4) {
+                    // 对应 hand_bridge.py 里的 mapped[3] 和 mapped[4]
+                    msg.name.push_back(fmt::format("{}/{}/joint_{}", get_namespace(), get_name(), 3));
+                    msg.position.push_back(angles[3]);
+
+                    msg.name.push_back(fmt::format("{}/{}/joint_{}", get_namespace(), get_name(), 4));
+                    msg.position.push_back(angles[4]);
                 }
+
                 pub_joint_states->publish(msg);
+
             }
 
             // tactile

@@ -1,0 +1,1409 @@
+[0.000000] (-) TimerEvent: {}
+[0.000242] (inspire_interfaces) JobQueued: {'identifier': 'inspire_interfaces', 'dependencies': OrderedDict()}
+[0.000280] (linkhand_retarget) JobQueued: {'identifier': 'linkhand_retarget', 'dependencies': OrderedDict()}
+[0.000315] (linkhand_teleop) JobQueued: {'identifier': 'linkhand_teleop', 'dependencies': OrderedDict()}
+[0.000337] (inspire) JobQueued: {'identifier': 'inspire', 'dependencies': OrderedDict([('inspire_interfaces', '/home/s/test_ws/install/inspire_interfaces')])}
+[0.000387] (inspire_bridge) JobQueued: {'identifier': 'inspire_bridge', 'dependencies': OrderedDict([('inspire_interfaces', '/home/s/test_ws/install/inspire_interfaces')])}
+[0.000412] (inspire_interfaces) JobStarted: {'identifier': 'inspire_interfaces'}
+[0.099297] (-) TimerEvent: {}
+[0.110074] (linkhand_retarget) JobStarted: {'identifier': 'linkhand_retarget'}
+[0.199426] (-) TimerEvent: {}
+[0.299702] (-) TimerEvent: {}
+[0.400023] (-) TimerEvent: {}
+[0.500300] (-) TimerEvent: {}
+[0.600657] (-) TimerEvent: {}
+[0.700903] (-) TimerEvent: {}
+[0.801243] (-) TimerEvent: {}
+[0.816095] (linkhand_teleop) JobStarted: {'identifier': 'linkhand_teleop'}
+[0.901344] (-) TimerEvent: {}
+[0.993687] (inspire_interfaces) JobProgress: {'identifier': 'inspire_interfaces', 'progress': 'cmake'}
+[0.994132] (inspire_interfaces) JobProgress: {'identifier': 'inspire_interfaces', 'progress': 'build'}
+[0.994594] (inspire_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/s/test_ws/build/inspire_interfaces', '--', '-j20', '-l20'], 'cwd': '/home/s/test_ws/build/inspire_interfaces', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('HTTPS_PROXY', 'http://127.0.0.1:7897/'), ('no_proxy', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,::1'), ('LANGUAGE', 'zh_CN:en'), ('USER', 's'), ('LC_TIME', 'zh_CN.UTF-8'), ('all_proxy', 'socks://127.0.0.1:7897/'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/s/Qt/6.10.1/gcc_64/lib:/home/s/moveit2_ws/install/robotiq_driver/lib:/home/s/moveit2_ws/install/serial/lib:/home/s/moveit2_ws/install/moveit_visual_tools/lib:/home/s/moveit2_ws/install/rviz_visual_tools/lib:/home/s/moveit2_ws/install/moveit_task_constructor_demo/lib:/home/s/moveit2_ws/install/moveit_task_constructor_visualization/lib:/home/s/moveit2_ws/install/moveit_task_constructor_capabilities/lib:/home/s/moveit2_ws/install/moveit_task_constructor_core/lib:/home/s/moveit2_ws/install/rviz_marker_tools/lib:/home/s/moveit2_ws/install/robotiq_controllers/lib:/home/s/moveit2_ws/install/pilz_industrial_motion_planner_testutils/lib:/home/s/moveit2_ws/install/pilz_industrial_motion_planner/lib:/home/s/moveit2_ws/install/moveit_task_constructor_msgs/lib:/home/s/moveit2_ws/install/moveit_ros_control_interface/lib:/home/s/moveit2_ws/install/moveit_simple_controller_manager/lib:/home/s/moveit2_ws/install/moveit_setup_assistant/lib:/home/s/moveit2_ws/install/moveit_setup_srdf_plugins/lib:/home/s/moveit2_ws/install/moveit_setup_core_plugins/lib:/home/s/moveit2_ws/install/moveit_setup_controllers/lib:/home/s/moveit2_ws/install/moveit_setup_app_plugins/lib:/home/s/moveit2_ws/install/moveit_setup_framework/lib:/home/s/moveit2_ws/install/moveit_servo/lib:/home/s/moveit2_ws/install/moveit_ros_trajectory_cache/lib:/home/s/moveit2_ws/install/moveit_ros_visualization/lib:/home/s/moveit2_ws/install/moveit_py/lib:/home/s/moveit2_ws/install/moveit_hybrid_planning/lib:/home/s/moveit2_ws/install/moveit_ros_planning_interface/lib:/home/s/moveit2_ws/install/moveit_ros_benchmarks/lib:/home/s/moveit2_ws/install/moveit_ros_warehouse/lib:/home/s/moveit2_ws/install/moveit_ros_robot_interaction/lib:/home/s/moveit2_ws/install/moveit_ros_perception/lib:/home/s/moveit2_ws/install/moveit_ros_move_group/lib:/home/s/moveit2_ws/install/moveit_planners_ompl/lib:/home/s/moveit2_ws/install/moveit_kinematics/lib:/home/s/moveit2_ws/install/moveit_ros_planning/lib:/home/s/moveit2_ws/install/moveit_ros_occupancy_map_monitor/lib:/home/s/moveit2_ws/install/moveit_resources_prbt_ikfast_manipulator_plugin/lib:/home/s/moveit2_ws/install/moveit_planners_stomp/lib:/home/s/moveit2_ws/install/moveit_planners_chomp/lib:/home/s/moveit2_ws/install/chomp_motion_planner/lib:/home/s/moveit2_ws/install/moveit_core/lib:/home/s/moveit2_ws/install/moveit_msgs/lib:/home/s/moveit2_ws/install/kortex_driver/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/s'), ('CONDA_SHLVL', '0'), ('DESKTOP_SESSION', 'ubuntu'), ('NO_PROXY', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,::1'), ('NVM_BIN', '/home/s/.nvm/versions/node/v24.11.1/bin'), ('NVM_INC', '/home/s/.nvm/versions/node/v24.11.1/include/node'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '1515'), ('QML2_IMPORT_PATH', '/home/s/Qt/6.10.1/gcc_64/qml:'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=cfcd7b7a2899a43bd6196fc66928fdda'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/s/miniconda'), ('NVM_DIR', '/home/s/.nvm'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('https_proxy', 'http://127.0.0.1:7897/'), ('COLCON_PREFIX_PATH', '/home/s/moveit2_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 's'), ('QT610_HOME', '/home/s/Qt/6.10.1/gcc_64'), ('ALL_PROXY', 'socks://127.0.0.1:7897/'), ('http_proxy', 'http://127.0.0.1:7897/'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 's'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/s/Qt/6.10.1/gcc_64/bin:/home/s/.nvm/versions/node/v24.11.1/bin:/home/s/moveit2_ws/install/moveit_core/bin:/home/s/miniconda/condabin:/opt/ros/humble/bin:/home/s/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/WP:@/tmp/.ICE-unix/1515,unix/WP:/tmp/.ICE-unix/1515'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/97babe6e_18c7_40f9_b0ab_6e76572dcc29'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.55SWG3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.141'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/s/moveit2_ws/install/robotiq_hardware_tests:/home/s/moveit2_ws/install/robotiq_driver:/home/s/moveit2_ws/install/serial:/home/s/moveit2_ws/install/moveit2_tutorials:/home/s/moveit2_ws/install/moveit_visual_tools:/home/s/moveit2_ws/install/rviz_visual_tools:/home/s/moveit2_ws/install/moveit_task_constructor_demo:/home/s/moveit2_ws/install/moveit_task_constructor_visualization:/home/s/moveit2_ws/install/moveit_task_constructor_capabilities:/home/s/moveit2_ws/install/moveit_task_constructor_core:/home/s/moveit2_ws/install/rviz_marker_tools:/home/s/moveit2_ws/install/kortex_bringup:/home/s/moveit2_ws/install/kinova_gen3_lite_moveit_config:/home/s/moveit2_ws/install/kinova_gen3_7dof_robotiq_2f_85_moveit_config:/home/s/moveit2_ws/install/kinova_gen3_6dof_robotiq_2f_85_moveit_config:/home/s/moveit2_ws/install/kortex_description:/home/s/moveit2_ws/install/robotiq_description:/home/s/moveit2_ws/install/robotiq_controllers:/home/s/moveit2_ws/install/pilz_industrial_motion_planner_testutils:/home/s/moveit2_ws/install/moveit_runtime:/home/s/moveit2_ws/install/moveit:/home/s/moveit2_ws/install/moveit_planners:/home/s/moveit2_ws/install/pilz_industrial_motion_planner:/home/s/moveit2_ws/install/moveit_task_constructor_msgs:/home/s/moveit2_ws/install/moveit_ros_control_interface:/home/s/moveit2_ws/install/moveit_plugins:/home/s/moveit2_ws/install/moveit_simple_controller_manager:/home/s/moveit2_ws/install/moveit_setup_assistant:/home/s/moveit2_ws/install/moveit_setup_srdf_plugins:/home/s/moveit2_ws/install/moveit_setup_core_plugins:/home/s/moveit2_ws/install/moveit_setup_controllers:/home/s/moveit2_ws/install/moveit_setup_app_plugins:/home/s/moveit2_ws/install/moveit_setup_framework:/home/s/moveit2_ws/install/moveit_servo:/home/s/moveit2_ws/install/moveit_ros_trajectory_cache:/home/s/moveit2_ws/install/moveit_ros:/home/s/moveit2_ws/install/moveit_ros_visualization:/home/s/moveit2_ws/install/moveit_py:/home/s/moveit2_ws/install/moveit_hybrid_planning:/home/s/moveit2_ws/install/moveit_ros_planning_interface:/home/s/moveit2_ws/install/moveit_ros_benchmarks:/home/s/moveit2_ws/install/moveit_ros_warehouse:/home/s/moveit2_ws/install/moveit_ros_robot_interaction:/home/s/moveit2_ws/install/moveit_ros_perception:/home/s/moveit2_ws/install/moveit_resources_prbt_pg70_support:/home/s/moveit2_ws/install/moveit_resources_prbt_moveit_config:/home/s/moveit2_ws/install/moveit_ros_move_group:/home/s/moveit2_ws/install/moveit_planners_ompl:/home/s/moveit2_ws/install/moveit_kinematics:/home/s/moveit2_ws/install/moveit_ros_planning:/home/s/moveit2_ws/install/moveit_ros_occupancy_map_monitor:/home/s/moveit2_ws/install/moveit_resources_prbt_support:/home/s/moveit2_ws/install/moveit_resources_prbt_ikfast_manipulator_plugin:/home/s/moveit2_ws/install/moveit_resources:/home/s/moveit2_ws/install/moveit_resources_pr2_description:/home/s/moveit2_ws/install/moveit_resources_panda_moveit_config:/home/s/moveit2_ws/install/dual_arm_panda_moveit_config:/home/s/moveit2_ws/install/moveit_resources_panda_description:/home/s/moveit2_ws/install/moveit_resources_fanuc_moveit_config:/home/s/moveit2_ws/install/moveit_resources_fanuc_description:/home/s/moveit2_ws/install/moveit_planners_stomp:/home/s/moveit2_ws/install/moveit_planners_chomp:/home/s/moveit2_ws/install/chomp_motion_planner:/home/s/moveit2_ws/install/moveit_core:/home/s/moveit2_ws/install/moveit_msgs:/home/s/moveit2_ws/install/moveit_configs_utils:/home/s/moveit2_ws/install/moveit_common:/home/s/moveit2_ws/install/kortex_driver:/home/s/moveit2_ws/install/kortex_api:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/s/miniconda/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CMAKE_MODULE_PATH', '/home/s/moveit2_ws/install/moveit_task_constructor_core/share/moveit_task_constructor_core/cmake'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('_CONDA_EXE', '/home/s/miniconda/bin/conda'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/s/test_ws/build/inspire_interfaces'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/s/miniconda/bin/conda'), ('CLUTTER_IM_MODULE', 'fcitx'), ('NVM_CD_FLAGS', ''), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=cfcd7b7a2899a43bd6196fc66928fdda'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/s/moveit2_ws/install/moveit_task_constructor_core/local/lib/python3.10/dist-packages:/home/s/moveit2_ws/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages:/home/s/moveit2_ws/install/moveit_py/local/lib/python3.10/dist-packages:/home/s/moveit2_ws/install/moveit_msgs/local/lib/python3.10/dist-packages:/home/s/moveit2_ws/install/moveit_configs_utils/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7897/'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('FFMPEG_BIN', '/usr/bin/ffmpeg'), ('LC_PAPER', 'zh_CN.UTF-8'), ('QT_PLUGIN_PATH', '/home/s/Qt/6.10.1/gcc_64/plugins:'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/s/Qt/6.10.1/gcc_64/lib/cmake:/home/s/moveit2_ws/install/robotiq_hardware_tests:/home/s/moveit2_ws/install/robotiq_driver:/home/s/moveit2_ws/install/serial:/home/s/moveit2_ws/install/moveit2_tutorials:/home/s/moveit2_ws/install/moveit_visual_tools:/home/s/moveit2_ws/install/rviz_visual_tools:/home/s/moveit2_ws/install/moveit_task_constructor_demo:/home/s/moveit2_ws/install/moveit_task_constructor_visualization:/home/s/moveit2_ws/install/moveit_task_constructor_capabilities:/home/s/moveit2_ws/install/moveit_task_constructor_core:/home/s/moveit2_ws/install/moveit_configs_utils:/opt/ros/humble:/home/s/moveit2_ws/install/rviz_marker_tools:/home/s/moveit2_ws/install/kortex_bringup:/home/s/moveit2_ws/install/kinova_gen3_lite_moveit_config:/home/s/moveit2_ws/install/kinova_gen3_7dof_robotiq_2f_85_moveit_config:/home/s/moveit2_ws/install/kinova_gen3_6dof_robotiq_2f_85_moveit_config:/home/s/moveit2_ws/install/kortex_description:/home/s/moveit2_ws/install/robotiq_description:/home/s/moveit2_ws/install/robotiq_controllers:/home/s/moveit2_ws/install/pilz_industrial_motion_planner_testutils:/home/s/moveit2_ws/install/moveit_runtime:/home/s/moveit2_ws/install/moveit:/home/s/moveit2_ws/install/moveit_planners:/home/s/moveit2_ws/install/pilz_industrial_motion_planner:/home/s/moveit2_ws/install/moveit_task_constructor_msgs:/home/s/moveit2_ws/install/moveit_ros_control_interface:/home/s/moveit2_ws/install/moveit_plugins:/home/s/moveit2_ws/install/moveit_simple_controller_manager:/home/s/moveit2_ws/install/moveit_setup_assistant:/home/s/moveit2_ws/install/moveit_setup_srdf_plugins:/home/s/moveit2_ws/install/moveit_setup_core_plugins:/home/s/moveit2_ws/install/moveit_setup_controllers:/home/s/moveit2_ws/install/moveit_setup_app_plugins:/home/s/moveit2_ws/install/moveit_setup_framework:/home/s/moveit2_ws/install/moveit_servo:/home/s/moveit2_ws/install/moveit_ros_trajectory_cache:/home/s/moveit2_ws/install/moveit_ros:/home/s/moveit2_ws/install/moveit_ros_visualization:/home/s/moveit2_ws/install/moveit_py:/home/s/moveit2_ws/install/moveit_hybrid_planning:/home/s/moveit2_ws/install/moveit_ros_planning_interface:/home/s/moveit2_ws/install/moveit_ros_benchmarks:/home/s/moveit2_ws/install/moveit_ros_warehouse:/home/s/moveit2_ws/install/moveit_ros_robot_interaction:/home/s/moveit2_ws/install/moveit_ros_perception:/home/s/moveit2_ws/install/moveit_resources_prbt_pg70_support:/home/s/moveit2_ws/install/moveit_resources_prbt_moveit_config:/home/s/moveit2_ws/install/moveit_ros_move_group:/home/s/moveit2_ws/install/moveit_planners_ompl:/home/s/moveit2_ws/install/moveit_kinematics:/home/s/moveit2_ws/install/moveit_ros_planning:/home/s/moveit2_ws/install/moveit_ros_occupancy_map_monitor:/home/s/moveit2_ws/install/moveit_resources_prbt_support:/home/s/moveit2_ws/install/moveit_resources_prbt_ikfast_manipulator_plugin:/home/s/moveit2_ws/install/moveit_resources:/home/s/moveit2_ws/install/moveit_resources_pr2_description:/home/s/moveit2_ws/install/moveit_resources_panda_moveit_config:/home/s/moveit2_ws/install/dual_arm_panda_moveit_config:/home/s/moveit2_ws/install/moveit_resources_panda_description:/home/s/moveit2_ws/install/moveit_resources_fanuc_moveit_config:/home/s/moveit2_ws/install/moveit_resources_fanuc_description:/home/s/moveit2_ws/install/moveit_planners_stomp:/home/s/moveit2_ws/install/moveit_planners_chomp:/home/s/moveit2_ws/install/chomp_motion_planner:/home/s/moveit2_ws/install/moveit_core:/home/s/moveit2_ws/install/moveit_msgs:/home/s/moveit2_ws/install/moveit_common:/home/s/moveit2_ws/install/kortex_driver:/home/s/moveit2_ws/install/kortex_api')]), 'shell': False}
+[1.001460] (-) TimerEvent: {}
+[1.101712] (-) TimerEvent: {}
+[1.202040] (-) TimerEvent: {}
+[1.302369] (-) TimerEvent: {}
+[1.402708] (-) TimerEvent: {}
+[1.503017] (-) TimerEvent: {}
+[1.603302] (-) TimerEvent: {}
+[1.703663] (-) TimerEvent: {}
+[3.374483] (-) TimerEvent: {}
+[3.474873] (-) TimerEvent: {}
+[3.575168] (-) TimerEvent: {}
+[4.324394] (-) TimerEvent: {}
+[4.424652] (-) TimerEvent: {}
+[4.524922] (-) TimerEvent: {}
+[4.625229] (-) TimerEvent: {}
+[4.725527] (-) TimerEvent: {}
+[4.825779] (-) TimerEvent: {}
+[5.132677] (-) TimerEvent: {}
+[5.232922] (-) TimerEvent: {}
+[5.333199] (-) TimerEvent: {}
+[5.433468] (-) TimerEvent: {}
+[5.533713] (-) TimerEvent: {}
+[5.634052] (-) TimerEvent: {}
+[5.734324] (-) TimerEvent: {}
+[5.978723] (-) TimerEvent: {}
+[6.079050] (-) TimerEvent: {}
+[6.179314] (-) TimerEvent: {}
+[6.279544] (-) TimerEvent: {}
+[6.379793] (-) TimerEvent: {}
+[6.480035] (-) TimerEvent: {}
+[6.580322] (-) TimerEvent: {}
+[6.680576] (-) TimerEvent: {}
+[7.044445] (-) TimerEvent: {}
+[7.144729] (-) TimerEvent: {}
+[7.244956] (-) TimerEvent: {}
+[7.345185] (-) TimerEvent: {}
+[7.445462] (-) TimerEvent: {}
+[7.545714] (-) TimerEvent: {}
+[7.645983] (-) TimerEvent: {}
+[7.746357] (-) TimerEvent: {}
+[7.846708] (-) TimerEvent: {}
+[7.947002] (-) TimerEvent: {}
+[8.047255] (-) TimerEvent: {}
+[8.147535] (-) TimerEvent: {}
+[8.247835] (-) TimerEvent: {}
+[8.348083] (-) TimerEvent: {}
+[8.448359] (-) TimerEvent: {}
+[8.548655] (-) TimerEvent: {}
+[8.648891] (-) TimerEvent: {}
+[8.749255] (-) TimerEvent: {}
+[8.849534] (-) TimerEvent: {}
+[8.949787] (-) TimerEvent: {}
+[9.050055] (-) TimerEvent: {}
+[9.150315] (-) TimerEvent: {}
+[9.250626] (-) TimerEvent: {}
+[9.350883] (-) TimerEvent: {}
+[9.451200] (-) TimerEvent: {}
+[9.551556] (-) TimerEvent: {}
+[9.651851] (-) TimerEvent: {}
+[9.752174] (-) TimerEvent: {}
+[9.852505] (-) TimerEvent: {}
+[9.952846] (-) TimerEvent: {}
+[10.183594] (-) TimerEvent: {}
+[10.284010] (-) TimerEvent: {}
+[10.384271] (-) TimerEvent: {}
+[10.484606] (-) TimerEvent: {}
+[11.086564] (-) TimerEvent: {}
+[11.186893] (-) TimerEvent: {}
+[11.287105] (-) TimerEvent: {}
+[11.575427] (-) TimerEvent: {}
+[11.675662] (-) TimerEvent: {}
+[11.775940] (-) TimerEvent: {}
+[11.876159] (-) TimerEvent: {}
+[11.976450] (-) TimerEvent: {}
+[12.076737] (-) TimerEvent: {}
+[12.177017] (-) TimerEvent: {}
+[12.277313] (-) TimerEvent: {}
+[12.377673] (-) TimerEvent: {}
+[12.477973] (-) TimerEvent: {}
+[12.578337] (-) TimerEvent: {}
+[12.678634] (-) TimerEvent: {}
+[12.778957] (-) TimerEvent: {}
+[12.879356] (-) TimerEvent: {}
+[12.979768] (-) TimerEvent: {}
+[13.080080] (-) TimerEvent: {}
+[13.180477] (-) TimerEvent: {}
+[13.280911] (-) TimerEvent: {}
+[13.381217] (-) TimerEvent: {}
+[13.481531] (-) TimerEvent: {}
+[13.581803] (-) TimerEvent: {}
+[13.979020] (-) TimerEvent: {}
+[14.079446] (-) TimerEvent: {}
+[14.179723] (-) TimerEvent: {}
+[14.279989] (-) TimerEvent: {}
+[14.599989] (-) TimerEvent: {}
+[14.700263] (-) TimerEvent: {}
+[14.800537] (-) TimerEvent: {}
+[14.900803] (-) TimerEvent: {}
+[15.001055] (-) TimerEvent: {}
+[15.101295] (-) TimerEvent: {}
+[15.201553] (-) TimerEvent: {}
+[15.301806] (-) TimerEvent: {}
+[15.452590] (-) TimerEvent: {}
+[15.552839] (-) TimerEvent: {}
+[15.653120] (-) TimerEvent: {}
+[15.753488] (-) TimerEvent: {}
+[15.853772] (-) TimerEvent: {}
+[15.954083] (-) TimerEvent: {}
+[16.054356] (-) TimerEvent: {}
+[16.154647] (-) TimerEvent: {}
+[16.254904] (-) TimerEvent: {}
+[16.355203] (-) TimerEvent: {}
+[16.455472] (-) TimerEvent: {}
+[16.555713] (-) TimerEvent: {}
+[16.655972] (-) TimerEvent: {}
+[16.756282] (-) TimerEvent: {}
+[16.856563] (-) TimerEvent: {}
+[16.956828] (-) TimerEvent: {}
+[17.057101] (-) TimerEvent: {}
+[17.157347] (-) TimerEvent: {}
+[17.257603] (-) TimerEvent: {}
+[17.357880] (-) TimerEvent: {}
+[17.458133] (-) TimerEvent: {}
+[17.558410] (-) TimerEvent: {}
+[17.658693] (-) TimerEvent: {}
+[17.758951] (-) TimerEvent: {}
+[17.859193] (-) TimerEvent: {}
+[17.959471] (-) TimerEvent: {}
+[18.059718] (-) TimerEvent: {}
+[18.328862] (-) TimerEvent: {}
+[18.429162] (-) TimerEvent: {}
+[18.529423] (-) TimerEvent: {}
+[18.712744] (-) TimerEvent: {}
+[18.812968] (-) TimerEvent: {}
+[18.913192] (-) TimerEvent: {}
+[19.604886] (-) TimerEvent: {}
+[19.815543] (-) TimerEvent: {}
+[19.915873] (-) TimerEvent: {}
+[20.016153] (-) TimerEvent: {}
+[20.188724] (-) TimerEvent: {}
+[20.289001] (-) TimerEvent: {}
+[20.389333] (-) TimerEvent: {}
+[20.489711] (-) TimerEvent: {}
+[20.589969] (-) TimerEvent: {}
+[20.690333] (-) TimerEvent: {}
+[20.790654] (-) TimerEvent: {}
+[20.890910] (-) TimerEvent: {}
+[20.991257] (-) TimerEvent: {}
+[21.091609] (-) TimerEvent: {}
+[21.191915] (-) TimerEvent: {}
+[21.292161] (-) TimerEvent: {}
+[21.392479] (-) TimerEvent: {}
+[21.492707] (-) TimerEvent: {}
+[21.592973] (-) TimerEvent: {}
+[21.693188] (-) TimerEvent: {}
+[21.793523] (-) TimerEvent: {}
+[21.893768] (-) TimerEvent: {}
+[21.994042] (-) TimerEvent: {}
+[22.094293] (-) TimerEvent: {}
+[22.194595] (-) TimerEvent: {}
+[22.294819] (-) TimerEvent: {}
+[22.395038] (-) TimerEvent: {}
+[22.495313] (-) TimerEvent: {}
+[22.595542] (-) TimerEvent: {}
+[22.695866] (-) TimerEvent: {}
+[22.796129] (-) TimerEvent: {}
+[22.896372] (-) TimerEvent: {}
+[22.996603] (-) TimerEvent: {}
+[23.096862] (-) TimerEvent: {}
+[23.197110] (-) TimerEvent: {}
+[23.297360] (-) TimerEvent: {}
+[23.397646] (-) TimerEvent: {}
+[23.497930] (-) TimerEvent: {}
+[23.598339] (-) TimerEvent: {}
+[23.698642] (-) TimerEvent: {}
+[23.798897] (-) TimerEvent: {}
+[23.899216] (-) TimerEvent: {}
+[23.999468] (-) TimerEvent: {}
+[24.099800] (-) TimerEvent: {}
+[24.200129] (-) TimerEvent: {}
+[24.300369] (-) TimerEvent: {}
+[24.400658] (-) TimerEvent: {}
+[24.500913] (-) TimerEvent: {}
+[24.601200] (-) TimerEvent: {}
+[24.724920] (-) TimerEvent: {}
+[24.825143] (-) TimerEvent: {}
+[24.925369] (-) TimerEvent: {}
+[25.003363] (inspire_interfaces) StdoutLine: {'line': b'[  3%] Built target inspire_interfaces__cpp\n'}
+[25.025438] (-) TimerEvent: {}
+[25.125658] (-) TimerEvent: {}
+[25.225882] (-) TimerEvent: {}
+[25.300005] (inspire_interfaces) StdoutLine: {'line': b'[  3%] Built target ament_cmake_python_symlink_inspire_interfaces\n'}
+[25.326002] (-) TimerEvent: {}
+[25.426287] (-) TimerEvent: {}
+[25.526562] (-) TimerEvent: {}
+[25.626914] (-) TimerEvent: {}
+[25.727275] (-) TimerEvent: {}
+[25.827626] (-) TimerEvent: {}
+[25.927976] (-) TimerEvent: {}
+[26.028218] (-) TimerEvent: {}
+[26.128583] (-) TimerEvent: {}
+[26.228809] (-) TimerEvent: {}
+[26.329077] (-) TimerEvent: {}
+[26.429442] (-) TimerEvent: {}
+[26.529817] (-) TimerEvent: {}
+[26.630053] (-) TimerEvent: {}
+[26.730336] (-) TimerEvent: {}
+[26.830704] (-) TimerEvent: {}
+[26.930991] (-) TimerEvent: {}
+[27.031266] (-) TimerEvent: {}
+[27.131556] (-) TimerEvent: {}
+[27.337364] (-) TimerEvent: {}
+[27.437651] (-) TimerEvent: {}
+[27.537992] (-) TimerEvent: {}
+[27.638359] (-) TimerEvent: {}
+[27.738650] (-) TimerEvent: {}
+[27.838917] (-) TimerEvent: {}
+[27.939258] (-) TimerEvent: {}
+[28.039477] (-) TimerEvent: {}
+[28.139849] (-) TimerEvent: {}
+[28.240132] (-) TimerEvent: {}
+[28.340432] (-) TimerEvent: {}
+[28.440697] (-) TimerEvent: {}
+[28.540939] (-) TimerEvent: {}
+[28.696086] (-) TimerEvent: {}
+[28.796367] (-) TimerEvent: {}
+[28.896697] (-) TimerEvent: {}
+[28.996972] (-) TimerEvent: {}
+[29.097313] (-) TimerEvent: {}
+[29.197695] (-) TimerEvent: {}
+[29.297972] (-) TimerEvent: {}
+[29.398241] (-) TimerEvent: {}
+[29.498578] (-) TimerEvent: {}
+[29.598832] (-) TimerEvent: {}
+[29.699094] (-) TimerEvent: {}
+[29.799332] (-) TimerEvent: {}
+[29.899693] (-) TimerEvent: {}
+[29.999924] (-) TimerEvent: {}
+[30.100223] (-) TimerEvent: {}
+[30.200612] (-) TimerEvent: {}
+[30.300890] (-) TimerEvent: {}
+[30.401166] (-) TimerEvent: {}
+[30.501456] (-) TimerEvent: {}
+[30.601724] (-) TimerEvent: {}
+[30.701971] (-) TimerEvent: {}
+[30.802233] (-) TimerEvent: {}
+[30.902474] (-) TimerEvent: {}
+[31.002793] (-) TimerEvent: {}
+[31.103053] (-) TimerEvent: {}
+[31.436915] (-) TimerEvent: {}
+[31.537356] (-) TimerEvent: {}
+[31.637758] (-) TimerEvent: {}
+[31.738104] (-) TimerEvent: {}
+[31.838428] (-) TimerEvent: {}
+[32.076543] (-) TimerEvent: {}
+[32.176891] (-) TimerEvent: {}
+[32.277267] (-) TimerEvent: {}
+[32.484321] (-) TimerEvent: {}
+[32.584607] (-) TimerEvent: {}
+[32.895756] (-) TimerEvent: {}
+[32.996159] (-) TimerEvent: {}
+[33.261906] (-) TimerEvent: {}
+[33.362321] (-) TimerEvent: {}
+[33.462628] (-) TimerEvent: {}
+[33.562912] (-) TimerEvent: {}
+[33.663270] (-) TimerEvent: {}
+[33.763636] (-) TimerEvent: {}
+[34.020556] (-) TimerEvent: {}
+[34.120818] (-) TimerEvent: {}
+[34.221111] (-) TimerEvent: {}
+[34.544881] (-) TimerEvent: {}
+[34.767426] (-) TimerEvent: {}
+[34.867767] (-) TimerEvent: {}
+[36.672037] (inspire_interfaces) StdoutLine: {'line': b'[ 12%] Built target inspire_interfaces__rosidl_typesupport_introspection_cpp\n'}
+[36.672195] (-) TimerEvent: {}
+[36.772441] (-) TimerEvent: {}
+[36.872734] (-) TimerEvent: {}
+[36.973042] (-) TimerEvent: {}
+[37.073376] (-) TimerEvent: {}
+[37.191751] (-) TimerEvent: {}
+[37.292099] (-) TimerEvent: {}
+[37.392450] (-) TimerEvent: {}
+[37.650481] (-) TimerEvent: {}
+[37.750784] (-) TimerEvent: {}
+[37.851119] (-) TimerEvent: {}
+[37.951446] (-) TimerEvent: {}
+[38.051986] (-) TimerEvent: {}
+[38.152206] (-) TimerEvent: {}
+[38.252548] (-) TimerEvent: {}
+[38.352832] (-) TimerEvent: {}
+[38.453120] (-) TimerEvent: {}
+[38.553402] (-) TimerEvent: {}
+[38.653712] (-) TimerEvent: {}
+[38.753972] (-) TimerEvent: {}
+[38.854227] (-) TimerEvent: {}
+[38.954496] (-) TimerEvent: {}
+[39.054755] (-) TimerEvent: {}
+[39.155002] (-) TimerEvent: {}
+[39.255328] (-) TimerEvent: {}
+[39.355624] (-) TimerEvent: {}
+[39.455836] (-) TimerEvent: {}
+[39.556097] (-) TimerEvent: {}
+[39.656340] (-) TimerEvent: {}
+[39.756615] (-) TimerEvent: {}
+[39.856835] (-) TimerEvent: {}
+[39.957094] (-) TimerEvent: {}
+[40.057360] (-) TimerEvent: {}
+[40.157647] (-) TimerEvent: {}
+[40.257861] (-) TimerEvent: {}
+[40.358096] (-) TimerEvent: {}
+[40.458371] (-) TimerEvent: {}
+[40.558661] (-) TimerEvent: {}
+[40.658927] (-) TimerEvent: {}
+[40.759208] (-) TimerEvent: {}
+[40.859423] (-) TimerEvent: {}
+[40.959667] (-) TimerEvent: {}
+[41.059892] (-) TimerEvent: {}
+[41.160157] (-) TimerEvent: {}
+[41.260413] (-) TimerEvent: {}
+[41.360723] (-) TimerEvent: {}
+[41.460940] (-) TimerEvent: {}
+[41.561187] (-) TimerEvent: {}
+[41.661554] (-) TimerEvent: {}
+[41.761778] (-) TimerEvent: {}
+[41.862112] (-) TimerEvent: {}
+[41.962333] (-) TimerEvent: {}
+[42.062685] (-) TimerEvent: {}
+[42.162903] (-) TimerEvent: {}
+[42.263287] (-) TimerEvent: {}
+[42.363623] (-) TimerEvent: {}
+[42.463887] (-) TimerEvent: {}
+[42.564237] (-) TimerEvent: {}
+[42.664506] (-) TimerEvent: {}
+[42.764860] (-) TimerEvent: {}
+[42.865123] (-) TimerEvent: {}
+[42.965474] (-) TimerEvent: {}
+[43.065871] (-) TimerEvent: {}
+[43.166116] (-) TimerEvent: {}
+[43.266446] (-) TimerEvent: {}
+[43.366699] (-) TimerEvent: {}
+[43.466925] (-) TimerEvent: {}
+[43.567291] (-) TimerEvent: {}
+[43.673995] (-) TimerEvent: {}
+[43.774260] (-) TimerEvent: {}
+[43.874602] (-) TimerEvent: {}
+[43.974939] (-) TimerEvent: {}
+[44.075213] (-) TimerEvent: {}
+[44.175478] (-) TimerEvent: {}
+[44.275787] (-) TimerEvent: {}
+[44.376064] (-) TimerEvent: {}
+[44.476288] (-) TimerEvent: {}
+[44.576532] (-) TimerEvent: {}
+[44.676790] (-) TimerEvent: {}
+[44.777041] (-) TimerEvent: {}
+[44.877281] (-) TimerEvent: {}
+[45.113133] (-) TimerEvent: {}
+[45.213386] (-) TimerEvent: {}
+[45.313617] (-) TimerEvent: {}
+[45.413854] (-) TimerEvent: {}
+[45.514085] (-) TimerEvent: {}
+[45.614360] (-) TimerEvent: {}
+[45.714636] (-) TimerEvent: {}
+[45.814854] (-) TimerEvent: {}
+[45.915183] (-) TimerEvent: {}
+[46.015404] (-) TimerEvent: {}
+[46.115659] (-) TimerEvent: {}
+[46.215898] (-) TimerEvent: {}
+[46.316152] (-) TimerEvent: {}
+[46.416476] (-) TimerEvent: {}
+[46.516696] (-) TimerEvent: {}
+[46.616931] (-) TimerEvent: {}
+[46.717283] (-) TimerEvent: {}
+[46.817558] (-) TimerEvent: {}
+[46.917790] (-) TimerEvent: {}
+[47.018027] (-) TimerEvent: {}
+[47.118315] (-) TimerEvent: {}
+[47.218559] (-) TimerEvent: {}
+[47.318842] (-) TimerEvent: {}
+[47.419123] (-) TimerEvent: {}
+[47.519372] (-) TimerEvent: {}
+[47.619728] (-) TimerEvent: {}
+[47.719984] (-) TimerEvent: {}
+[47.820238] (-) TimerEvent: {}
+[47.920497] (-) TimerEvent: {}
+[48.020723] (-) TimerEvent: {}
+[48.120942] (-) TimerEvent: {}
+[48.221196] (-) TimerEvent: {}
+[48.321445] (-) TimerEvent: {}
+[48.421780] (-) TimerEvent: {}
+[48.522035] (-) TimerEvent: {}
+[48.622339] (-) TimerEvent: {}
+[48.722606] (-) TimerEvent: {}
+[48.822819] (-) TimerEvent: {}
+[48.923179] (-) TimerEvent: {}
+[49.023519] (-) TimerEvent: {}
+[49.123765] (-) TimerEvent: {}
+[49.224028] (-) TimerEvent: {}
+[49.324401] (-) TimerEvent: {}
+[49.424676] (-) TimerEvent: {}
+[49.524918] (-) TimerEvent: {}
+[49.625209] (-) TimerEvent: {}
+[49.725469] (-) TimerEvent: {}
+[49.825713] (-) TimerEvent: {}
+[49.925981] (-) TimerEvent: {}
+[50.026224] (-) TimerEvent: {}
+[50.198566] (-) TimerEvent: {}
+[50.298788] (-) TimerEvent: {}
+[50.399057] (-) TimerEvent: {}
+[50.499340] (-) TimerEvent: {}
+[50.599641] (-) TimerEvent: {}
+[50.699949] (-) TimerEvent: {}
+[50.800195] (-) TimerEvent: {}
+[50.900437] (-) TimerEvent: {}
+[51.000678] (-) TimerEvent: {}
+[51.100952] (-) TimerEvent: {}
+[51.201340] (-) TimerEvent: {}
+[51.301588] (-) TimerEvent: {}
+[51.401794] (-) TimerEvent: {}
+[51.502056] (-) TimerEvent: {}
+[51.602322] (-) TimerEvent: {}
+[51.702582] (-) TimerEvent: {}
+[51.802862] (-) TimerEvent: {}
+[51.903150] (-) TimerEvent: {}
+[52.003491] (-) TimerEvent: {}
+[52.103876] (-) TimerEvent: {}
+[52.204253] (-) TimerEvent: {}
+[52.304581] (-) TimerEvent: {}
+[52.404952] (-) TimerEvent: {}
+[52.505298] (-) TimerEvent: {}
+[52.605560] (-) TimerEvent: {}
+[52.705794] (-) TimerEvent: {}
+[52.806104] (-) TimerEvent: {}
+[52.906374] (-) TimerEvent: {}
+[53.006639] (-) TimerEvent: {}
+[53.106902] (-) TimerEvent: {}
+[53.207177] (-) TimerEvent: {}
+[53.307430] (-) TimerEvent: {}
+[53.407805] (-) TimerEvent: {}
+[53.508069] (-) TimerEvent: {}
+[53.608299] (-) TimerEvent: {}
+[53.708583] (-) TimerEvent: {}
+[53.808894] (-) TimerEvent: {}
+[53.909234] (-) TimerEvent: {}
+[54.009545] (-) TimerEvent: {}
+[54.109875] (-) TimerEvent: {}
+[54.210127] (-) TimerEvent: {}
+[54.310396] (-) TimerEvent: {}
+[54.410721] (-) TimerEvent: {}
+[54.510937] (-) TimerEvent: {}
+[54.611199] (-) TimerEvent: {}
+[54.711453] (-) TimerEvent: {}
+[54.811692] (-) TimerEvent: {}
+[54.911938] (-) TimerEvent: {}
+[55.012213] (-) TimerEvent: {}
+[55.112430] (-) TimerEvent: {}
+[55.212669] (-) TimerEvent: {}
+[55.312976] (-) TimerEvent: {}
+[55.413287] (-) TimerEvent: {}
+[55.513609] (-) TimerEvent: {}
+[55.613904] (-) TimerEvent: {}
+[55.714191] (-) TimerEvent: {}
+[55.814446] (-) TimerEvent: {}
+[55.914849] (-) TimerEvent: {}
+[56.015256] (-) TimerEvent: {}
+[56.115636] (-) TimerEvent: {}
+[56.215934] (-) TimerEvent: {}
+[56.316324] (-) TimerEvent: {}
+[56.416674] (-) TimerEvent: {}
+[56.517044] (-) TimerEvent: {}
+[56.617272] (-) TimerEvent: {}
+[56.717509] (-) TimerEvent: {}
+[56.817762] (-) TimerEvent: {}
+[56.918054] (-) TimerEvent: {}
+[57.018317] (-) TimerEvent: {}
+[57.118597] (-) TimerEvent: {}
+[57.218838] (-) TimerEvent: {}
+[57.319149] (-) TimerEvent: {}
+[57.419400] (-) TimerEvent: {}
+[57.519768] (-) TimerEvent: {}
+[57.620035] (-) TimerEvent: {}
+[57.720324] (-) TimerEvent: {}
+[57.820632] (-) TimerEvent: {}
+[57.920875] (-) TimerEvent: {}
+[58.071036] (-) TimerEvent: {}
+[58.171279] (-) TimerEvent: {}
+[58.271553] (-) TimerEvent: {}
+[58.371766] (-) TimerEvent: {}
+[58.472109] (-) TimerEvent: {}
+[58.572478] (-) TimerEvent: {}
+[58.672711] (-) TimerEvent: {}
+[58.773101] (-) TimerEvent: {}
+[58.873473] (-) TimerEvent: {}
+[58.973748] (-) TimerEvent: {}
+[59.074106] (-) TimerEvent: {}
+[59.174439] (-) TimerEvent: {}
+[59.274667] (-) TimerEvent: {}
+[59.374894] (-) TimerEvent: {}
+[59.475202] (-) TimerEvent: {}
+[59.575463] (-) TimerEvent: {}
+[59.675800] (-) TimerEvent: {}
+[59.776037] (-) TimerEvent: {}
+[59.876311] (-) TimerEvent: {}
+[59.976526] (-) TimerEvent: {}
+[60.076873] (-) TimerEvent: {}
+[60.177143] (-) TimerEvent: {}
+[60.277480] (-) TimerEvent: {}
+[60.377711] (-) TimerEvent: {}
+[60.478050] (-) TimerEvent: {}
+[60.578327] (-) TimerEvent: {}
+[60.678611] (-) TimerEvent: {}
+[60.778985] (-) TimerEvent: {}
+[60.879256] (-) TimerEvent: {}
+[60.979509] (-) TimerEvent: {}
+[61.079856] (-) TimerEvent: {}
+[61.180117] (-) TimerEvent: {}
+[61.280383] (-) TimerEvent: {}
+[61.380685] (-) TimerEvent: {}
+[61.480901] (-) TimerEvent: {}
+[61.581240] (-) TimerEvent: {}
+[61.681589] (-) TimerEvent: {}
+[61.781825] (-) TimerEvent: {}
+[61.882169] (-) TimerEvent: {}
+[61.982429] (-) TimerEvent: {}
+[62.082753] (-) TimerEvent: {}
+[62.183122] (-) TimerEvent: {}
+[62.283457] (-) TimerEvent: {}
+[62.383789] (-) TimerEvent: {}
+[62.484078] (-) TimerEvent: {}
+[62.584429] (-) TimerEvent: {}
+[62.684640] (-) TimerEvent: {}
+[62.784986] (-) TimerEvent: {}
+[62.885294] (-) TimerEvent: {}
+[62.985581] (-) TimerEvent: {}
+[63.085860] (-) TimerEvent: {}
+[63.186075] (-) TimerEvent: {}
+[63.286293] (-) TimerEvent: {}
+[63.386627] (-) TimerEvent: {}
+[63.486883] (-) TimerEvent: {}
+[63.587100] (-) TimerEvent: {}
+[63.687436] (-) TimerEvent: {}
+[63.787719] (-) TimerEvent: {}
+[63.888016] (-) TimerEvent: {}
+[63.988281] (-) TimerEvent: {}
+[64.088540] (-) TimerEvent: {}
+[64.188811] (-) TimerEvent: {}
+[64.289090] (-) TimerEvent: {}
+[64.389370] (-) TimerEvent: {}
+[64.489587] (-) TimerEvent: {}
+[64.589833] (-) TimerEvent: {}
+[64.690098] (-) TimerEvent: {}
+[64.790342] (-) TimerEvent: {}
+[64.890617] (-) TimerEvent: {}
+[64.990837] (-) TimerEvent: {}
+[65.091052] (-) TimerEvent: {}
+[65.191310] (-) TimerEvent: {}
+[65.291545] (-) TimerEvent: {}
+[65.391764] (-) TimerEvent: {}
+[65.492011] (-) TimerEvent: {}
+[65.592269] (-) TimerEvent: {}
+[65.692517] (-) TimerEvent: {}
+[65.792744] (-) TimerEvent: {}
+[65.893028] (-) TimerEvent: {}
+[65.993348] (-) TimerEvent: {}
+[66.093622] (-) TimerEvent: {}
+[66.193975] (-) TimerEvent: {}
+[66.294301] (-) TimerEvent: {}
+[66.394672] (-) TimerEvent: {}
+[66.494935] (-) TimerEvent: {}
+[66.595237] (-) TimerEvent: {}
+[66.695538] (-) TimerEvent: {}
+[66.795822] (-) TimerEvent: {}
+[66.896180] (-) TimerEvent: {}
+[66.996522] (-) TimerEvent: {}
+[67.096966] (-) TimerEvent: {}
+[67.197327] (-) TimerEvent: {}
+[67.297710] (-) TimerEvent: {}
+[67.398133] (-) TimerEvent: {}
+[67.498487] (-) TimerEvent: {}
+[67.598816] (-) TimerEvent: {}
+[67.699167] (-) TimerEvent: {}
+[67.799580] (-) TimerEvent: {}
+[67.899984] (-) TimerEvent: {}
+[68.000285] (-) TimerEvent: {}
+[68.100706] (-) TimerEvent: {}
+[68.201125] (-) TimerEvent: {}
+[68.301539] (-) TimerEvent: {}
+[68.401855] (-) TimerEvent: {}
+[68.502125] (-) TimerEvent: {}
+[68.602398] (-) TimerEvent: {}
+[68.702685] (-) TimerEvent: {}
+[68.802972] (-) TimerEvent: {}
+[68.903246] (-) TimerEvent: {}
+[69.003495] (-) TimerEvent: {}
+[69.103736] (-) TimerEvent: {}
+[69.203996] (-) TimerEvent: {}
+[69.304261] (-) TimerEvent: {}
+[69.404537] (-) TimerEvent: {}
+[69.504803] (-) TimerEvent: {}
+[69.605069] (-) TimerEvent: {}
+[69.705350] (-) TimerEvent: {}
+[69.805613] (-) TimerEvent: {}
+[69.905935] (-) TimerEvent: {}
+[70.367829] (-) TimerEvent: {}
+[70.468101] (-) TimerEvent: {}
+[70.568350] (-) TimerEvent: {}
+[70.668728] (-) TimerEvent: {}
+[70.769074] (-) TimerEvent: {}
+[70.883476] (-) TimerEvent: {}
+[71.002152] (-) TimerEvent: {}
+[71.102402] (-) TimerEvent: {}
+[71.202650] (-) TimerEvent: {}
+[71.302932] (-) TimerEvent: {}
+[71.403283] (-) TimerEvent: {}
+[71.503669] (-) TimerEvent: {}
+[71.603959] (-) TimerEvent: {}
+[71.704223] (-) TimerEvent: {}
+[71.804486] (-) TimerEvent: {}
+[71.904745] (-) TimerEvent: {}
+[72.089452] (-) TimerEvent: {}
+[72.189692] (-) TimerEvent: {}
+[72.560876] (-) TimerEvent: {}
+[72.687295] (-) TimerEvent: {}
+[72.787625] (-) TimerEvent: {}
+[72.887924] (-) TimerEvent: {}
+[73.478085] (-) TimerEvent: {}
+[73.682171] (-) TimerEvent: {}
+[73.782507] (-) TimerEvent: {}
+[73.882756] (-) TimerEvent: {}
+[73.983034] (-) TimerEvent: {}
+[74.083293] (-) TimerEvent: {}
+[74.183581] (-) TimerEvent: {}
+[74.283960] (-) TimerEvent: {}
+[74.384248] (-) TimerEvent: {}
+[74.484504] (-) TimerEvent: {}
+[74.584750] (-) TimerEvent: {}
+[75.072656] (-) TimerEvent: {}
+[75.172932] (-) TimerEvent: {}
+[75.273272] (-) TimerEvent: {}
+[75.373563] (-) TimerEvent: {}
+[75.473945] (-) TimerEvent: {}
+[75.574765] (-) TimerEvent: {}
+[75.701255] (-) TimerEvent: {}
+[75.838197] (-) TimerEvent: {}
+[75.938510] (-) TimerEvent: {}
+[76.048095] (-) TimerEvent: {}
+[76.148409] (-) TimerEvent: {}
+[76.248692] (-) TimerEvent: {}
+[76.575462] (-) TimerEvent: {}
+[76.675790] (-) TimerEvent: {}
+[76.776127] (-) TimerEvent: {}
+[76.876520] (-) TimerEvent: {}
+[76.976987] (-) TimerEvent: {}
+[77.077281] (-) TimerEvent: {}
+[78.093175] (-) TimerEvent: {}
+[78.193432] (-) TimerEvent: {}
+[78.318071] (-) TimerEvent: {}
+[78.418412] (-) TimerEvent: {}
+[78.518743] (-) TimerEvent: {}
+[78.838767] (-) TimerEvent: {}
+[78.980321] (-) TimerEvent: {}
+[79.080621] (-) TimerEvent: {}
+[79.180852] (-) TimerEvent: {}
+[79.281142] (-) TimerEvent: {}
+[79.381402] (-) TimerEvent: {}
+[79.607511] (-) TimerEvent: {}
+[79.707800] (-) TimerEvent: {}
+[79.808068] (-) TimerEvent: {}
+[79.908343] (-) TimerEvent: {}
+[80.008596] (-) TimerEvent: {}
+[80.108829] (-) TimerEvent: {}
+[80.209111] (-) TimerEvent: {}
+[80.625501] (-) TimerEvent: {}
+[80.725771] (-) TimerEvent: {}
+[80.826053] (-) TimerEvent: {}
+[81.092439] (-) TimerEvent: {}
+[81.192684] (-) TimerEvent: {}
+[81.292942] (-) TimerEvent: {}
+[81.621868] (-) TimerEvent: {}
+[81.722085] (-) TimerEvent: {}
+[81.822346] (-) TimerEvent: {}
+[81.922586] (-) TimerEvent: {}
+[82.157847] (-) TimerEvent: {}
+[82.258117] (-) TimerEvent: {}
+[82.358462] (-) TimerEvent: {}
+[82.458709] (-) TimerEvent: {}
+[82.558927] (-) TimerEvent: {}
+[82.659152] (-) TimerEvent: {}
+[82.759411] (-) TimerEvent: {}
+[82.859609] (-) TimerEvent: {}
+[82.959832] (-) TimerEvent: {}
+[83.060102] (-) TimerEvent: {}
+[83.160374] (-) TimerEvent: {}
+[83.260658] (-) TimerEvent: {}
+[83.360917] (-) TimerEvent: {}
+[83.461148] (-) TimerEvent: {}
+[83.562644] (-) TimerEvent: {}
+[83.663015] (-) TimerEvent: {}
+[83.763349] (-) TimerEvent: {}
+[83.863696] (-) TimerEvent: {}
+[84.036359] (-) TimerEvent: {}
+[84.136677] (-) TimerEvent: {}
+[84.236941] (-) TimerEvent: {}
+[84.337206] (-) TimerEvent: {}
+[84.437480] (-) TimerEvent: {}
+[84.537772] (-) TimerEvent: {}
+[84.638031] (-) TimerEvent: {}
+[84.801127] (-) TimerEvent: {}
+[84.901401] (-) TimerEvent: {}
+[85.001660] (-) TimerEvent: {}
+[85.101919] (-) TimerEvent: {}
+[85.202211] (-) TimerEvent: {}
+[85.302465] (-) TimerEvent: {}
+[85.402775] (-) TimerEvent: {}
+[85.503065] (-) TimerEvent: {}
+[85.603416] (-) TimerEvent: {}
+[85.751503] (-) TimerEvent: {}
+[85.851769] (-) TimerEvent: {}
+[86.154280] (-) TimerEvent: {}
+[86.254599] (-) TimerEvent: {}
+[86.382620] (-) TimerEvent: {}
+[86.482891] (-) TimerEvent: {}
+[86.583191] (-) TimerEvent: {}
+[86.683592] (-) TimerEvent: {}
+[86.783926] (-) TimerEvent: {}
+[86.884183] (-) TimerEvent: {}
+[86.984474] (-) TimerEvent: {}
+[87.150119] (-) TimerEvent: {}
+[87.412538] (-) TimerEvent: {}
+[87.512773] (-) TimerEvent: {}
+[87.968704] (-) TimerEvent: {}
+[88.068968] (-) TimerEvent: {}
+[88.169234] (-) TimerEvent: {}
+[88.269491] (-) TimerEvent: {}
+[88.369724] (-) TimerEvent: {}
+[88.469985] (-) TimerEvent: {}
+[88.949760] (-) TimerEvent: {}
+[89.301924] (-) TimerEvent: {}
+[89.402216] (-) TimerEvent: {}
+[89.502504] (-) TimerEvent: {}
+[89.602744] (-) TimerEvent: {}
+[89.702981] (-) TimerEvent: {}
+[89.803277] (-) TimerEvent: {}
+[89.903590] (-) TimerEvent: {}
+[90.003821] (-) TimerEvent: {}
+[90.104163] (-) TimerEvent: {}
+[90.204437] (-) TimerEvent: {}
+[90.304697] (-) TimerEvent: {}
+[90.404958] (-) TimerEvent: {}
+[90.505237] (-) TimerEvent: {}
+[90.605538] (-) TimerEvent: {}
+[90.705784] (-) TimerEvent: {}
+[90.806010] (-) TimerEvent: {}
+[90.906302] (-) TimerEvent: {}
+[91.006561] (-) TimerEvent: {}
+[91.106839] (-) TimerEvent: {}
+[91.207105] (-) TimerEvent: {}
+[91.307373] (-) TimerEvent: {}
+[91.407643] (-) TimerEvent: {}
+[91.507884] (-) TimerEvent: {}
+[91.550673] (linkhand_retarget) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/home/s/test_ws/build/linkhand_retarget/build', '--no-deps', 'symlink_data'], 'cwd': '/home/s/test_ws/build/linkhand_retarget', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'HTTPS_PROXY': 'http://127.0.0.1:7897/', 'no_proxy': 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,::1', 'LANGUAGE': 'zh_CN:en', 'USER': 's', 'LC_TIME': 'zh_CN.UTF-8', 'all_proxy': 'socks://127.0.0.1:7897/', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/s/Qt/6.10.1/gcc_64/lib:/home/s/moveit2_ws/install/robotiq_driver/lib:/home/s/moveit2_ws/install/serial/lib:/home/s/moveit2_ws/install/moveit_visual_tools/lib:/home/s/moveit2_ws/install/rviz_visual_tools/lib:/home/s/moveit2_ws/install/moveit_task_constructor_demo/lib:/home/s/moveit2_ws/install/moveit_task_constructor_visualization/lib:/home/s/moveit2_ws/install/moveit_task_constructor_capabilities/lib:/home/s/moveit2_ws/install/moveit_task_constructor_core/lib:/home/s/moveit2_ws/install/rviz_marker_tools/lib:/home/s/moveit2_ws/install/robotiq_controllers/lib:/home/s/moveit2_ws/install/pilz_industrial_motion_planner_testutils/lib:/home/s/moveit2_ws/install/pilz_industrial_motion_planner/lib:/home/s/moveit2_ws/install/moveit_task_constructor_msgs/lib:/home/s/moveit2_ws/install/moveit_ros_control_interface/lib:/home/s/moveit2_ws/install/moveit_simple_controller_manager/lib:/home/s/moveit2_ws/install/moveit_setup_assistant/lib:/home/s/moveit2_ws/install/moveit_setup_srdf_plugins/lib:/home/s/moveit2_ws/install/moveit_setup_core_plugins/lib:/home/s/moveit2_ws/install/moveit_setup_controllers/lib:/home/s/moveit2_ws/install/moveit_setup_app_plugins/lib:/home/s/moveit2_ws/install/moveit_setup_framework/lib:/home/s/moveit2_ws/install/moveit_servo/lib:/home/s/moveit2_ws/install/moveit_ros_trajectory_cache/lib:/home/s/moveit2_ws/install/moveit_ros_visualization/lib:/home/s/moveit2_ws/install/moveit_py/lib:/home/s/moveit2_ws/install/moveit_hybrid_planning/lib:/home/s/moveit2_ws/install/moveit_ros_planning_interface/lib:/home/s/moveit2_ws/install/moveit_ros_benchmarks/lib:/home/s/moveit2_ws/install/moveit_ros_warehouse/lib:/home/s/moveit2_ws/install/moveit_ros_robot_interaction/lib:/home/s/moveit2_ws/install/moveit_ros_perception/lib:/home/s/moveit2_ws/install/moveit_ros_move_group/lib:/home/s/moveit2_ws/install/moveit_planners_ompl/lib:/home/s/moveit2_ws/install/moveit_kinematics/lib:/home/s/moveit2_ws/install/moveit_ros_planning/lib:/home/s/moveit2_ws/install/moveit_ros_occupancy_map_monitor/lib:/home/s/moveit2_ws/install/moveit_resources_prbt_ikfast_manipulator_plugin/lib:/home/s/moveit2_ws/install/moveit_planners_stomp/lib:/home/s/moveit2_ws/install/moveit_planners_chomp/lib:/home/s/moveit2_ws/install/chomp_motion_planner/lib:/home/s/moveit2_ws/install/moveit_core/lib:/home/s/moveit2_ws/install/moveit_msgs/lib:/home/s/moveit2_ws/install/kortex_driver/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/s', 'CONDA_SHLVL': '0', 'DESKTOP_SESSION': 'ubuntu', 'NO_PROXY': 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,::1', 'NVM_BIN': '/home/s/.nvm/versions/node/v24.11.1/bin', 'NVM_INC': '/home/s/.nvm/versions/node/v24.11.1/include/node', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'LC_MONETARY': 'zh_CN.UTF-8', 'DBUS_STARTER_BUS_TYPE': 'session', 'SYSTEMD_EXEC_PID': '1515', 'QML2_IMPORT_PATH': '/home/s/Qt/6.10.1/gcc_64/qml:', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus,guid=cfcd7b7a2899a43bd6196fc66928fdda', 'COLORTERM': 'truecolor', '_CE_M': '', '_CONDA_ROOT': '/home/s/miniconda', 'NVM_DIR': '/home/s/.nvm', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'https_proxy': 'http://127.0.0.1:7897/', 'COLCON_PREFIX_PATH': '/home/s/moveit2_ws/install', 'ROS_DISTRO': 'humble', 'GTK_IM_MODULE': 'fcitx', 'LOGNAME': 's', 'QT610_HOME': '/home/s/Qt/6.10.1/gcc_64', 'ALL_PROXY': 'socks://127.0.0.1:7897/', 'http_proxy': 'http://127.0.0.1:7897/', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 's', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', '_CE_CONDA': '', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/home/s/Qt/6.10.1/gcc_64/bin:/home/s/.nvm/versions/node/v24.11.1/bin:/home/s/moveit2_ws/install/moveit_core/bin:/home/s/miniconda/condabin:/opt/ros/humble/bin:/home/s/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/WP:@/tmp/.ICE-unix/1515,unix/WP:/tmp/.ICE-unix/1515', 'PAPERSIZE': 'a4', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'zh_CN.UTF-8', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/97babe6e_18c7_40f9_b0ab_6e76572dcc29', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'zh_CN.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'LC_TELEPHONE': 'zh_CN.UTF-8', 'RMW_IMPLEMENTATION': 'rmw_cyclonedds_cpp', 'XMODIFIERS': '@im=fcitx', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.55SWG3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'GNOME_TERMINAL_SERVICE': ':1.141', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/s/moveit2_ws/install/robotiq_hardware_tests:/home/s/moveit2_ws/install/robotiq_driver:/home/s/moveit2_ws/install/serial:/home/s/moveit2_ws/install/moveit2_tutorials:/home/s/moveit2_ws/install/moveit_visual_tools:/home/s/moveit2_ws/install/rviz_visual_tools:/home/s/moveit2_ws/install/moveit_task_constructor_demo:/home/s/moveit2_ws/install/moveit_task_constructor_visualization:/home/s/moveit2_ws/install/moveit_task_constructor_capabilities:/home/s/moveit2_ws/install/moveit_task_constructor_core:/home/s/moveit2_ws/install/rviz_marker_tools:/home/s/moveit2_ws/install/kortex_bringup:/home/s/moveit2_ws/install/kinova_gen3_lite_moveit_config:/home/s/moveit2_ws/install/kinova_gen3_7dof_robotiq_2f_85_moveit_config:/home/s/moveit2_ws/install/kinova_gen3_6dof_robotiq_2f_85_moveit_config:/home/s/moveit2_ws/install/kortex_description:/home/s/moveit2_ws/install/robotiq_description:/home/s/moveit2_ws/install/robotiq_controllers:/home/s/moveit2_ws/install/pilz_industrial_motion_planner_testutils:/home/s/moveit2_ws/install/moveit_runtime:/home/s/moveit2_ws/install/moveit:/home/s/moveit2_ws/install/moveit_planners:/home/s/moveit2_ws/install/pilz_industrial_motion_planner:/home/s/moveit2_ws/install/moveit_task_constructor_msgs:/home/s/moveit2_ws/install/moveit_ros_control_interface:/home/s/moveit2_ws/install/moveit_plugins:/home/s/moveit2_ws/install/moveit_simple_controller_manager:/home/s/moveit2_ws/install/moveit_setup_assistant:/home/s/moveit2_ws/install/moveit_setup_srdf_plugins:/home/s/moveit2_ws/install/moveit_setup_core_plugins:/home/s/moveit2_ws/install/moveit_setup_controllers:/home/s/moveit2_ws/install/moveit_setup_app_plugins:/home/s/moveit2_ws/install/moveit_setup_framework:/home/s/moveit2_ws/install/moveit_servo:/home/s/moveit2_ws/install/moveit_ros_trajectory_cache:/home/s/moveit2_ws/install/moveit_ros:/home/s/moveit2_ws/install/moveit_ros_visualization:/home/s/moveit2_ws/install/moveit_py:/home/s/moveit2_ws/install/moveit_hybrid_planning:/home/s/moveit2_ws/install/moveit_ros_planning_interface:/home/s/moveit2_ws/install/moveit_ros_benchmarks:/home/s/moveit2_ws/install/moveit_ros_warehouse:/home/s/moveit2_ws/install/moveit_ros_robot_interaction:/home/s/moveit2_ws/install/moveit_ros_perception:/home/s/moveit2_ws/install/moveit_resources_prbt_pg70_support:/home/s/moveit2_ws/install/moveit_resources_prbt_moveit_config:/home/s/moveit2_ws/install/moveit_ros_move_group:/home/s/moveit2_ws/install/moveit_planners_ompl:/home/s/moveit2_ws/install/moveit_kinematics:/home/s/moveit2_ws/install/moveit_ros_planning:/home/s/moveit2_ws/install/moveit_ros_occupancy_map_monitor:/home/s/moveit2_ws/install/moveit_resources_prbt_support:/home/s/moveit2_ws/install/moveit_resources_prbt_ikfast_manipulator_plugin:/home/s/moveit2_ws/install/moveit_resources:/home/s/moveit2_ws/install/moveit_resources_pr2_description:/home/s/moveit2_ws/install/moveit_resources_panda_moveit_config:/home/s/moveit2_ws/install/dual_arm_panda_moveit_config:/home/s/moveit2_ws/install/moveit_resources_panda_description:/home/s/moveit2_ws/install/moveit_resources_fanuc_moveit_config:/home/s/moveit2_ws/install/moveit_resources_fanuc_description:/home/s/moveit2_ws/install/moveit_planners_stomp:/home/s/moveit2_ws/install/moveit_planners_chomp:/home/s/moveit2_ws/install/chomp_motion_planner:/home/s/moveit2_ws/install/moveit_core:/home/s/moveit2_ws/install/moveit_msgs:/home/s/moveit2_ws/install/moveit_configs_utils:/home/s/moveit2_ws/install/moveit_common:/home/s/moveit2_ws/install/kortex_driver:/home/s/moveit2_ws/install/kortex_api:/opt/ros/humble', 'CONDA_PYTHON_EXE': '/home/s/miniconda/bin/python', 'SHELL': '/bin/bash', 'LC_NAME': 'zh_CN.UTF-8', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'CMAKE_MODULE_PATH': '/home/s/moveit2_ws/install/moveit_task_constructor_core/share/moveit_task_constructor_core/cmake', 'LC_MEASUREMENT': 'zh_CN.UTF-8', '_CONDA_EXE': '/home/s/miniconda/bin/conda', 'LC_IDENTIFICATION': 'zh_CN.UTF-8', 'QT_IM_MODULE': 'fcitx', 'PWD': '/home/s/test_ws/build/linkhand_retarget', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'CONDA_EXE': '/home/s/miniconda/bin/conda', 'CLUTTER_IM_MODULE': 'fcitx', 'NVM_CD_FLAGS': '', 'DBUS_STARTER_ADDRESS': 'unix:path=/run/user/1000/bus,guid=cfcd7b7a2899a43bd6196fc66928fdda', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/s/test_ws/build/linkhand_retarget/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/s/test_ws/install/linkhand_retarget/lib/python3.10/site-packages:/home/s/moveit2_ws/install/moveit_task_constructor_core/local/lib/python3.10/dist-packages:/home/s/moveit2_ws/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages:/home/s/moveit2_ws/install/moveit_py/local/lib/python3.10/dist-packages:/home/s/moveit2_ws/install/moveit_msgs/local/lib/python3.10/dist-packages:/home/s/moveit2_ws/install/moveit_configs_utils/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'HTTP_PROXY': 'http://127.0.0.1:7897/', 'LC_NUMERIC': 'zh_CN.UTF-8', 'FFMPEG_BIN': '/usr/bin/ffmpeg', 'LC_PAPER': 'zh_CN.UTF-8', 'QT_PLUGIN_PATH': '/home/s/Qt/6.10.1/gcc_64/plugins:', 'COLCON': '1', 'VTE_VERSION': '6800', 'CMAKE_PREFIX_PATH': '/home/s/Qt/6.10.1/gcc_64/lib/cmake:/home/s/moveit2_ws/install/robotiq_hardware_tests:/home/s/moveit2_ws/install/robotiq_driver:/home/s/moveit2_ws/install/serial:/home/s/moveit2_ws/install/moveit2_tutorials:/home/s/moveit2_ws/install/moveit_visual_tools:/home/s/moveit2_ws/install/rviz_visual_tools:/home/s/moveit2_ws/install/moveit_task_constructor_demo:/home/s/moveit2_ws/install/moveit_task_constructor_visualization:/home/s/moveit2_ws/install/moveit_task_constructor_capabilities:/home/s/moveit2_ws/install/moveit_task_constructor_core:/home/s/moveit2_ws/install/rviz_marker_tools:/home/s/moveit2_ws/install/kortex_bringup:/home/s/moveit2_ws/install/kinova_gen3_lite_moveit_config:/home/s/moveit2_ws/install/kinova_gen3_7dof_robotiq_2f_85_moveit_config:/home/s/moveit2_ws/install/kinova_gen3_6dof_robotiq_2f_85_moveit_config:/home/s/moveit2_ws/install/kortex_description:/home/s/moveit2_ws/install/robotiq_description:/home/s/moveit2_ws/install/robotiq_controllers:/home/s/moveit2_ws/install/pilz_industrial_motion_planner_testutils:/home/s/moveit2_ws/install/moveit_runtime:/home/s/moveit2_ws/install/moveit:/home/s/moveit2_ws/install/moveit_planners:/home/s/moveit2_ws/install/pilz_industrial_motion_planner:/home/s/moveit2_ws/install/moveit_task_constructor_msgs:/home/s/moveit2_ws/install/moveit_ros_control_interface:/home/s/moveit2_ws/install/moveit_plugins:/home/s/moveit2_ws/install/moveit_simple_controller_manager:/home/s/moveit2_ws/install/moveit_setup_assistant:/home/s/moveit2_ws/install/moveit_setup_srdf_plugins:/home/s/moveit2_ws/install/moveit_setup_core_plugins:/home/s/moveit2_ws/install/moveit_setup_controllers:/home/s/moveit2_ws/install/moveit_setup_app_plugins:/home/s/moveit2_ws/install/moveit_setup_framework:/home/s/moveit2_ws/install/moveit_servo:/home/s/moveit2_ws/install/moveit_ros_trajectory_cache:/home/s/moveit2_ws/install/moveit_ros:/home/s/moveit2_ws/install/moveit_ros_visualization:/home/s/moveit2_ws/install/moveit_py:/home/s/moveit2_ws/install/moveit_hybrid_planning:/home/s/moveit2_ws/install/moveit_ros_planning_interface:/home/s/moveit2_ws/install/moveit_ros_benchmarks:/home/s/moveit2_ws/install/moveit_ros_warehouse:/home/s/moveit2_ws/install/moveit_ros_robot_interaction:/home/s/moveit2_ws/install/moveit_ros_perception:/home/s/moveit2_ws/install/moveit_resources_prbt_pg70_support:/home/s/moveit2_ws/install/moveit_resources_prbt_moveit_config:/home/s/moveit2_ws/install/moveit_ros_move_group:/home/s/moveit2_ws/install/moveit_planners_ompl:/home/s/moveit2_ws/install/moveit_kinematics:/home/s/moveit2_ws/install/moveit_ros_planning:/home/s/moveit2_ws/install/moveit_ros_occupancy_map_monitor:/home/s/moveit2_ws/install/moveit_resources_prbt_support:/home/s/moveit2_ws/install/moveit_resources_prbt_ikfast_manipulator_plugin:/home/s/moveit2_ws/install/moveit_resources:/home/s/moveit2_ws/install/moveit_resources_pr2_description:/home/s/moveit2_ws/install/moveit_resources_panda_moveit_config:/home/s/moveit2_ws/install/dual_arm_panda_moveit_config:/home/s/moveit2_ws/install/moveit_resources_panda_description:/home/s/moveit2_ws/install/moveit_resources_fanuc_moveit_config:/home/s/moveit2_ws/install/moveit_resources_fanuc_description:/home/s/moveit2_ws/install/moveit_planners_stomp:/home/s/moveit2_ws/install/moveit_planners_chomp:/home/s/moveit2_ws/install/chomp_motion_planner:/home/s/moveit2_ws/install/moveit_core:/home/s/moveit2_ws/install/moveit_msgs:/home/s/moveit2_ws/install/moveit_common:/home/s/moveit2_ws/install/kortex_driver:/home/s/moveit2_ws/install/kortex_api'}, 'shell': False}
+[91.553049] (linkhand_teleop) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/home/s/test_ws/build/linkhand_teleop/build', '--no-deps', 'symlink_data'], 'cwd': '/home/s/test_ws/build/linkhand_teleop', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'HTTPS_PROXY': 'http://127.0.0.1:7897/', 'no_proxy': 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,::1', 'LANGUAGE': 'zh_CN:en', 'USER': 's', 'LC_TIME': 'zh_CN.UTF-8', 'all_proxy': 'socks://127.0.0.1:7897/', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/s/Qt/6.10.1/gcc_64/lib:/home/s/moveit2_ws/install/robotiq_driver/lib:/home/s/moveit2_ws/install/serial/lib:/home/s/moveit2_ws/install/moveit_visual_tools/lib:/home/s/moveit2_ws/install/rviz_visual_tools/lib:/home/s/moveit2_ws/install/moveit_task_constructor_demo/lib:/home/s/moveit2_ws/install/moveit_task_constructor_visualization/lib:/home/s/moveit2_ws/install/moveit_task_constructor_capabilities/lib:/home/s/moveit2_ws/install/moveit_task_constructor_core/lib:/home/s/moveit2_ws/install/rviz_marker_tools/lib:/home/s/moveit2_ws/install/robotiq_controllers/lib:/home/s/moveit2_ws/install/pilz_industrial_motion_planner_testutils/lib:/home/s/moveit2_ws/install/pilz_industrial_motion_planner/lib:/home/s/moveit2_ws/install/moveit_task_constructor_msgs/lib:/home/s/moveit2_ws/install/moveit_ros_control_interface/lib:/home/s/moveit2_ws/install/moveit_simple_controller_manager/lib:/home/s/moveit2_ws/install/moveit_setup_assistant/lib:/home/s/moveit2_ws/install/moveit_setup_srdf_plugins/lib:/home/s/moveit2_ws/install/moveit_setup_core_plugins/lib:/home/s/moveit2_ws/install/moveit_setup_controllers/lib:/home/s/moveit2_ws/install/moveit_setup_app_plugins/lib:/home/s/moveit2_ws/install/moveit_setup_framework/lib:/home/s/moveit2_ws/install/moveit_servo/lib:/home/s/moveit2_ws/install/moveit_ros_trajectory_cache/lib:/home/s/moveit2_ws/install/moveit_ros_visualization/lib:/home/s/moveit2_ws/install/moveit_py/lib:/home/s/moveit2_ws/install/moveit_hybrid_planning/lib:/home/s/moveit2_ws/install/moveit_ros_planning_interface/lib:/home/s/moveit2_ws/install/moveit_ros_benchmarks/lib:/home/s/moveit2_ws/install/moveit_ros_warehouse/lib:/home/s/moveit2_ws/install/moveit_ros_robot_interaction/lib:/home/s/moveit2_ws/install/moveit_ros_perception/lib:/home/s/moveit2_ws/install/moveit_ros_move_group/lib:/home/s/moveit2_ws/install/moveit_planners_ompl/lib:/home/s/moveit2_ws/install/moveit_kinematics/lib:/home/s/moveit2_ws/install/moveit_ros_planning/lib:/home/s/moveit2_ws/install/moveit_ros_occupancy_map_monitor/lib:/home/s/moveit2_ws/install/moveit_resources_prbt_ikfast_manipulator_plugin/lib:/home/s/moveit2_ws/install/moveit_planners_stomp/lib:/home/s/moveit2_ws/install/moveit_planners_chomp/lib:/home/s/moveit2_ws/install/chomp_motion_planner/lib:/home/s/moveit2_ws/install/moveit_core/lib:/home/s/moveit2_ws/install/moveit_msgs/lib:/home/s/moveit2_ws/install/kortex_driver/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/s', 'CONDA_SHLVL': '0', 'DESKTOP_SESSION': 'ubuntu', 'NO_PROXY': 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,::1', 'NVM_BIN': '/home/s/.nvm/versions/node/v24.11.1/bin', 'NVM_INC': '/home/s/.nvm/versions/node/v24.11.1/include/node', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'LC_MONETARY': 'zh_CN.UTF-8', 'DBUS_STARTER_BUS_TYPE': 'session', 'SYSTEMD_EXEC_PID': '1515', 'QML2_IMPORT_PATH': '/home/s/Qt/6.10.1/gcc_64/qml:', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus,guid=cfcd7b7a2899a43bd6196fc66928fdda', 'COLORTERM': 'truecolor', '_CE_M': '', '_CONDA_ROOT': '/home/s/miniconda', 'NVM_DIR': '/home/s/.nvm', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'https_proxy': 'http://127.0.0.1:7897/', 'COLCON_PREFIX_PATH': '/home/s/moveit2_ws/install', 'ROS_DISTRO': 'humble', 'GTK_IM_MODULE': 'fcitx', 'LOGNAME': 's', 'QT610_HOME': '/home/s/Qt/6.10.1/gcc_64', 'ALL_PROXY': 'socks://127.0.0.1:7897/', 'http_proxy': 'http://127.0.0.1:7897/', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 's', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', '_CE_CONDA': '', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/home/s/Qt/6.10.1/gcc_64/bin:/home/s/.nvm/versions/node/v24.11.1/bin:/home/s/moveit2_ws/install/moveit_core/bin:/home/s/miniconda/condabin:/opt/ros/humble/bin:/home/s/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/WP:@/tmp/.ICE-unix/1515,unix/WP:/tmp/.ICE-unix/1515', 'PAPERSIZE': 'a4', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'zh_CN.UTF-8', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/97babe6e_18c7_40f9_b0ab_6e76572dcc29', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'zh_CN.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'LC_TELEPHONE': 'zh_CN.UTF-8', 'RMW_IMPLEMENTATION': 'rmw_cyclonedds_cpp', 'XMODIFIERS': '@im=fcitx', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.55SWG3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'GNOME_TERMINAL_SERVICE': ':1.141', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/s/moveit2_ws/install/robotiq_hardware_tests:/home/s/moveit2_ws/install/robotiq_driver:/home/s/moveit2_ws/install/serial:/home/s/moveit2_ws/install/moveit2_tutorials:/home/s/moveit2_ws/install/moveit_visual_tools:/home/s/moveit2_ws/install/rviz_visual_tools:/home/s/moveit2_ws/install/moveit_task_constructor_demo:/home/s/moveit2_ws/install/moveit_task_constructor_visualization:/home/s/moveit2_ws/install/moveit_task_constructor_capabilities:/home/s/moveit2_ws/install/moveit_task_constructor_core:/home/s/moveit2_ws/install/rviz_marker_tools:/home/s/moveit2_ws/install/kortex_bringup:/home/s/moveit2_ws/install/kinova_gen3_lite_moveit_config:/home/s/moveit2_ws/install/kinova_gen3_7dof_robotiq_2f_85_moveit_config:/home/s/moveit2_ws/install/kinova_gen3_6dof_robotiq_2f_85_moveit_config:/home/s/moveit2_ws/install/kortex_description:/home/s/moveit2_ws/install/robotiq_description:/home/s/moveit2_ws/install/robotiq_controllers:/home/s/moveit2_ws/install/pilz_industrial_motion_planner_testutils:/home/s/moveit2_ws/install/moveit_runtime:/home/s/moveit2_ws/install/moveit:/home/s/moveit2_ws/install/moveit_planners:/home/s/moveit2_ws/install/pilz_industrial_motion_planner:/home/s/moveit2_ws/install/moveit_task_constructor_msgs:/home/s/moveit2_ws/install/moveit_ros_control_interface:/home/s/moveit2_ws/install/moveit_plugins:/home/s/moveit2_ws/install/moveit_simple_controller_manager:/home/s/moveit2_ws/install/moveit_setup_assistant:/home/s/moveit2_ws/install/moveit_setup_srdf_plugins:/home/s/moveit2_ws/install/moveit_setup_core_plugins:/home/s/moveit2_ws/install/moveit_setup_controllers:/home/s/moveit2_ws/install/moveit_setup_app_plugins:/home/s/moveit2_ws/install/moveit_setup_framework:/home/s/moveit2_ws/install/moveit_servo:/home/s/moveit2_ws/install/moveit_ros_trajectory_cache:/home/s/moveit2_ws/install/moveit_ros:/home/s/moveit2_ws/install/moveit_ros_visualization:/home/s/moveit2_ws/install/moveit_py:/home/s/moveit2_ws/install/moveit_hybrid_planning:/home/s/moveit2_ws/install/moveit_ros_planning_interface:/home/s/moveit2_ws/install/moveit_ros_benchmarks:/home/s/moveit2_ws/install/moveit_ros_warehouse:/home/s/moveit2_ws/install/moveit_ros_robot_interaction:/home/s/moveit2_ws/install/moveit_ros_perception:/home/s/moveit2_ws/install/moveit_resources_prbt_pg70_support:/home/s/moveit2_ws/install/moveit_resources_prbt_moveit_config:/home/s/moveit2_ws/install/moveit_ros_move_group:/home/s/moveit2_ws/install/moveit_planners_ompl:/home/s/moveit2_ws/install/moveit_kinematics:/home/s/moveit2_ws/install/moveit_ros_planning:/home/s/moveit2_ws/install/moveit_ros_occupancy_map_monitor:/home/s/moveit2_ws/install/moveit_resources_prbt_support:/home/s/moveit2_ws/install/moveit_resources_prbt_ikfast_manipulator_plugin:/home/s/moveit2_ws/install/moveit_resources:/home/s/moveit2_ws/install/moveit_resources_pr2_description:/home/s/moveit2_ws/install/moveit_resources_panda_moveit_config:/home/s/moveit2_ws/install/dual_arm_panda_moveit_config:/home/s/moveit2_ws/install/moveit_resources_panda_description:/home/s/moveit2_ws/install/moveit_resources_fanuc_moveit_config:/home/s/moveit2_ws/install/moveit_resources_fanuc_description:/home/s/moveit2_ws/install/moveit_planners_stomp:/home/s/moveit2_ws/install/moveit_planners_chomp:/home/s/moveit2_ws/install/chomp_motion_planner:/home/s/moveit2_ws/install/moveit_core:/home/s/moveit2_ws/install/moveit_msgs:/home/s/moveit2_ws/install/moveit_configs_utils:/home/s/moveit2_ws/install/moveit_common:/home/s/moveit2_ws/install/kortex_driver:/home/s/moveit2_ws/install/kortex_api:/opt/ros/humble', 'CONDA_PYTHON_EXE': '/home/s/miniconda/bin/python', 'SHELL': '/bin/bash', 'LC_NAME': 'zh_CN.UTF-8', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'CMAKE_MODULE_PATH': '/home/s/moveit2_ws/install/moveit_task_constructor_core/share/moveit_task_constructor_core/cmake', 'LC_MEASUREMENT': 'zh_CN.UTF-8', '_CONDA_EXE': '/home/s/miniconda/bin/conda', 'LC_IDENTIFICATION': 'zh_CN.UTF-8', 'QT_IM_MODULE': 'fcitx', 'PWD': '/home/s/test_ws/build/linkhand_teleop', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'CONDA_EXE': '/home/s/miniconda/bin/conda', 'CLUTTER_IM_MODULE': 'fcitx', 'NVM_CD_FLAGS': '', 'DBUS_STARTER_ADDRESS': 'unix:path=/run/user/1000/bus,guid=cfcd7b7a2899a43bd6196fc66928fdda', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/s/test_ws/build/linkhand_teleop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/s/test_ws/install/linkhand_teleop/lib/python3.10/site-packages:/home/s/moveit2_ws/install/moveit_task_constructor_core/local/lib/python3.10/dist-packages:/home/s/moveit2_ws/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages:/home/s/moveit2_ws/install/moveit_py/local/lib/python3.10/dist-packages:/home/s/moveit2_ws/install/moveit_msgs/local/lib/python3.10/dist-packages:/home/s/moveit2_ws/install/moveit_configs_utils/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'HTTP_PROXY': 'http://127.0.0.1:7897/', 'LC_NUMERIC': 'zh_CN.UTF-8', 'FFMPEG_BIN': '/usr/bin/ffmpeg', 'LC_PAPER': 'zh_CN.UTF-8', 'QT_PLUGIN_PATH': '/home/s/Qt/6.10.1/gcc_64/plugins:', 'COLCON': '1', 'VTE_VERSION': '6800', 'CMAKE_PREFIX_PATH': '/home/s/Qt/6.10.1/gcc_64/lib/cmake:/home/s/moveit2_ws/install/robotiq_hardware_tests:/home/s/moveit2_ws/install/robotiq_driver:/home/s/moveit2_ws/install/serial:/home/s/moveit2_ws/install/moveit2_tutorials:/home/s/moveit2_ws/install/moveit_visual_tools:/home/s/moveit2_ws/install/rviz_visual_tools:/home/s/moveit2_ws/install/moveit_task_constructor_demo:/home/s/moveit2_ws/install/moveit_task_constructor_visualization:/home/s/moveit2_ws/install/moveit_task_constructor_capabilities:/home/s/moveit2_ws/install/moveit_task_constructor_core:/home/s/moveit2_ws/install/rviz_marker_tools:/home/s/moveit2_ws/install/kortex_bringup:/home/s/moveit2_ws/install/kinova_gen3_lite_moveit_config:/home/s/moveit2_ws/install/kinova_gen3_7dof_robotiq_2f_85_moveit_config:/home/s/moveit2_ws/install/kinova_gen3_6dof_robotiq_2f_85_moveit_config:/home/s/moveit2_ws/install/kortex_description:/home/s/moveit2_ws/install/robotiq_description:/home/s/moveit2_ws/install/robotiq_controllers:/home/s/moveit2_ws/install/pilz_industrial_motion_planner_testutils:/home/s/moveit2_ws/install/moveit_runtime:/home/s/moveit2_ws/install/moveit:/home/s/moveit2_ws/install/moveit_planners:/home/s/moveit2_ws/install/pilz_industrial_motion_planner:/home/s/moveit2_ws/install/moveit_task_constructor_msgs:/home/s/moveit2_ws/install/moveit_ros_control_interface:/home/s/moveit2_ws/install/moveit_plugins:/home/s/moveit2_ws/install/moveit_simple_controller_manager:/home/s/moveit2_ws/install/moveit_setup_assistant:/home/s/moveit2_ws/install/moveit_setup_srdf_plugins:/home/s/moveit2_ws/install/moveit_setup_core_plugins:/home/s/moveit2_ws/install/moveit_setup_controllers:/home/s/moveit2_ws/install/moveit_setup_app_plugins:/home/s/moveit2_ws/install/moveit_setup_framework:/home/s/moveit2_ws/install/moveit_servo:/home/s/moveit2_ws/install/moveit_ros_trajectory_cache:/home/s/moveit2_ws/install/moveit_ros:/home/s/moveit2_ws/install/moveit_ros_visualization:/home/s/moveit2_ws/install/moveit_py:/home/s/moveit2_ws/install/moveit_hybrid_planning:/home/s/moveit2_ws/install/moveit_ros_planning_interface:/home/s/moveit2_ws/install/moveit_ros_benchmarks:/home/s/moveit2_ws/install/moveit_ros_warehouse:/home/s/moveit2_ws/install/moveit_ros_robot_interaction:/home/s/moveit2_ws/install/moveit_ros_perception:/home/s/moveit2_ws/install/moveit_resources_prbt_pg70_support:/home/s/moveit2_ws/install/moveit_resources_prbt_moveit_config:/home/s/moveit2_ws/install/moveit_ros_move_group:/home/s/moveit2_ws/install/moveit_planners_ompl:/home/s/moveit2_ws/install/moveit_kinematics:/home/s/moveit2_ws/install/moveit_ros_planning:/home/s/moveit2_ws/install/moveit_ros_occupancy_map_monitor:/home/s/moveit2_ws/install/moveit_resources_prbt_support:/home/s/moveit2_ws/install/moveit_resources_prbt_ikfast_manipulator_plugin:/home/s/moveit2_ws/install/moveit_resources:/home/s/moveit2_ws/install/moveit_resources_pr2_description:/home/s/moveit2_ws/install/moveit_resources_panda_moveit_config:/home/s/moveit2_ws/install/dual_arm_panda_moveit_config:/home/s/moveit2_ws/install/moveit_resources_panda_description:/home/s/moveit2_ws/install/moveit_resources_fanuc_moveit_config:/home/s/moveit2_ws/install/moveit_resources_fanuc_description:/home/s/moveit2_ws/install/moveit_planners_stomp:/home/s/moveit2_ws/install/moveit_planners_chomp:/home/s/moveit2_ws/install/chomp_motion_planner:/home/s/moveit2_ws/install/moveit_core:/home/s/moveit2_ws/install/moveit_msgs:/home/s/moveit2_ws/install/moveit_common:/home/s/moveit2_ws/install/kortex_driver:/home/s/moveit2_ws/install/kortex_api'}, 'shell': False}
+[91.607984] (-) TimerEvent: {}
+[91.708258] (-) TimerEvent: {}
+[91.808582] (-) TimerEvent: {}
+[91.908856] (-) TimerEvent: {}
+[92.009198] (-) TimerEvent: {}
+[92.109492] (-) TimerEvent: {}
+[92.209814] (-) TimerEvent: {}
+[92.310113] (-) TimerEvent: {}
+[92.410418] (-) TimerEvent: {}
+[92.510717] (-) TimerEvent: {}
+[92.611069] (-) TimerEvent: {}
+[92.711323] (-) TimerEvent: {}
+[92.811694] (-) TimerEvent: {}
+[92.911944] (-) TimerEvent: {}
+[93.012193] (-) TimerEvent: {}
+[93.112460] (-) TimerEvent: {}
+[93.212695] (-) TimerEvent: {}
+[93.313177] (-) TimerEvent: {}
+[93.413450] (-) TimerEvent: {}
+[93.513784] (-) TimerEvent: {}
+[93.614121] (-) TimerEvent: {}
+[93.714399] (-) TimerEvent: {}
+[93.814695] (-) TimerEvent: {}
+[93.915078] (-) TimerEvent: {}
+[94.015396] (-) TimerEvent: {}
+[94.115675] (-) TimerEvent: {}
+[94.215971] (-) TimerEvent: {}
+[94.316236] (-) TimerEvent: {}
+[94.416628] (-) TimerEvent: {}
+[94.516924] (-) TimerEvent: {}
+[94.617257] (-) TimerEvent: {}
+[94.717579] (-) TimerEvent: {}
+[94.965667] (-) TimerEvent: {}
+[95.065995] (-) TimerEvent: {}
+[95.166232] (-) TimerEvent: {}
+[95.266586] (-) TimerEvent: {}
+[95.366838] (-) TimerEvent: {}
+[95.467075] (-) TimerEvent: {}
+[95.567334] (-) TimerEvent: {}
+[95.667596] (-) TimerEvent: {}
+[95.767880] (-) TimerEvent: {}
+[95.868118] (-) TimerEvent: {}
+[95.968391] (-) TimerEvent: {}
+[96.068674] (-) TimerEvent: {}
+[96.168902] (-) TimerEvent: {}
+[96.269262] (-) TimerEvent: {}
+[96.369536] (-) TimerEvent: {}
+[96.469813] (-) TimerEvent: {}
+[96.570099] (-) TimerEvent: {}
+[96.670337] (-) TimerEvent: {}
+[96.770693] (-) TimerEvent: {}
+[96.870945] (-) TimerEvent: {}
+[96.971219] (-) TimerEvent: {}
+[97.071506] (-) TimerEvent: {}
+[97.171869] (-) TimerEvent: {}
+[97.272088] (-) TimerEvent: {}
+[97.372388] (-) TimerEvent: {}
+[97.472638] (-) TimerEvent: {}
+[97.572927] (-) TimerEvent: {}
+[97.673195] (-) TimerEvent: {}
+[97.773549] (-) TimerEvent: {}
+[97.873916] (-) TimerEvent: {}
+[97.974184] (-) TimerEvent: {}
+[98.074449] (-) TimerEvent: {}
+[98.174683] (-) TimerEvent: {}
+[98.275028] (-) TimerEvent: {}
+[98.375318] (-) TimerEvent: {}
+[98.475687] (-) TimerEvent: {}
+[98.575900] (-) TimerEvent: {}
+[98.676155] (-) TimerEvent: {}
+[98.776417] (-) TimerEvent: {}
+[98.876674] (-) TimerEvent: {}
+[98.976873] (-) TimerEvent: {}
+[99.077137] (-) TimerEvent: {}
+[99.177422] (-) TimerEvent: {}
+[99.277778] (-) TimerEvent: {}
+[99.378104] (-) TimerEvent: {}
+[99.478337] (-) TimerEvent: {}
+[99.578597] (-) TimerEvent: {}
+[99.678810] (-) TimerEvent: {}
+[99.779113] (-) TimerEvent: {}
+[99.909712] (-) TimerEvent: {}
+[100.009928] (-) TimerEvent: {}
+[100.110310] (-) TimerEvent: {}
+[100.210625] (-) TimerEvent: {}
+[100.310899] (-) TimerEvent: {}
+[100.411157] (-) TimerEvent: {}
+[100.511422] (-) TimerEvent: {}
+[100.611692] (-) TimerEvent: {}
+[100.712057] (-) TimerEvent: {}
+[100.812332] (-) TimerEvent: {}
+[100.912604] (-) TimerEvent: {}
+[101.012851] (-) TimerEvent: {}
+[101.113057] (-) TimerEvent: {}
+[101.213349] (-) TimerEvent: {}
+[101.313607] (-) TimerEvent: {}
+[101.413805] (-) TimerEvent: {}
+[101.514182] (-) TimerEvent: {}
+[101.614462] (-) TimerEvent: {}
+[101.714729] (-) TimerEvent: {}
+[101.814986] (-) TimerEvent: {}
+[101.915337] (-) TimerEvent: {}
+[102.015623] (-) TimerEvent: {}
+[102.115948] (-) TimerEvent: {}
+[102.216196] (-) TimerEvent: {}
+[102.316481] (-) TimerEvent: {}
+[102.416748] (-) TimerEvent: {}
+[102.516973] (-) TimerEvent: {}
+[102.617242] (-) TimerEvent: {}
+[102.717506] (-) TimerEvent: {}
+[102.817726] (-) TimerEvent: {}
+[102.917987] (-) TimerEvent: {}
+[103.018354] (-) TimerEvent: {}
+[103.118630] (-) TimerEvent: {}
+[103.218900] (-) TimerEvent: {}
+[103.319108] (-) TimerEvent: {}
+[103.419468] (-) TimerEvent: {}
+[103.519803] (-) TimerEvent: {}
+[103.620142] (-) TimerEvent: {}
+[103.720406] (-) TimerEvent: {}
+[103.820681] (-) TimerEvent: {}
+[103.920941] (-) TimerEvent: {}
+[104.021214] (-) TimerEvent: {}
+[104.121540] (-) TimerEvent: {}
+[104.221918] (-) TimerEvent: {}
+[104.322158] (-) TimerEvent: {}
+[104.460955] (-) TimerEvent: {}
+[104.583183] (-) TimerEvent: {}
+[104.683442] (-) TimerEvent: {}
+[104.783685] (-) TimerEvent: {}
+[104.884027] (-) TimerEvent: {}
+[104.984233] (-) TimerEvent: {}
+[105.084497] (-) TimerEvent: {}
+[105.184722] (-) TimerEvent: {}
+[105.284933] (-) TimerEvent: {}
+[105.385197] (-) TimerEvent: {}
+[105.485454] (-) TimerEvent: {}
+[105.585689] (-) TimerEvent: {}
+[105.702451] (-) TimerEvent: {}
+[105.802745] (-) TimerEvent: {}
+[105.902956] (-) TimerEvent: {}
+[106.003212] (-) TimerEvent: {}
+[106.103562] (-) TimerEvent: {}
+[106.203776] (-) TimerEvent: {}
+[106.304013] (-) TimerEvent: {}
+[106.404226] (-) TimerEvent: {}
+[106.504561] (-) TimerEvent: {}
+[106.604929] (-) TimerEvent: {}
+[106.627306] (inspire_interfaces) StdoutLine: {'line': b'running egg_info\n'}
+[106.627860] (inspire_interfaces) StdoutLine: {'line': b'writing inspire_interfaces.egg-info/PKG-INFO\n'}
+[106.705065] (-) TimerEvent: {}
+[106.728438] (inspire_interfaces) StdoutLine: {'line': b'writing dependency_links to inspire_interfaces.egg-info/dependency_links.txt\n'}
+[106.805151] (-) TimerEvent: {}
+[106.857883] (inspire_interfaces) StdoutLine: {'line': b'writing top-level names to inspire_interfaces.egg-info/top_level.txt\n'}
+[106.905275] (-) TimerEvent: {}
+[107.005510] (-) TimerEvent: {}
+[107.096972] (inspire_interfaces) StdoutLine: {'line': b"reading manifest file 'inspire_interfaces.egg-info/SOURCES.txt'\n"}
+[107.105689] (-) TimerEvent: {}
+[107.206020] (-) TimerEvent: {}
+[107.306299] (-) TimerEvent: {}
+[107.361677] (inspire_interfaces) StdoutLine: {'line': b"writing manifest file 'inspire_interfaces.egg-info/SOURCES.txt'\n"}
+[107.406512] (-) TimerEvent: {}
+[107.432477] (inspire_interfaces) StdoutLine: {'line': b'[ 12%] Built target ament_cmake_python_build_inspire_interfaces_egg\n'}
+[107.506678] (-) TimerEvent: {}
+[107.551937] (linkhand_retarget) StdoutLine: {'line': b'running develop\n'}
+[107.552087] (linkhand_teleop) StdoutLine: {'line': b'running develop\n'}
+[107.606834] (-) TimerEvent: {}
+[107.707089] (-) TimerEvent: {}
+[107.807347] (-) TimerEvent: {}
+[107.907628] (-) TimerEvent: {}
+[108.007829] (-) TimerEvent: {}
+[108.088716] (linkhand_teleop) StdoutLine: {'line': b'running egg_info\n'}
+[108.088848] (linkhand_teleop) StdoutLine: {'line': b'writing linkhand_teleop.egg-info/PKG-INFO\n'}
+[108.107981] (-) TimerEvent: {}
+[108.146580] (linkhand_teleop) StdoutLine: {'line': b'writing dependency_links to linkhand_teleop.egg-info/dependency_links.txt\n'}
+[108.152227] (linkhand_teleop) StdoutLine: {'line': b'writing entry points to linkhand_teleop.egg-info/entry_points.txt\n'}
+[108.152311] (linkhand_teleop) StdoutLine: {'line': b'writing requirements to linkhand_teleop.egg-info/requires.txt\n'}
+[108.152349] (linkhand_teleop) StdoutLine: {'line': b'writing top-level names to linkhand_teleop.egg-info/top_level.txt\n'}
+[108.153495] (linkhand_teleop) StdoutLine: {'line': b"reading manifest file 'linkhand_teleop.egg-info/SOURCES.txt'\n"}
+[108.208060] (-) TimerEvent: {}
+[108.246631] (linkhand_retarget) StdoutLine: {'line': b'running egg_info\n'}
+[108.246789] (linkhand_retarget) StdoutLine: {'line': b'writing linkhand_retarget.egg-info/PKG-INFO\n'}
+[108.291782] (linkhand_teleop) StdoutLine: {'line': b"writing manifest file 'linkhand_teleop.egg-info/SOURCES.txt'\n"}
+[108.308181] (-) TimerEvent: {}
+[108.312456] (linkhand_retarget) StdoutLine: {'line': b'writing dependency_links to linkhand_retarget.egg-info/dependency_links.txt\n'}
+[108.312535] (linkhand_retarget) StdoutLine: {'line': b'writing entry points to linkhand_retarget.egg-info/entry_points.txt\n'}
+[108.312579] (linkhand_retarget) StdoutLine: {'line': b'writing requirements to linkhand_retarget.egg-info/requires.txt\n'}
+[108.312646] (linkhand_retarget) StdoutLine: {'line': b'writing top-level names to linkhand_retarget.egg-info/top_level.txt\n'}
+[108.319335] (linkhand_retarget) StdoutLine: {'line': b"reading manifest file 'linkhand_retarget.egg-info/SOURCES.txt'\n"}
+[108.408380] (-) TimerEvent: {}
+[108.429737] (linkhand_teleop) StdoutLine: {'line': b'running build_ext\n'}
+[108.429940] (linkhand_teleop) StdoutLine: {'line': b'Creating /home/s/test_ws/install/linkhand_teleop/lib/python3.10/site-packages/linkhand-teleop.egg-link (link to .)\n'}
+[108.508521] (-) TimerEvent: {}
+[108.512933] (linkhand_teleop) StdoutLine: {'line': b'Installing arm_control_node script to /home/s/test_ws/install/linkhand_teleop/lib/linkhand_teleop\n'}
+[108.513060] (linkhand_teleop) StdoutLine: {'line': b'Installing hand_control_node script to /home/s/test_ws/install/linkhand_teleop/lib/linkhand_teleop\n'}
+[108.513180] (linkhand_teleop) StdoutLine: {'line': b'\n'}
+[108.513227] (linkhand_teleop) StdoutLine: {'line': b'Installed /home/s/test_ws/build/linkhand_teleop\n'}
+[108.513259] (linkhand_teleop) StdoutLine: {'line': b'running symlink_data\n'}
+[108.529742] (linkhand_teleop) CommandEnded: {'returncode': 0}
+[108.564758] (linkhand_retarget) StdoutLine: {'line': b"writing manifest file 'linkhand_retarget.egg-info/SOURCES.txt'\n"}
+[108.608731] (-) TimerEvent: {}
+[108.687733] (linkhand_retarget) StdoutLine: {'line': b'running build_ext\n'}
+[108.687878] (linkhand_retarget) StdoutLine: {'line': b'Creating /home/s/test_ws/install/linkhand_retarget/lib/python3.10/site-packages/linkhand-retarget.egg-link (link to .)\n'}
+[108.708803] (-) TimerEvent: {}
+[108.744563] (linkhand_retarget) StdoutLine: {'line': b'Installing handretarget_node script to /home/s/test_ws/install/linkhand_retarget/lib/linkhand_retarget\n'}
+[108.744733] (linkhand_retarget) StdoutLine: {'line': b'\n'}
+[108.744792] (linkhand_retarget) StdoutLine: {'line': b'Installed /home/s/test_ws/build/linkhand_retarget\n'}
+[108.744839] (linkhand_retarget) StdoutLine: {'line': b'running symlink_data\n'}
+[108.808906] (-) TimerEvent: {}
+[108.909235] (-) TimerEvent: {}
+[109.009513] (-) TimerEvent: {}
+[109.109734] (-) TimerEvent: {}
+[109.119110] (inspire_interfaces) StdoutLine: {'line': b'[ 22%] Built target inspire_interfaces__rosidl_typesupport_fastrtps_cpp\n'}
+[109.209937] (-) TimerEvent: {}
+[109.310161] (-) TimerEvent: {}
+[109.410406] (-) TimerEvent: {}
+[109.510671] (-) TimerEvent: {}
+[109.610945] (-) TimerEvent: {}
+[109.711145] (-) TimerEvent: {}
+[109.811397] (-) TimerEvent: {}
+[109.911697] (-) TimerEvent: {}
+[110.011905] (-) TimerEvent: {}
+[110.112185] (-) TimerEvent: {}
+[110.212409] (-) TimerEvent: {}
+[110.292586] (inspire_interfaces) StdoutLine: {'line': b'[ 32%] Built target inspire_interfaces__rosidl_typesupport_cpp\n'}
+[110.312539] (-) TimerEvent: {}
+[110.412775] (-) TimerEvent: {}
+[110.513045] (-) TimerEvent: {}
+[110.613416] (-) TimerEvent: {}
+[110.713621] (-) TimerEvent: {}
+[110.813885] (-) TimerEvent: {}
+[110.914169] (-) TimerEvent: {}
+[111.014511] (-) TimerEvent: {}
+[111.114793] (-) TimerEvent: {}
+[111.215088] (-) TimerEvent: {}
+[111.315416] (-) TimerEvent: {}
+[111.415777] (-) TimerEvent: {}
+[111.516021] (-) TimerEvent: {}
+[111.616252] (-) TimerEvent: {}
+[111.716548] (-) TimerEvent: {}
+[111.816818] (-) TimerEvent: {}
+[111.821302] (inspire_interfaces) StdoutLine: {'line': b'[ 41%] Built target inspire_interfaces__rosidl_generator_c\n'}
+[111.916897] (-) TimerEvent: {}
+[112.017168] (-) TimerEvent: {}
+[112.117437] (-) TimerEvent: {}
+[112.197510] (linkhand_teleop) JobEnded: {'identifier': 'linkhand_teleop', 'rc': 0}
+[112.246062] (-) TimerEvent: {}
+[112.246193] (linkhand_retarget) CommandEnded: {'returncode': 0}
+[112.255050] (linkhand_retarget) JobEnded: {'identifier': 'linkhand_retarget', 'rc': 0}
+[112.346214] (-) TimerEvent: {}
+[112.446428] (-) TimerEvent: {}
+[112.546669] (-) TimerEvent: {}
+[112.646866] (-) TimerEvent: {}
+[112.686482] (inspire_interfaces) StdoutLine: {'line': b'[ 51%] Built target inspire_interfaces__rosidl_typesupport_fastrtps_c\n'}
+[112.746983] (-) TimerEvent: {}
+[112.847249] (-) TimerEvent: {}
+[112.947490] (-) TimerEvent: {}
+[113.047736] (-) TimerEvent: {}
+[113.147993] (-) TimerEvent: {}
+[113.248248] (-) TimerEvent: {}
+[113.348535] (-) TimerEvent: {}
+[113.448753] (-) TimerEvent: {}
+[113.549033] (-) TimerEvent: {}
+[113.649276] (-) TimerEvent: {}
+[113.749613] (-) TimerEvent: {}
+[113.849946] (-) TimerEvent: {}
+[113.950219] (-) TimerEvent: {}
+[114.050525] (-) TimerEvent: {}
+[114.150793] (-) TimerEvent: {}
+[114.251018] (-) TimerEvent: {}
+[114.351288] (-) TimerEvent: {}
+[114.451540] (-) TimerEvent: {}
+[114.551860] (-) TimerEvent: {}
+[114.578782] (inspire_interfaces) StdoutLine: {'line': b'[ 61%] Built target inspire_interfaces__rosidl_typesupport_c\n'}
+[114.651976] (-) TimerEvent: {}
+[114.752326] (-) TimerEvent: {}
+[114.852588] (-) TimerEvent: {}
+[114.952782] (-) TimerEvent: {}
+[115.053032] (-) TimerEvent: {}
+[115.153264] (-) TimerEvent: {}
+[115.253533] (-) TimerEvent: {}
+[115.353882] (-) TimerEvent: {}
+[115.423014] (inspire_interfaces) StdoutLine: {'line': b'[ 70%] Built target inspire_interfaces__rosidl_typesupport_introspection_c\n'}
+[115.442663] (inspire_interfaces) StdoutLine: {'line': b'[ 70%] Built target inspire_interfaces\n'}
+[115.453993] (-) TimerEvent: {}
+[115.554249] (-) TimerEvent: {}
+[115.654593] (-) TimerEvent: {}
+[115.754907] (-) TimerEvent: {}
+[115.855183] (-) TimerEvent: {}
+[116.205662] (inspire_interfaces) StdoutLine: {'line': b'[ 74%] Built target inspire_interfaces__py\n'}
+[116.205792] (-) TimerEvent: {}
+[116.305967] (-) TimerEvent: {}
+[116.406242] (-) TimerEvent: {}
+[116.506586] (-) TimerEvent: {}
+[116.606803] (-) TimerEvent: {}
+[116.707137] (-) TimerEvent: {}
+[116.807399] (-) TimerEvent: {}
+[116.907684] (-) TimerEvent: {}
+[117.007912] (-) TimerEvent: {}
+[117.108196] (-) TimerEvent: {}
+[117.208428] (-) TimerEvent: {}
+[117.308693] (-) TimerEvent: {}
+[117.408964] (-) TimerEvent: {}
+[117.509205] (-) TimerEvent: {}
+[117.609452] (-) TimerEvent: {}
+[117.709682] (-) TimerEvent: {}
+[117.809942] (-) TimerEvent: {}
+[117.910230] (-) TimerEvent: {}
+[118.010456] (-) TimerEvent: {}
+[118.110637] (-) TimerEvent: {}
+[118.210834] (-) TimerEvent: {}
+[118.311096] (-) TimerEvent: {}
+[118.411359] (-) TimerEvent: {}
+[118.511633] (-) TimerEvent: {}
+[118.611821] (-) TimerEvent: {}
+[118.712044] (-) TimerEvent: {}
+[118.812291] (-) TimerEvent: {}
+[118.912630] (-) TimerEvent: {}
+[119.012860] (-) TimerEvent: {}
+[119.113088] (-) TimerEvent: {}
+[119.213364] (-) TimerEvent: {}
+[119.313683] (-) TimerEvent: {}
+[119.413904] (-) TimerEvent: {}
+[119.514167] (-) TimerEvent: {}
+[119.614418] (-) TimerEvent: {}
+[119.714661] (-) TimerEvent: {}
+[119.814931] (-) TimerEvent: {}
+[119.915252] (-) TimerEvent: {}
+[120.015488] (-) TimerEvent: {}
+[120.115864] (-) TimerEvent: {}
+[120.216199] (-) TimerEvent: {}
+[120.316546] (-) TimerEvent: {}
+[120.434976] (inspire_interfaces) StdoutLine: {'line': b'[ 80%] Built target inspire_interfaces__rosidl_generator_py\n'}
+[120.435075] (-) TimerEvent: {}
+[120.535349] (-) TimerEvent: {}
+[120.635702] (-) TimerEvent: {}
+[120.690770] (inspire_interfaces) StdoutLine: {'line': b'[ 87%] Built target inspire_interfaces__rosidl_typesupport_fastrtps_c__pyext\n'}
+[120.735787] (-) TimerEvent: {}
+[120.836130] (-) TimerEvent: {}
+[120.936373] (-) TimerEvent: {}
+[120.945769] (inspire_interfaces) StdoutLine: {'line': b'[ 93%] Built target inspire_interfaces__rosidl_typesupport_c__pyext\n'}
+[121.036629] (-) TimerEvent: {}
+[121.104386] (inspire_interfaces) StdoutLine: {'line': b'[100%] Built target inspire_interfaces__rosidl_typesupport_introspection_c__pyext\n'}
+[121.114130] (inspire_interfaces) CommandEnded: {'returncode': 0}
+[121.136695] (-) TimerEvent: {}
+[121.236895] (-) TimerEvent: {}
+[121.337167] (-) TimerEvent: {}
+[121.338199] (inspire_interfaces) JobProgress: {'identifier': 'inspire_interfaces', 'progress': 'install'}
+[121.437410] (-) TimerEvent: {}
+[121.537776] (-) TimerEvent: {}
+[121.570243] (inspire_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/s/test_ws/build/inspire_interfaces'], 'cwd': '/home/s/test_ws/build/inspire_interfaces', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('HTTPS_PROXY', 'http://127.0.0.1:7897/'), ('no_proxy', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,::1'), ('LANGUAGE', 'zh_CN:en'), ('USER', 's'), ('LC_TIME', 'zh_CN.UTF-8'), ('all_proxy', 'socks://127.0.0.1:7897/'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/s/Qt/6.10.1/gcc_64/lib:/home/s/moveit2_ws/install/robotiq_driver/lib:/home/s/moveit2_ws/install/serial/lib:/home/s/moveit2_ws/install/moveit_visual_tools/lib:/home/s/moveit2_ws/install/rviz_visual_tools/lib:/home/s/moveit2_ws/install/moveit_task_constructor_demo/lib:/home/s/moveit2_ws/install/moveit_task_constructor_visualization/lib:/home/s/moveit2_ws/install/moveit_task_constructor_capabilities/lib:/home/s/moveit2_ws/install/moveit_task_constructor_core/lib:/home/s/moveit2_ws/install/rviz_marker_tools/lib:/home/s/moveit2_ws/install/robotiq_controllers/lib:/home/s/moveit2_ws/install/pilz_industrial_motion_planner_testutils/lib:/home/s/moveit2_ws/install/pilz_industrial_motion_planner/lib:/home/s/moveit2_ws/install/moveit_task_constructor_msgs/lib:/home/s/moveit2_ws/install/moveit_ros_control_interface/lib:/home/s/moveit2_ws/install/moveit_simple_controller_manager/lib:/home/s/moveit2_ws/install/moveit_setup_assistant/lib:/home/s/moveit2_ws/install/moveit_setup_srdf_plugins/lib:/home/s/moveit2_ws/install/moveit_setup_core_plugins/lib:/home/s/moveit2_ws/install/moveit_setup_controllers/lib:/home/s/moveit2_ws/install/moveit_setup_app_plugins/lib:/home/s/moveit2_ws/install/moveit_setup_framework/lib:/home/s/moveit2_ws/install/moveit_servo/lib:/home/s/moveit2_ws/install/moveit_ros_trajectory_cache/lib:/home/s/moveit2_ws/install/moveit_ros_visualization/lib:/home/s/moveit2_ws/install/moveit_py/lib:/home/s/moveit2_ws/install/moveit_hybrid_planning/lib:/home/s/moveit2_ws/install/moveit_ros_planning_interface/lib:/home/s/moveit2_ws/install/moveit_ros_benchmarks/lib:/home/s/moveit2_ws/install/moveit_ros_warehouse/lib:/home/s/moveit2_ws/install/moveit_ros_robot_interaction/lib:/home/s/moveit2_ws/install/moveit_ros_perception/lib:/home/s/moveit2_ws/install/moveit_ros_move_group/lib:/home/s/moveit2_ws/install/moveit_planners_ompl/lib:/home/s/moveit2_ws/install/moveit_kinematics/lib:/home/s/moveit2_ws/install/moveit_ros_planning/lib:/home/s/moveit2_ws/install/moveit_ros_occupancy_map_monitor/lib:/home/s/moveit2_ws/install/moveit_resources_prbt_ikfast_manipulator_plugin/lib:/home/s/moveit2_ws/install/moveit_planners_stomp/lib:/home/s/moveit2_ws/install/moveit_planners_chomp/lib:/home/s/moveit2_ws/install/chomp_motion_planner/lib:/home/s/moveit2_ws/install/moveit_core/lib:/home/s/moveit2_ws/install/moveit_msgs/lib:/home/s/moveit2_ws/install/kortex_driver/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/s'), ('CONDA_SHLVL', '0'), ('DESKTOP_SESSION', 'ubuntu'), ('NO_PROXY', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,::1'), ('NVM_BIN', '/home/s/.nvm/versions/node/v24.11.1/bin'), ('NVM_INC', '/home/s/.nvm/versions/node/v24.11.1/include/node'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '1515'), ('QML2_IMPORT_PATH', '/home/s/Qt/6.10.1/gcc_64/qml:'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=cfcd7b7a2899a43bd6196fc66928fdda'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/s/miniconda'), ('NVM_DIR', '/home/s/.nvm'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('https_proxy', 'http://127.0.0.1:7897/'), ('COLCON_PREFIX_PATH', '/home/s/moveit2_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 's'), ('QT610_HOME', '/home/s/Qt/6.10.1/gcc_64'), ('ALL_PROXY', 'socks://127.0.0.1:7897/'), ('http_proxy', 'http://127.0.0.1:7897/'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 's'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/s/Qt/6.10.1/gcc_64/bin:/home/s/.nvm/versions/node/v24.11.1/bin:/home/s/moveit2_ws/install/moveit_core/bin:/home/s/miniconda/condabin:/opt/ros/humble/bin:/home/s/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/WP:@/tmp/.ICE-unix/1515,unix/WP:/tmp/.ICE-unix/1515'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/97babe6e_18c7_40f9_b0ab_6e76572dcc29'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.55SWG3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.141'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/s/moveit2_ws/install/robotiq_hardware_tests:/home/s/moveit2_ws/install/robotiq_driver:/home/s/moveit2_ws/install/serial:/home/s/moveit2_ws/install/moveit2_tutorials:/home/s/moveit2_ws/install/moveit_visual_tools:/home/s/moveit2_ws/install/rviz_visual_tools:/home/s/moveit2_ws/install/moveit_task_constructor_demo:/home/s/moveit2_ws/install/moveit_task_constructor_visualization:/home/s/moveit2_ws/install/moveit_task_constructor_capabilities:/home/s/moveit2_ws/install/moveit_task_constructor_core:/home/s/moveit2_ws/install/rviz_marker_tools:/home/s/moveit2_ws/install/kortex_bringup:/home/s/moveit2_ws/install/kinova_gen3_lite_moveit_config:/home/s/moveit2_ws/install/kinova_gen3_7dof_robotiq_2f_85_moveit_config:/home/s/moveit2_ws/install/kinova_gen3_6dof_robotiq_2f_85_moveit_config:/home/s/moveit2_ws/install/kortex_description:/home/s/moveit2_ws/install/robotiq_description:/home/s/moveit2_ws/install/robotiq_controllers:/home/s/moveit2_ws/install/pilz_industrial_motion_planner_testutils:/home/s/moveit2_ws/install/moveit_runtime:/home/s/moveit2_ws/install/moveit:/home/s/moveit2_ws/install/moveit_planners:/home/s/moveit2_ws/install/pilz_industrial_motion_planner:/home/s/moveit2_ws/install/moveit_task_constructor_msgs:/home/s/moveit2_ws/install/moveit_ros_control_interface:/home/s/moveit2_ws/install/moveit_plugins:/home/s/moveit2_ws/install/moveit_simple_controller_manager:/home/s/moveit2_ws/install/moveit_setup_assistant:/home/s/moveit2_ws/install/moveit_setup_srdf_plugins:/home/s/moveit2_ws/install/moveit_setup_core_plugins:/home/s/moveit2_ws/install/moveit_setup_controllers:/home/s/moveit2_ws/install/moveit_setup_app_plugins:/home/s/moveit2_ws/install/moveit_setup_framework:/home/s/moveit2_ws/install/moveit_servo:/home/s/moveit2_ws/install/moveit_ros_trajectory_cache:/home/s/moveit2_ws/install/moveit_ros:/home/s/moveit2_ws/install/moveit_ros_visualization:/home/s/moveit2_ws/install/moveit_py:/home/s/moveit2_ws/install/moveit_hybrid_planning:/home/s/moveit2_ws/install/moveit_ros_planning_interface:/home/s/moveit2_ws/install/moveit_ros_benchmarks:/home/s/moveit2_ws/install/moveit_ros_warehouse:/home/s/moveit2_ws/install/moveit_ros_robot_interaction:/home/s/moveit2_ws/install/moveit_ros_perception:/home/s/moveit2_ws/install/moveit_resources_prbt_pg70_support:/home/s/moveit2_ws/install/moveit_resources_prbt_moveit_config:/home/s/moveit2_ws/install/moveit_ros_move_group:/home/s/moveit2_ws/install/moveit_planners_ompl:/home/s/moveit2_ws/install/moveit_kinematics:/home/s/moveit2_ws/install/moveit_ros_planning:/home/s/moveit2_ws/install/moveit_ros_occupancy_map_monitor:/home/s/moveit2_ws/install/moveit_resources_prbt_support:/home/s/moveit2_ws/install/moveit_resources_prbt_ikfast_manipulator_plugin:/home/s/moveit2_ws/install/moveit_resources:/home/s/moveit2_ws/install/moveit_resources_pr2_description:/home/s/moveit2_ws/install/moveit_resources_panda_moveit_config:/home/s/moveit2_ws/install/dual_arm_panda_moveit_config:/home/s/moveit2_ws/install/moveit_resources_panda_description:/home/s/moveit2_ws/install/moveit_resources_fanuc_moveit_config:/home/s/moveit2_ws/install/moveit_resources_fanuc_description:/home/s/moveit2_ws/install/moveit_planners_stomp:/home/s/moveit2_ws/install/moveit_planners_chomp:/home/s/moveit2_ws/install/chomp_motion_planner:/home/s/moveit2_ws/install/moveit_core:/home/s/moveit2_ws/install/moveit_msgs:/home/s/moveit2_ws/install/moveit_configs_utils:/home/s/moveit2_ws/install/moveit_common:/home/s/moveit2_ws/install/kortex_driver:/home/s/moveit2_ws/install/kortex_api:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/s/miniconda/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CMAKE_MODULE_PATH', '/home/s/moveit2_ws/install/moveit_task_constructor_core/share/moveit_task_constructor_core/cmake'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('_CONDA_EXE', '/home/s/miniconda/bin/conda'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/s/test_ws/build/inspire_interfaces'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/s/miniconda/bin/conda'), ('CLUTTER_IM_MODULE', 'fcitx'), ('NVM_CD_FLAGS', ''), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=cfcd7b7a2899a43bd6196fc66928fdda'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/s/moveit2_ws/install/moveit_task_constructor_core/local/lib/python3.10/dist-packages:/home/s/moveit2_ws/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages:/home/s/moveit2_ws/install/moveit_py/local/lib/python3.10/dist-packages:/home/s/moveit2_ws/install/moveit_msgs/local/lib/python3.10/dist-packages:/home/s/moveit2_ws/install/moveit_configs_utils/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7897/'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('FFMPEG_BIN', '/usr/bin/ffmpeg'), ('LC_PAPER', 'zh_CN.UTF-8'), ('QT_PLUGIN_PATH', '/home/s/Qt/6.10.1/gcc_64/plugins:'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/s/Qt/6.10.1/gcc_64/lib/cmake:/home/s/moveit2_ws/install/robotiq_hardware_tests:/home/s/moveit2_ws/install/robotiq_driver:/home/s/moveit2_ws/install/serial:/home/s/moveit2_ws/install/moveit2_tutorials:/home/s/moveit2_ws/install/moveit_visual_tools:/home/s/moveit2_ws/install/rviz_visual_tools:/home/s/moveit2_ws/install/moveit_task_constructor_demo:/home/s/moveit2_ws/install/moveit_task_constructor_visualization:/home/s/moveit2_ws/install/moveit_task_constructor_capabilities:/home/s/moveit2_ws/install/moveit_task_constructor_core:/home/s/moveit2_ws/install/moveit_configs_utils:/opt/ros/humble:/home/s/moveit2_ws/install/rviz_marker_tools:/home/s/moveit2_ws/install/kortex_bringup:/home/s/moveit2_ws/install/kinova_gen3_lite_moveit_config:/home/s/moveit2_ws/install/kinova_gen3_7dof_robotiq_2f_85_moveit_config:/home/s/moveit2_ws/install/kinova_gen3_6dof_robotiq_2f_85_moveit_config:/home/s/moveit2_ws/install/kortex_description:/home/s/moveit2_ws/install/robotiq_description:/home/s/moveit2_ws/install/robotiq_controllers:/home/s/moveit2_ws/install/pilz_industrial_motion_planner_testutils:/home/s/moveit2_ws/install/moveit_runtime:/home/s/moveit2_ws/install/moveit:/home/s/moveit2_ws/install/moveit_planners:/home/s/moveit2_ws/install/pilz_industrial_motion_planner:/home/s/moveit2_ws/install/moveit_task_constructor_msgs:/home/s/moveit2_ws/install/moveit_ros_control_interface:/home/s/moveit2_ws/install/moveit_plugins:/home/s/moveit2_ws/install/moveit_simple_controller_manager:/home/s/moveit2_ws/install/moveit_setup_assistant:/home/s/moveit2_ws/install/moveit_setup_srdf_plugins:/home/s/moveit2_ws/install/moveit_setup_core_plugins:/home/s/moveit2_ws/install/moveit_setup_controllers:/home/s/moveit2_ws/install/moveit_setup_app_plugins:/home/s/moveit2_ws/install/moveit_setup_framework:/home/s/moveit2_ws/install/moveit_servo:/home/s/moveit2_ws/install/moveit_ros_trajectory_cache:/home/s/moveit2_ws/install/moveit_ros:/home/s/moveit2_ws/install/moveit_ros_visualization:/home/s/moveit2_ws/install/moveit_py:/home/s/moveit2_ws/install/moveit_hybrid_planning:/home/s/moveit2_ws/install/moveit_ros_planning_interface:/home/s/moveit2_ws/install/moveit_ros_benchmarks:/home/s/moveit2_ws/install/moveit_ros_warehouse:/home/s/moveit2_ws/install/moveit_ros_robot_interaction:/home/s/moveit2_ws/install/moveit_ros_perception:/home/s/moveit2_ws/install/moveit_resources_prbt_pg70_support:/home/s/moveit2_ws/install/moveit_resources_prbt_moveit_config:/home/s/moveit2_ws/install/moveit_ros_move_group:/home/s/moveit2_ws/install/moveit_planners_ompl:/home/s/moveit2_ws/install/moveit_kinematics:/home/s/moveit2_ws/install/moveit_ros_planning:/home/s/moveit2_ws/install/moveit_ros_occupancy_map_monitor:/home/s/moveit2_ws/install/moveit_resources_prbt_support:/home/s/moveit2_ws/install/moveit_resources_prbt_ikfast_manipulator_plugin:/home/s/moveit2_ws/install/moveit_resources:/home/s/moveit2_ws/install/moveit_resources_pr2_description:/home/s/moveit2_ws/install/moveit_resources_panda_moveit_config:/home/s/moveit2_ws/install/dual_arm_panda_moveit_config:/home/s/moveit2_ws/install/moveit_resources_panda_description:/home/s/moveit2_ws/install/moveit_resources_fanuc_moveit_config:/home/s/moveit2_ws/install/moveit_resources_fanuc_description:/home/s/moveit2_ws/install/moveit_planners_stomp:/home/s/moveit2_ws/install/moveit_planners_chomp:/home/s/moveit2_ws/install/chomp_motion_planner:/home/s/moveit2_ws/install/moveit_core:/home/s/moveit2_ws/install/moveit_msgs:/home/s/moveit2_ws/install/moveit_common:/home/s/moveit2_ws/install/kortex_driver:/home/s/moveit2_ws/install/kortex_api')]), 'shell': False}
+[121.637982] (-) TimerEvent: {}
+[121.698334] (inspire_interfaces) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[121.738170] (-) TimerEvent: {}
+[121.838500] (-) TimerEvent: {}
+[121.938848] (-) TimerEvent: {}
+[122.031745] (inspire_interfaces) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[122.031930] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/share/ament_index/resource_index/rosidl_interfaces/inspire_interfaces\n'}
+[122.038958] (-) TimerEvent: {}
+[122.139197] (-) TimerEvent: {}
+[122.203805] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/include/inspire_interfaces/inspire_interfaces/msg/detail/u_int16x6__functions.h\n'}
+[122.203991] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/include/inspire_interfaces/inspire_interfaces/msg/detail/u_int16x6__struct.h\n'}
+[122.204027] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/include/inspire_interfaces/inspire_interfaces/msg/detail/u_int16x6__type_support.h\n'}
+[122.204058] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/include/inspire_interfaces/inspire_interfaces/msg/rosidl_generator_c__visibility_control.h\n'}
+[122.204088] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/include/inspire_interfaces/inspire_interfaces/msg/u_int16x6.h\n'}
+[122.204119] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/share/inspire_interfaces/environment/library_path.sh\n'}
+[122.204147] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/share/inspire_interfaces/environment/library_path.dsv\n'}
+[122.204269] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/include/inspire_interfaces/inspire_interfaces/msg/detail/u_int16x6__rosidl_typesupport_fastrtps_c.h\n'}
+[122.204314] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/include/inspire_interfaces/inspire_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[122.204370] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/include/inspire_interfaces/inspire_interfaces/msg/detail/u_int16x6__builder.hpp\n'}
+[122.204429] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/include/inspire_interfaces/inspire_interfaces/msg/detail/u_int16x6__struct.hpp\n'}
+[122.204478] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/include/inspire_interfaces/inspire_interfaces/msg/detail/u_int16x6__traits.hpp\n'}
+[122.204524] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/include/inspire_interfaces/inspire_interfaces/msg/detail/u_int16x6__type_support.hpp\n'}
+[122.204580] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/include/inspire_interfaces/inspire_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[122.204628] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/include/inspire_interfaces/inspire_interfaces/msg/u_int16x6.hpp\n'}
+[122.204819] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/include/inspire_interfaces/inspire_interfaces/msg/detail/u_int16x6__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[122.204868] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/include/inspire_interfaces/inspire_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[122.205029] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/include/inspire_interfaces/inspire_interfaces/msg/detail/u_int16x6__rosidl_typesupport_introspection_c.h\n'}
+[122.205143] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/include/inspire_interfaces/inspire_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[122.205264] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/include/inspire_interfaces/inspire_interfaces/msg/detail/u_int16x6__rosidl_typesupport_introspection_cpp.hpp\n'}
+[122.205349] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/share/inspire_interfaces/environment/pythonpath.sh\n'}
+[122.205432] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/share/inspire_interfaces/environment/pythonpath.dsv\n'}
+[122.205589] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/local/lib/python3.10/dist-packages/inspire_interfaces-0.0.0-py3.10.egg-info/PKG-INFO\n'}
+[122.205661] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/local/lib/python3.10/dist-packages/inspire_interfaces-0.0.0-py3.10.egg-info/SOURCES.txt\n'}
+[122.205876] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/local/lib/python3.10/dist-packages/inspire_interfaces-0.0.0-py3.10.egg-info/dependency_links.txt\n'}
+[122.205919] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/local/lib/python3.10/dist-packages/inspire_interfaces-0.0.0-py3.10.egg-info/top_level.txt\n'}
+[122.206116] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/local/lib/python3.10/dist-packages/inspire_interfaces/__init__.py\n'}
+[122.206176] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/local/lib/python3.10/dist-packages/inspire_interfaces/_inspire_interfaces_s.ep.rosidl_typesupport_c.c\n'}
+[122.206210] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/local/lib/python3.10/dist-packages/inspire_interfaces/_inspire_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[122.206255] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/local/lib/python3.10/dist-packages/inspire_interfaces/_inspire_interfaces_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[122.206284] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/local/lib/python3.10/dist-packages/inspire_interfaces/inspire_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[122.206331] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/local/lib/python3.10/dist-packages/inspire_interfaces/inspire_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[122.206370] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/local/lib/python3.10/dist-packages/inspire_interfaces/inspire_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[122.206410] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/local/lib/python3.10/dist-packages/inspire_interfaces/libinspire_interfaces__rosidl_generator_py.so\n'}
+[122.206451] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/local/lib/python3.10/dist-packages/inspire_interfaces/msg/__init__.py\n'}
+[122.206487] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/local/lib/python3.10/dist-packages/inspire_interfaces/msg/_u_int16x6.py\n'}
+[122.206522] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/local/lib/python3.10/dist-packages/inspire_interfaces/msg/_u_int16x6_s.c\n'}
+[122.239329] (-) TimerEvent: {}
+[122.339540] (-) TimerEvent: {}
+[122.439851] (-) TimerEvent: {}
+[122.481160] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/local/lib/python3.10/dist-packages/inspire_interfaces/inspire_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[122.515293] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/local/lib/python3.10/dist-packages/inspire_interfaces/inspire_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[122.539919] (-) TimerEvent: {}
+[122.553758] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/local/lib/python3.10/dist-packages/inspire_interfaces/inspire_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[122.553851] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/share/inspire_interfaces/msg/UInt16x6.idl\n'}
+[122.553979] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/share/inspire_interfaces/msg/UInt16x6.msg\n'}
+[122.554110] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/share/ament_index/resource_index/package_run_dependencies/inspire_interfaces\n'}
+[122.554151] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/share/ament_index/resource_index/parent_prefix_path/inspire_interfaces\n'}
+[122.554192] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/share/inspire_interfaces/environment/ament_prefix_path.sh\n'}
+[122.554234] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/share/inspire_interfaces/environment/ament_prefix_path.dsv\n'}
+[122.554270] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/share/inspire_interfaces/environment/path.sh\n'}
+[122.554296] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/share/inspire_interfaces/environment/path.dsv\n'}
+[122.554329] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/share/inspire_interfaces/local_setup.bash\n'}
+[122.554357] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/share/inspire_interfaces/local_setup.sh\n'}
+[122.554401] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/share/inspire_interfaces/local_setup.zsh\n'}
+[122.554435] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/share/inspire_interfaces/local_setup.dsv\n'}
+[122.554475] (inspire_interfaces) StdoutLine: {'line': b'-- Symlinking: /home/s/test_ws/install/inspire_interfaces/share/inspire_interfaces/package.dsv\n'}
+[122.565275] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/share/ament_index/resource_index/packages/inspire_interfaces\n'}
+[122.565374] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/share/inspire_interfaces/cmake/rosidl_cmake-extras.cmake\n'}
+[122.565418] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/share/inspire_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[122.565449] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/share/inspire_interfaces/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[122.565489] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/share/inspire_interfaces/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[122.565517] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/share/inspire_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[122.565556] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/share/inspire_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[122.565606] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/share/inspire_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[122.565670] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/share/inspire_interfaces/cmake/inspire_interfacesConfig.cmake\n'}
+[122.565715] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/share/inspire_interfaces/cmake/inspire_interfacesConfig-version.cmake\n'}
+[122.565781] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire_interfaces/share/inspire_interfaces/package.xml\n'}
+[122.640058] (-) TimerEvent: {}
+[122.694818] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/s/test_ws/install/inspire_interfaces/lib/libinspire_interfaces__rosidl_generator_c.so\n'}
+[122.740234] (-) TimerEvent: {}
+[122.813904] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/s/test_ws/install/inspire_interfaces/lib/libinspire_interfaces__rosidl_typesupport_fastrtps_c.so\n'}
+[122.840453] (-) TimerEvent: {}
+[122.940737] (-) TimerEvent: {}
+[123.041071] (-) TimerEvent: {}
+[123.141342] (-) TimerEvent: {}
+[123.170291] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/s/test_ws/install/inspire_interfaces/lib/libinspire_interfaces__rosidl_typesupport_fastrtps_cpp.so\n'}
+[123.241489] (-) TimerEvent: {}
+[123.273054] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/s/test_ws/install/inspire_interfaces/lib/libinspire_interfaces__rosidl_typesupport_introspection_c.so\n'}
+[123.341687] (-) TimerEvent: {}
+[123.415664] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/s/test_ws/install/inspire_interfaces/lib/libinspire_interfaces__rosidl_typesupport_c.so\n'}
+[123.415861] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/s/test_ws/install/inspire_interfaces/lib/libinspire_interfaces__rosidl_typesupport_introspection_cpp.so\n'}
+[123.441744] (-) TimerEvent: {}
+[123.494207] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/s/test_ws/install/inspire_interfaces/lib/libinspire_interfaces__rosidl_typesupport_cpp.so\n'}
+[123.541975] (-) TimerEvent: {}
+[123.642183] (-) TimerEvent: {}
+[123.742434] (-) TimerEvent: {}
+[123.842669] (-) TimerEvent: {}
+[123.942997] (-) TimerEvent: {}
+[124.043321] (-) TimerEvent: {}
+[124.143631] (-) TimerEvent: {}
+[124.227782] (inspire_interfaces) StdoutLine: {'line': b"Listing '/home/s/test_ws/install/inspire_interfaces/local/lib/python3.10/dist-packages/inspire_interfaces'...\n"}
+[124.227906] (inspire_interfaces) StdoutLine: {'line': b"Listing '/home/s/test_ws/install/inspire_interfaces/local/lib/python3.10/dist-packages/inspire_interfaces/msg'...\n"}
+[124.243700] (-) TimerEvent: {}
+[124.341723] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/s/test_ws/install/inspire_interfaces/lib/libinspire_interfaces__rosidl_generator_py.so\n'}
+[124.343754] (-) TimerEvent: {}
+[124.361637] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/s/test_ws/install/inspire_interfaces/share/inspire_interfaces/cmake/export_inspire_interfaces__rosidl_generator_cExport.cmake\n'}
+[124.361735] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/s/test_ws/install/inspire_interfaces/share/inspire_interfaces/cmake/export_inspire_interfaces__rosidl_generator_cExport-noconfig.cmake\n'}
+[124.402902] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/s/test_ws/install/inspire_interfaces/share/inspire_interfaces/cmake/export_inspire_interfaces__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[124.403016] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/s/test_ws/install/inspire_interfaces/share/inspire_interfaces/cmake/export_inspire_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[124.418546] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/s/test_ws/install/inspire_interfaces/share/inspire_interfaces/cmake/export_inspire_interfaces__rosidl_generator_cppExport.cmake\n'}
+[124.443834] (-) TimerEvent: {}
+[124.461561] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/s/test_ws/install/inspire_interfaces/share/inspire_interfaces/cmake/export_inspire_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[124.461674] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/s/test_ws/install/inspire_interfaces/share/inspire_interfaces/cmake/export_inspire_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[124.543936] (-) TimerEvent: {}
+[124.573025] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/s/test_ws/install/inspire_interfaces/share/inspire_interfaces/cmake/inspire_interfaces__rosidl_typesupport_introspection_cExport.cmake\n'}
+[124.573138] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/s/test_ws/install/inspire_interfaces/share/inspire_interfaces/cmake/inspire_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[124.607461] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/s/test_ws/install/inspire_interfaces/share/inspire_interfaces/cmake/inspire_interfaces__rosidl_typesupport_cExport.cmake\n'}
+[124.607567] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/s/test_ws/install/inspire_interfaces/share/inspire_interfaces/cmake/inspire_interfaces__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[124.644058] (-) TimerEvent: {}
+[124.684355] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/s/test_ws/install/inspire_interfaces/share/inspire_interfaces/cmake/inspire_interfaces__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[124.684486] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/s/test_ws/install/inspire_interfaces/share/inspire_interfaces/cmake/inspire_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[124.744190] (-) TimerEvent: {}
+[124.839965] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/s/test_ws/install/inspire_interfaces/share/inspire_interfaces/cmake/inspire_interfaces__rosidl_typesupport_cppExport.cmake\n'}
+[124.840101] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/s/test_ws/install/inspire_interfaces/share/inspire_interfaces/cmake/inspire_interfaces__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[124.844315] (-) TimerEvent: {}
+[124.874031] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/s/test_ws/install/inspire_interfaces/share/inspire_interfaces/cmake/export_inspire_interfaces__rosidl_generator_pyExport.cmake\n'}
+[124.874139] (inspire_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/s/test_ws/install/inspire_interfaces/share/inspire_interfaces/cmake/export_inspire_interfaces__rosidl_generator_pyExport-noconfig.cmake\n'}
+[124.922710] (inspire_interfaces) CommandEnded: {'returncode': 0}
+[124.944447] (-) TimerEvent: {}
+[125.044596] (-) TimerEvent: {}
+[125.104095] (inspire_interfaces) JobEnded: {'identifier': 'inspire_interfaces', 'rc': 0}
+[125.128838] (inspire) JobStarted: {'identifier': 'inspire'}
+[125.144685] (-) TimerEvent: {}
+[125.244938] (-) TimerEvent: {}
+[125.345183] (-) TimerEvent: {}
+[125.415831] (inspire_bridge) JobStarted: {'identifier': 'inspire_bridge'}
+[125.445311] (-) TimerEvent: {}
+[125.545499] (-) TimerEvent: {}
+[125.645785] (-) TimerEvent: {}
+[125.746017] (-) TimerEvent: {}
+[125.846333] (-) TimerEvent: {}
+[125.881875] (inspire) JobProgress: {'identifier': 'inspire', 'progress': 'cmake'}
+[125.946440] (-) TimerEvent: {}
+[126.046657] (-) TimerEvent: {}
+[126.146888] (-) TimerEvent: {}
+[126.166120] (inspire) JobProgress: {'identifier': 'inspire', 'progress': 'build'}
+[126.166459] (inspire) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/s/test_ws/build/inspire', '--', '-j20', '-l20'], 'cwd': '/home/s/test_ws/build/inspire', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('HTTPS_PROXY', 'http://127.0.0.1:7897/'), ('no_proxy', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,::1'), ('LANGUAGE', 'zh_CN:en'), ('USER', 's'), ('LC_TIME', 'zh_CN.UTF-8'), ('all_proxy', 'socks://127.0.0.1:7897/'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/s/test_ws/install/inspire_interfaces/lib:/home/s/Qt/6.10.1/gcc_64/lib:/home/s/moveit2_ws/install/robotiq_driver/lib:/home/s/moveit2_ws/install/serial/lib:/home/s/moveit2_ws/install/moveit_visual_tools/lib:/home/s/moveit2_ws/install/rviz_visual_tools/lib:/home/s/moveit2_ws/install/moveit_task_constructor_demo/lib:/home/s/moveit2_ws/install/moveit_task_constructor_visualization/lib:/home/s/moveit2_ws/install/moveit_task_constructor_capabilities/lib:/home/s/moveit2_ws/install/moveit_task_constructor_core/lib:/home/s/moveit2_ws/install/rviz_marker_tools/lib:/home/s/moveit2_ws/install/robotiq_controllers/lib:/home/s/moveit2_ws/install/pilz_industrial_motion_planner_testutils/lib:/home/s/moveit2_ws/install/pilz_industrial_motion_planner/lib:/home/s/moveit2_ws/install/moveit_task_constructor_msgs/lib:/home/s/moveit2_ws/install/moveit_ros_control_interface/lib:/home/s/moveit2_ws/install/moveit_simple_controller_manager/lib:/home/s/moveit2_ws/install/moveit_setup_assistant/lib:/home/s/moveit2_ws/install/moveit_setup_srdf_plugins/lib:/home/s/moveit2_ws/install/moveit_setup_core_plugins/lib:/home/s/moveit2_ws/install/moveit_setup_controllers/lib:/home/s/moveit2_ws/install/moveit_setup_app_plugins/lib:/home/s/moveit2_ws/install/moveit_setup_framework/lib:/home/s/moveit2_ws/install/moveit_servo/lib:/home/s/moveit2_ws/install/moveit_ros_trajectory_cache/lib:/home/s/moveit2_ws/install/moveit_ros_visualization/lib:/home/s/moveit2_ws/install/moveit_py/lib:/home/s/moveit2_ws/install/moveit_hybrid_planning/lib:/home/s/moveit2_ws/install/moveit_ros_planning_interface/lib:/home/s/moveit2_ws/install/moveit_ros_benchmarks/lib:/home/s/moveit2_ws/install/moveit_ros_warehouse/lib:/home/s/moveit2_ws/install/moveit_ros_robot_interaction/lib:/home/s/moveit2_ws/install/moveit_ros_perception/lib:/home/s/moveit2_ws/install/moveit_ros_move_group/lib:/home/s/moveit2_ws/install/moveit_planners_ompl/lib:/home/s/moveit2_ws/install/moveit_kinematics/lib:/home/s/moveit2_ws/install/moveit_ros_planning/lib:/home/s/moveit2_ws/install/moveit_ros_occupancy_map_monitor/lib:/home/s/moveit2_ws/install/moveit_resources_prbt_ikfast_manipulator_plugin/lib:/home/s/moveit2_ws/install/moveit_planners_stomp/lib:/home/s/moveit2_ws/install/moveit_planners_chomp/lib:/home/s/moveit2_ws/install/chomp_motion_planner/lib:/home/s/moveit2_ws/install/moveit_core/lib:/home/s/moveit2_ws/install/moveit_msgs/lib:/home/s/moveit2_ws/install/kortex_driver/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/s'), ('CONDA_SHLVL', '0'), ('DESKTOP_SESSION', 'ubuntu'), ('NO_PROXY', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,::1'), ('NVM_BIN', '/home/s/.nvm/versions/node/v24.11.1/bin'), ('NVM_INC', '/home/s/.nvm/versions/node/v24.11.1/include/node'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '1515'), ('QML2_IMPORT_PATH', '/home/s/Qt/6.10.1/gcc_64/qml:'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=cfcd7b7a2899a43bd6196fc66928fdda'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/s/miniconda'), ('NVM_DIR', '/home/s/.nvm'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('https_proxy', 'http://127.0.0.1:7897/'), ('COLCON_PREFIX_PATH', '/home/s/moveit2_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 's'), ('QT610_HOME', '/home/s/Qt/6.10.1/gcc_64'), ('ALL_PROXY', 'socks://127.0.0.1:7897/'), ('http_proxy', 'http://127.0.0.1:7897/'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 's'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/s/Qt/6.10.1/gcc_64/bin:/home/s/.nvm/versions/node/v24.11.1/bin:/home/s/moveit2_ws/install/moveit_core/bin:/home/s/miniconda/condabin:/opt/ros/humble/bin:/home/s/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/WP:@/tmp/.ICE-unix/1515,unix/WP:/tmp/.ICE-unix/1515'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/97babe6e_18c7_40f9_b0ab_6e76572dcc29'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.55SWG3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.141'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/s/test_ws/install/inspire_interfaces:/home/s/moveit2_ws/install/robotiq_hardware_tests:/home/s/moveit2_ws/install/robotiq_driver:/home/s/moveit2_ws/install/serial:/home/s/moveit2_ws/install/moveit2_tutorials:/home/s/moveit2_ws/install/moveit_visual_tools:/home/s/moveit2_ws/install/rviz_visual_tools:/home/s/moveit2_ws/install/moveit_task_constructor_demo:/home/s/moveit2_ws/install/moveit_task_constructor_visualization:/home/s/moveit2_ws/install/moveit_task_constructor_capabilities:/home/s/moveit2_ws/install/moveit_task_constructor_core:/home/s/moveit2_ws/install/rviz_marker_tools:/home/s/moveit2_ws/install/kortex_bringup:/home/s/moveit2_ws/install/kinova_gen3_lite_moveit_config:/home/s/moveit2_ws/install/kinova_gen3_7dof_robotiq_2f_85_moveit_config:/home/s/moveit2_ws/install/kinova_gen3_6dof_robotiq_2f_85_moveit_config:/home/s/moveit2_ws/install/kortex_description:/home/s/moveit2_ws/install/robotiq_description:/home/s/moveit2_ws/install/robotiq_controllers:/home/s/moveit2_ws/install/pilz_industrial_motion_planner_testutils:/home/s/moveit2_ws/install/moveit_runtime:/home/s/moveit2_ws/install/moveit:/home/s/moveit2_ws/install/moveit_planners:/home/s/moveit2_ws/install/pilz_industrial_motion_planner:/home/s/moveit2_ws/install/moveit_task_constructor_msgs:/home/s/moveit2_ws/install/moveit_ros_control_interface:/home/s/moveit2_ws/install/moveit_plugins:/home/s/moveit2_ws/install/moveit_simple_controller_manager:/home/s/moveit2_ws/install/moveit_setup_assistant:/home/s/moveit2_ws/install/moveit_setup_srdf_plugins:/home/s/moveit2_ws/install/moveit_setup_core_plugins:/home/s/moveit2_ws/install/moveit_setup_controllers:/home/s/moveit2_ws/install/moveit_setup_app_plugins:/home/s/moveit2_ws/install/moveit_setup_framework:/home/s/moveit2_ws/install/moveit_servo:/home/s/moveit2_ws/install/moveit_ros_trajectory_cache:/home/s/moveit2_ws/install/moveit_ros:/home/s/moveit2_ws/install/moveit_ros_visualization:/home/s/moveit2_ws/install/moveit_py:/home/s/moveit2_ws/install/moveit_hybrid_planning:/home/s/moveit2_ws/install/moveit_ros_planning_interface:/home/s/moveit2_ws/install/moveit_ros_benchmarks:/home/s/moveit2_ws/install/moveit_ros_warehouse:/home/s/moveit2_ws/install/moveit_ros_robot_interaction:/home/s/moveit2_ws/install/moveit_ros_perception:/home/s/moveit2_ws/install/moveit_resources_prbt_pg70_support:/home/s/moveit2_ws/install/moveit_resources_prbt_moveit_config:/home/s/moveit2_ws/install/moveit_ros_move_group:/home/s/moveit2_ws/install/moveit_planners_ompl:/home/s/moveit2_ws/install/moveit_kinematics:/home/s/moveit2_ws/install/moveit_ros_planning:/home/s/moveit2_ws/install/moveit_ros_occupancy_map_monitor:/home/s/moveit2_ws/install/moveit_resources_prbt_support:/home/s/moveit2_ws/install/moveit_resources_prbt_ikfast_manipulator_plugin:/home/s/moveit2_ws/install/moveit_resources:/home/s/moveit2_ws/install/moveit_resources_pr2_description:/home/s/moveit2_ws/install/moveit_resources_panda_moveit_config:/home/s/moveit2_ws/install/dual_arm_panda_moveit_config:/home/s/moveit2_ws/install/moveit_resources_panda_description:/home/s/moveit2_ws/install/moveit_resources_fanuc_moveit_config:/home/s/moveit2_ws/install/moveit_resources_fanuc_description:/home/s/moveit2_ws/install/moveit_planners_stomp:/home/s/moveit2_ws/install/moveit_planners_chomp:/home/s/moveit2_ws/install/chomp_motion_planner:/home/s/moveit2_ws/install/moveit_core:/home/s/moveit2_ws/install/moveit_msgs:/home/s/moveit2_ws/install/moveit_configs_utils:/home/s/moveit2_ws/install/moveit_common:/home/s/moveit2_ws/install/kortex_driver:/home/s/moveit2_ws/install/kortex_api:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/s/miniconda/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CMAKE_MODULE_PATH', '/home/s/moveit2_ws/install/moveit_task_constructor_core/share/moveit_task_constructor_core/cmake'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('_CONDA_EXE', '/home/s/miniconda/bin/conda'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/s/test_ws/build/inspire'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/s/miniconda/bin/conda'), ('CLUTTER_IM_MODULE', 'fcitx'), ('NVM_CD_FLAGS', ''), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=cfcd7b7a2899a43bd6196fc66928fdda'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/s/test_ws/install/inspire_interfaces/local/lib/python3.10/dist-packages:/home/s/moveit2_ws/install/moveit_task_constructor_core/local/lib/python3.10/dist-packages:/home/s/moveit2_ws/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages:/home/s/moveit2_ws/install/moveit_py/local/lib/python3.10/dist-packages:/home/s/moveit2_ws/install/moveit_msgs/local/lib/python3.10/dist-packages:/home/s/moveit2_ws/install/moveit_configs_utils/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7897/'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('FFMPEG_BIN', '/usr/bin/ffmpeg'), ('LC_PAPER', 'zh_CN.UTF-8'), ('QT_PLUGIN_PATH', '/home/s/Qt/6.10.1/gcc_64/plugins:'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/s/test_ws/install/inspire_interfaces:/home/s/Qt/6.10.1/gcc_64/lib/cmake:/home/s/moveit2_ws/install/robotiq_hardware_tests:/home/s/moveit2_ws/install/robotiq_driver:/home/s/moveit2_ws/install/serial:/home/s/moveit2_ws/install/moveit2_tutorials:/home/s/moveit2_ws/install/moveit_visual_tools:/home/s/moveit2_ws/install/rviz_visual_tools:/home/s/moveit2_ws/install/moveit_task_constructor_demo:/home/s/moveit2_ws/install/moveit_task_constructor_visualization:/home/s/moveit2_ws/install/moveit_task_constructor_capabilities:/home/s/moveit2_ws/install/moveit_task_constructor_core:/home/s/moveit2_ws/install/moveit_configs_utils:/opt/ros/humble:/home/s/moveit2_ws/install/rviz_marker_tools:/home/s/moveit2_ws/install/kortex_bringup:/home/s/moveit2_ws/install/kinova_gen3_lite_moveit_config:/home/s/moveit2_ws/install/kinova_gen3_7dof_robotiq_2f_85_moveit_config:/home/s/moveit2_ws/install/kinova_gen3_6dof_robotiq_2f_85_moveit_config:/home/s/moveit2_ws/install/kortex_description:/home/s/moveit2_ws/install/robotiq_description:/home/s/moveit2_ws/install/robotiq_controllers:/home/s/moveit2_ws/install/pilz_industrial_motion_planner_testutils:/home/s/moveit2_ws/install/moveit_runtime:/home/s/moveit2_ws/install/moveit:/home/s/moveit2_ws/install/moveit_planners:/home/s/moveit2_ws/install/pilz_industrial_motion_planner:/home/s/moveit2_ws/install/moveit_task_constructor_msgs:/home/s/moveit2_ws/install/moveit_ros_control_interface:/home/s/moveit2_ws/install/moveit_plugins:/home/s/moveit2_ws/install/moveit_simple_controller_manager:/home/s/moveit2_ws/install/moveit_setup_assistant:/home/s/moveit2_ws/install/moveit_setup_srdf_plugins:/home/s/moveit2_ws/install/moveit_setup_core_plugins:/home/s/moveit2_ws/install/moveit_setup_controllers:/home/s/moveit2_ws/install/moveit_setup_app_plugins:/home/s/moveit2_ws/install/moveit_setup_framework:/home/s/moveit2_ws/install/moveit_servo:/home/s/moveit2_ws/install/moveit_ros_trajectory_cache:/home/s/moveit2_ws/install/moveit_ros:/home/s/moveit2_ws/install/moveit_ros_visualization:/home/s/moveit2_ws/install/moveit_py:/home/s/moveit2_ws/install/moveit_hybrid_planning:/home/s/moveit2_ws/install/moveit_ros_planning_interface:/home/s/moveit2_ws/install/moveit_ros_benchmarks:/home/s/moveit2_ws/install/moveit_ros_warehouse:/home/s/moveit2_ws/install/moveit_ros_robot_interaction:/home/s/moveit2_ws/install/moveit_ros_perception:/home/s/moveit2_ws/install/moveit_resources_prbt_pg70_support:/home/s/moveit2_ws/install/moveit_resources_prbt_moveit_config:/home/s/moveit2_ws/install/moveit_ros_move_group:/home/s/moveit2_ws/install/moveit_planners_ompl:/home/s/moveit2_ws/install/moveit_kinematics:/home/s/moveit2_ws/install/moveit_ros_planning:/home/s/moveit2_ws/install/moveit_ros_occupancy_map_monitor:/home/s/moveit2_ws/install/moveit_resources_prbt_support:/home/s/moveit2_ws/install/moveit_resources_prbt_ikfast_manipulator_plugin:/home/s/moveit2_ws/install/moveit_resources:/home/s/moveit2_ws/install/moveit_resources_pr2_description:/home/s/moveit2_ws/install/moveit_resources_panda_moveit_config:/home/s/moveit2_ws/install/dual_arm_panda_moveit_config:/home/s/moveit2_ws/install/moveit_resources_panda_description:/home/s/moveit2_ws/install/moveit_resources_fanuc_moveit_config:/home/s/moveit2_ws/install/moveit_resources_fanuc_description:/home/s/moveit2_ws/install/moveit_planners_stomp:/home/s/moveit2_ws/install/moveit_planners_chomp:/home/s/moveit2_ws/install/chomp_motion_planner:/home/s/moveit2_ws/install/moveit_core:/home/s/moveit2_ws/install/moveit_msgs:/home/s/moveit2_ws/install/moveit_common:/home/s/moveit2_ws/install/kortex_driver:/home/s/moveit2_ws/install/kortex_api')]), 'shell': False}
+[126.246974] (-) TimerEvent: {}
+[126.347234] (-) TimerEvent: {}
+[126.447561] (-) TimerEvent: {}
+[126.547776] (-) TimerEvent: {}
+[126.648112] (-) TimerEvent: {}
+[126.748309] (-) TimerEvent: {}
+[126.848538] (-) TimerEvent: {}
+[126.948738] (-) TimerEvent: {}
+[127.048946] (-) TimerEvent: {}
+[127.149204] (-) TimerEvent: {}
+[127.249464] (-) TimerEvent: {}
+[127.349667] (-) TimerEvent: {}
+[127.449857] (-) TimerEvent: {}
+[127.550178] (-) TimerEvent: {}
+[127.650379] (-) TimerEvent: {}
+[127.750765] (-) TimerEvent: {}
+[127.851118] (-) TimerEvent: {}
+[127.951466] (-) TimerEvent: {}
+[128.051716] (-) TimerEvent: {}
+[128.151923] (-) TimerEvent: {}
+[128.252118] (-) TimerEvent: {}
+[128.352428] (-) TimerEvent: {}
+[128.452679] (-) TimerEvent: {}
+[128.552879] (-) TimerEvent: {}
+[128.653143] (-) TimerEvent: {}
+[128.753349] (-) TimerEvent: {}
+[128.853618] (-) TimerEvent: {}
+[128.953992] (-) TimerEvent: {}
+[129.054248] (-) TimerEvent: {}
+[129.154509] (-) TimerEvent: {}
+[129.254749] (-) TimerEvent: {}
+[129.355087] (-) TimerEvent: {}
+[129.455361] (-) TimerEvent: {}
+[129.555737] (-) TimerEvent: {}
+[129.656077] (-) TimerEvent: {}
+[129.756446] (-) TimerEvent: {}
+[129.856783] (-) TimerEvent: {}
+[129.957133] (-) TimerEvent: {}
+[130.057419] (-) TimerEvent: {}
+[130.157672] (-) TimerEvent: {}
+[130.257984] (-) TimerEvent: {}
+[130.358246] (-) TimerEvent: {}
+[130.458641] (-) TimerEvent: {}
+[130.558988] (-) TimerEvent: {}
+[130.659304] (-) TimerEvent: {}
+[130.759629] (-) TimerEvent: {}
+[130.859898] (-) TimerEvent: {}
+[130.960239] (-) TimerEvent: {}
+[131.060578] (-) TimerEvent: {}
+[131.160906] (-) TimerEvent: {}
+[131.261280] (-) TimerEvent: {}
+[131.361623] (-) TimerEvent: {}
+[131.461964] (-) TimerEvent: {}
+[131.562309] (-) TimerEvent: {}
+[131.662682] (-) TimerEvent: {}
+[131.762968] (-) TimerEvent: {}
+[131.863245] (-) TimerEvent: {}
+[131.963591] (-) TimerEvent: {}
+[132.063823] (-) TimerEvent: {}
+[132.164035] (-) TimerEvent: {}
+[132.264402] (-) TimerEvent: {}
+[132.364721] (-) TimerEvent: {}
+[132.465048] (-) TimerEvent: {}
+[132.565347] (-) TimerEvent: {}
+[132.665686] (-) TimerEvent: {}
+[132.765991] (-) TimerEvent: {}
+[132.866326] (-) TimerEvent: {}
+[132.966677] (-) TimerEvent: {}
+[133.067044] (-) TimerEvent: {}
+[133.167297] (-) TimerEvent: {}
+[133.267685] (-) TimerEvent: {}
+[133.311138] (inspire_bridge) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/home/s/test_ws/build/inspire_bridge/build', '--no-deps', 'symlink_data'], 'cwd': '/home/s/test_ws/build/inspire_bridge', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'HTTPS_PROXY': 'http://127.0.0.1:7897/', 'no_proxy': 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,::1', 'LANGUAGE': 'zh_CN:en', 'USER': 's', 'LC_TIME': 'zh_CN.UTF-8', 'all_proxy': 'socks://127.0.0.1:7897/', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/s/test_ws/install/inspire_interfaces/lib:/home/s/Qt/6.10.1/gcc_64/lib:/home/s/moveit2_ws/install/robotiq_driver/lib:/home/s/moveit2_ws/install/serial/lib:/home/s/moveit2_ws/install/moveit_visual_tools/lib:/home/s/moveit2_ws/install/rviz_visual_tools/lib:/home/s/moveit2_ws/install/moveit_task_constructor_demo/lib:/home/s/moveit2_ws/install/moveit_task_constructor_visualization/lib:/home/s/moveit2_ws/install/moveit_task_constructor_capabilities/lib:/home/s/moveit2_ws/install/moveit_task_constructor_core/lib:/home/s/moveit2_ws/install/rviz_marker_tools/lib:/home/s/moveit2_ws/install/robotiq_controllers/lib:/home/s/moveit2_ws/install/pilz_industrial_motion_planner_testutils/lib:/home/s/moveit2_ws/install/pilz_industrial_motion_planner/lib:/home/s/moveit2_ws/install/moveit_task_constructor_msgs/lib:/home/s/moveit2_ws/install/moveit_ros_control_interface/lib:/home/s/moveit2_ws/install/moveit_simple_controller_manager/lib:/home/s/moveit2_ws/install/moveit_setup_assistant/lib:/home/s/moveit2_ws/install/moveit_setup_srdf_plugins/lib:/home/s/moveit2_ws/install/moveit_setup_core_plugins/lib:/home/s/moveit2_ws/install/moveit_setup_controllers/lib:/home/s/moveit2_ws/install/moveit_setup_app_plugins/lib:/home/s/moveit2_ws/install/moveit_setup_framework/lib:/home/s/moveit2_ws/install/moveit_servo/lib:/home/s/moveit2_ws/install/moveit_ros_trajectory_cache/lib:/home/s/moveit2_ws/install/moveit_ros_visualization/lib:/home/s/moveit2_ws/install/moveit_py/lib:/home/s/moveit2_ws/install/moveit_hybrid_planning/lib:/home/s/moveit2_ws/install/moveit_ros_planning_interface/lib:/home/s/moveit2_ws/install/moveit_ros_benchmarks/lib:/home/s/moveit2_ws/install/moveit_ros_warehouse/lib:/home/s/moveit2_ws/install/moveit_ros_robot_interaction/lib:/home/s/moveit2_ws/install/moveit_ros_perception/lib:/home/s/moveit2_ws/install/moveit_ros_move_group/lib:/home/s/moveit2_ws/install/moveit_planners_ompl/lib:/home/s/moveit2_ws/install/moveit_kinematics/lib:/home/s/moveit2_ws/install/moveit_ros_planning/lib:/home/s/moveit2_ws/install/moveit_ros_occupancy_map_monitor/lib:/home/s/moveit2_ws/install/moveit_resources_prbt_ikfast_manipulator_plugin/lib:/home/s/moveit2_ws/install/moveit_planners_stomp/lib:/home/s/moveit2_ws/install/moveit_planners_chomp/lib:/home/s/moveit2_ws/install/chomp_motion_planner/lib:/home/s/moveit2_ws/install/moveit_core/lib:/home/s/moveit2_ws/install/moveit_msgs/lib:/home/s/moveit2_ws/install/kortex_driver/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/s', 'CONDA_SHLVL': '0', 'DESKTOP_SESSION': 'ubuntu', 'NO_PROXY': 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,::1', 'NVM_BIN': '/home/s/.nvm/versions/node/v24.11.1/bin', 'NVM_INC': '/home/s/.nvm/versions/node/v24.11.1/include/node', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'LC_MONETARY': 'zh_CN.UTF-8', 'DBUS_STARTER_BUS_TYPE': 'session', 'SYSTEMD_EXEC_PID': '1515', 'QML2_IMPORT_PATH': '/home/s/Qt/6.10.1/gcc_64/qml:', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus,guid=cfcd7b7a2899a43bd6196fc66928fdda', 'COLORTERM': 'truecolor', '_CE_M': '', '_CONDA_ROOT': '/home/s/miniconda', 'NVM_DIR': '/home/s/.nvm', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'https_proxy': 'http://127.0.0.1:7897/', 'COLCON_PREFIX_PATH': '/home/s/moveit2_ws/install', 'ROS_DISTRO': 'humble', 'GTK_IM_MODULE': 'fcitx', 'LOGNAME': 's', 'QT610_HOME': '/home/s/Qt/6.10.1/gcc_64', 'ALL_PROXY': 'socks://127.0.0.1:7897/', 'http_proxy': 'http://127.0.0.1:7897/', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 's', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', '_CE_CONDA': '', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/home/s/Qt/6.10.1/gcc_64/bin:/home/s/.nvm/versions/node/v24.11.1/bin:/home/s/moveit2_ws/install/moveit_core/bin:/home/s/miniconda/condabin:/opt/ros/humble/bin:/home/s/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/WP:@/tmp/.ICE-unix/1515,unix/WP:/tmp/.ICE-unix/1515', 'PAPERSIZE': 'a4', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'zh_CN.UTF-8', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/97babe6e_18c7_40f9_b0ab_6e76572dcc29', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'zh_CN.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'LC_TELEPHONE': 'zh_CN.UTF-8', 'RMW_IMPLEMENTATION': 'rmw_cyclonedds_cpp', 'XMODIFIERS': '@im=fcitx', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.55SWG3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'GNOME_TERMINAL_SERVICE': ':1.141', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/s/test_ws/install/inspire_interfaces:/home/s/moveit2_ws/install/robotiq_hardware_tests:/home/s/moveit2_ws/install/robotiq_driver:/home/s/moveit2_ws/install/serial:/home/s/moveit2_ws/install/moveit2_tutorials:/home/s/moveit2_ws/install/moveit_visual_tools:/home/s/moveit2_ws/install/rviz_visual_tools:/home/s/moveit2_ws/install/moveit_task_constructor_demo:/home/s/moveit2_ws/install/moveit_task_constructor_visualization:/home/s/moveit2_ws/install/moveit_task_constructor_capabilities:/home/s/moveit2_ws/install/moveit_task_constructor_core:/home/s/moveit2_ws/install/rviz_marker_tools:/home/s/moveit2_ws/install/kortex_bringup:/home/s/moveit2_ws/install/kinova_gen3_lite_moveit_config:/home/s/moveit2_ws/install/kinova_gen3_7dof_robotiq_2f_85_moveit_config:/home/s/moveit2_ws/install/kinova_gen3_6dof_robotiq_2f_85_moveit_config:/home/s/moveit2_ws/install/kortex_description:/home/s/moveit2_ws/install/robotiq_description:/home/s/moveit2_ws/install/robotiq_controllers:/home/s/moveit2_ws/install/pilz_industrial_motion_planner_testutils:/home/s/moveit2_ws/install/moveit_runtime:/home/s/moveit2_ws/install/moveit:/home/s/moveit2_ws/install/moveit_planners:/home/s/moveit2_ws/install/pilz_industrial_motion_planner:/home/s/moveit2_ws/install/moveit_task_constructor_msgs:/home/s/moveit2_ws/install/moveit_ros_control_interface:/home/s/moveit2_ws/install/moveit_plugins:/home/s/moveit2_ws/install/moveit_simple_controller_manager:/home/s/moveit2_ws/install/moveit_setup_assistant:/home/s/moveit2_ws/install/moveit_setup_srdf_plugins:/home/s/moveit2_ws/install/moveit_setup_core_plugins:/home/s/moveit2_ws/install/moveit_setup_controllers:/home/s/moveit2_ws/install/moveit_setup_app_plugins:/home/s/moveit2_ws/install/moveit_setup_framework:/home/s/moveit2_ws/install/moveit_servo:/home/s/moveit2_ws/install/moveit_ros_trajectory_cache:/home/s/moveit2_ws/install/moveit_ros:/home/s/moveit2_ws/install/moveit_ros_visualization:/home/s/moveit2_ws/install/moveit_py:/home/s/moveit2_ws/install/moveit_hybrid_planning:/home/s/moveit2_ws/install/moveit_ros_planning_interface:/home/s/moveit2_ws/install/moveit_ros_benchmarks:/home/s/moveit2_ws/install/moveit_ros_warehouse:/home/s/moveit2_ws/install/moveit_ros_robot_interaction:/home/s/moveit2_ws/install/moveit_ros_perception:/home/s/moveit2_ws/install/moveit_resources_prbt_pg70_support:/home/s/moveit2_ws/install/moveit_resources_prbt_moveit_config:/home/s/moveit2_ws/install/moveit_ros_move_group:/home/s/moveit2_ws/install/moveit_planners_ompl:/home/s/moveit2_ws/install/moveit_kinematics:/home/s/moveit2_ws/install/moveit_ros_planning:/home/s/moveit2_ws/install/moveit_ros_occupancy_map_monitor:/home/s/moveit2_ws/install/moveit_resources_prbt_support:/home/s/moveit2_ws/install/moveit_resources_prbt_ikfast_manipulator_plugin:/home/s/moveit2_ws/install/moveit_resources:/home/s/moveit2_ws/install/moveit_resources_pr2_description:/home/s/moveit2_ws/install/moveit_resources_panda_moveit_config:/home/s/moveit2_ws/install/dual_arm_panda_moveit_config:/home/s/moveit2_ws/install/moveit_resources_panda_description:/home/s/moveit2_ws/install/moveit_resources_fanuc_moveit_config:/home/s/moveit2_ws/install/moveit_resources_fanuc_description:/home/s/moveit2_ws/install/moveit_planners_stomp:/home/s/moveit2_ws/install/moveit_planners_chomp:/home/s/moveit2_ws/install/chomp_motion_planner:/home/s/moveit2_ws/install/moveit_core:/home/s/moveit2_ws/install/moveit_msgs:/home/s/moveit2_ws/install/moveit_configs_utils:/home/s/moveit2_ws/install/moveit_common:/home/s/moveit2_ws/install/kortex_driver:/home/s/moveit2_ws/install/kortex_api:/opt/ros/humble', 'CONDA_PYTHON_EXE': '/home/s/miniconda/bin/python', 'SHELL': '/bin/bash', 'LC_NAME': 'zh_CN.UTF-8', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'CMAKE_MODULE_PATH': '/home/s/moveit2_ws/install/moveit_task_constructor_core/share/moveit_task_constructor_core/cmake', 'LC_MEASUREMENT': 'zh_CN.UTF-8', '_CONDA_EXE': '/home/s/miniconda/bin/conda', 'LC_IDENTIFICATION': 'zh_CN.UTF-8', 'QT_IM_MODULE': 'fcitx', 'PWD': '/home/s/test_ws/build/inspire_bridge', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'CONDA_EXE': '/home/s/miniconda/bin/conda', 'CLUTTER_IM_MODULE': 'fcitx', 'NVM_CD_FLAGS': '', 'DBUS_STARTER_ADDRESS': 'unix:path=/run/user/1000/bus,guid=cfcd7b7a2899a43bd6196fc66928fdda', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/s/test_ws/build/inspire_bridge/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/s/test_ws/install/inspire_bridge/lib/python3.10/site-packages:/home/s/test_ws/install/inspire_interfaces/local/lib/python3.10/dist-packages:/home/s/moveit2_ws/install/moveit_task_constructor_core/local/lib/python3.10/dist-packages:/home/s/moveit2_ws/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages:/home/s/moveit2_ws/install/moveit_py/local/lib/python3.10/dist-packages:/home/s/moveit2_ws/install/moveit_msgs/local/lib/python3.10/dist-packages:/home/s/moveit2_ws/install/moveit_configs_utils/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'HTTP_PROXY': 'http://127.0.0.1:7897/', 'LC_NUMERIC': 'zh_CN.UTF-8', 'FFMPEG_BIN': '/usr/bin/ffmpeg', 'LC_PAPER': 'zh_CN.UTF-8', 'QT_PLUGIN_PATH': '/home/s/Qt/6.10.1/gcc_64/plugins:', 'COLCON': '1', 'VTE_VERSION': '6800', 'CMAKE_PREFIX_PATH': '/home/s/test_ws/install/inspire_interfaces:/home/s/Qt/6.10.1/gcc_64/lib/cmake:/home/s/moveit2_ws/install/robotiq_hardware_tests:/home/s/moveit2_ws/install/robotiq_driver:/home/s/moveit2_ws/install/serial:/home/s/moveit2_ws/install/moveit2_tutorials:/home/s/moveit2_ws/install/moveit_visual_tools:/home/s/moveit2_ws/install/rviz_visual_tools:/home/s/moveit2_ws/install/moveit_task_constructor_demo:/home/s/moveit2_ws/install/moveit_task_constructor_visualization:/home/s/moveit2_ws/install/moveit_task_constructor_capabilities:/home/s/moveit2_ws/install/moveit_task_constructor_core:/home/s/moveit2_ws/install/rviz_marker_tools:/home/s/moveit2_ws/install/kortex_bringup:/home/s/moveit2_ws/install/kinova_gen3_lite_moveit_config:/home/s/moveit2_ws/install/kinova_gen3_7dof_robotiq_2f_85_moveit_config:/home/s/moveit2_ws/install/kinova_gen3_6dof_robotiq_2f_85_moveit_config:/home/s/moveit2_ws/install/kortex_description:/home/s/moveit2_ws/install/robotiq_description:/home/s/moveit2_ws/install/robotiq_controllers:/home/s/moveit2_ws/install/pilz_industrial_motion_planner_testutils:/home/s/moveit2_ws/install/moveit_runtime:/home/s/moveit2_ws/install/moveit:/home/s/moveit2_ws/install/moveit_planners:/home/s/moveit2_ws/install/pilz_industrial_motion_planner:/home/s/moveit2_ws/install/moveit_task_constructor_msgs:/home/s/moveit2_ws/install/moveit_ros_control_interface:/home/s/moveit2_ws/install/moveit_plugins:/home/s/moveit2_ws/install/moveit_simple_controller_manager:/home/s/moveit2_ws/install/moveit_setup_assistant:/home/s/moveit2_ws/install/moveit_setup_srdf_plugins:/home/s/moveit2_ws/install/moveit_setup_core_plugins:/home/s/moveit2_ws/install/moveit_setup_controllers:/home/s/moveit2_ws/install/moveit_setup_app_plugins:/home/s/moveit2_ws/install/moveit_setup_framework:/home/s/moveit2_ws/install/moveit_servo:/home/s/moveit2_ws/install/moveit_ros_trajectory_cache:/home/s/moveit2_ws/install/moveit_ros:/home/s/moveit2_ws/install/moveit_ros_visualization:/home/s/moveit2_ws/install/moveit_py:/home/s/moveit2_ws/install/moveit_hybrid_planning:/home/s/moveit2_ws/install/moveit_ros_planning_interface:/home/s/moveit2_ws/install/moveit_ros_benchmarks:/home/s/moveit2_ws/install/moveit_ros_warehouse:/home/s/moveit2_ws/install/moveit_ros_robot_interaction:/home/s/moveit2_ws/install/moveit_ros_perception:/home/s/moveit2_ws/install/moveit_resources_prbt_pg70_support:/home/s/moveit2_ws/install/moveit_resources_prbt_moveit_config:/home/s/moveit2_ws/install/moveit_ros_move_group:/home/s/moveit2_ws/install/moveit_planners_ompl:/home/s/moveit2_ws/install/moveit_kinematics:/home/s/moveit2_ws/install/moveit_ros_planning:/home/s/moveit2_ws/install/moveit_ros_occupancy_map_monitor:/home/s/moveit2_ws/install/moveit_resources_prbt_support:/home/s/moveit2_ws/install/moveit_resources_prbt_ikfast_manipulator_plugin:/home/s/moveit2_ws/install/moveit_resources:/home/s/moveit2_ws/install/moveit_resources_pr2_description:/home/s/moveit2_ws/install/moveit_resources_panda_moveit_config:/home/s/moveit2_ws/install/dual_arm_panda_moveit_config:/home/s/moveit2_ws/install/moveit_resources_panda_description:/home/s/moveit2_ws/install/moveit_resources_fanuc_moveit_config:/home/s/moveit2_ws/install/moveit_resources_fanuc_description:/home/s/moveit2_ws/install/moveit_planners_stomp:/home/s/moveit2_ws/install/moveit_planners_chomp:/home/s/moveit2_ws/install/chomp_motion_planner:/home/s/moveit2_ws/install/moveit_core:/home/s/moveit2_ws/install/moveit_msgs:/home/s/moveit2_ws/install/moveit_common:/home/s/moveit2_ws/install/kortex_driver:/home/s/moveit2_ws/install/kortex_api'}, 'shell': False}
+[133.367803] (-) TimerEvent: {}
+[133.468032] (-) TimerEvent: {}
+[133.468264] (inspire_bridge) StdoutLine: {'line': b'running develop\n'}
+[133.568244] (-) TimerEvent: {}
+[133.668458] (-) TimerEvent: {}
+[133.741603] (inspire_bridge) StdoutLine: {'line': b'running egg_info\n'}
+[133.741730] (inspire_bridge) StdoutLine: {'line': b'writing inspire_bridge.egg-info/PKG-INFO\n'}
+[133.768665] (-) TimerEvent: {}
+[133.784177] (inspire_bridge) StdoutLine: {'line': b'writing dependency_links to inspire_bridge.egg-info/dependency_links.txt\n'}
+[133.784259] (inspire_bridge) StdoutLine: {'line': b'writing entry points to inspire_bridge.egg-info/entry_points.txt\n'}
+[133.784293] (inspire_bridge) StdoutLine: {'line': b'writing requirements to inspire_bridge.egg-info/requires.txt\n'}
+[133.868757] (-) TimerEvent: {}
+[133.902827] (inspire_bridge) StdoutLine: {'line': b'writing top-level names to inspire_bridge.egg-info/top_level.txt\n'}
+[133.907321] (inspire_bridge) StdoutLine: {'line': b"reading manifest file 'inspire_bridge.egg-info/SOURCES.txt'\n"}
+[133.965845] (inspire_bridge) StdoutLine: {'line': b"writing manifest file 'inspire_bridge.egg-info/SOURCES.txt'\n"}
+[133.968810] (-) TimerEvent: {}
+[134.017531] (inspire_bridge) StdoutLine: {'line': b'running build_ext\n'}
+[134.017671] (inspire_bridge) StdoutLine: {'line': b'Creating /home/s/test_ws/install/inspire_bridge/lib/python3.10/site-packages/inspire-bridge.egg-link (link to .)\n'}
+[134.020063] (inspire_bridge) StdoutLine: {'line': b'Installing hand_bridge_node script to /home/s/test_ws/install/inspire_bridge/lib/inspire_bridge\n'}
+[134.020132] (inspire_bridge) StdoutLine: {'line': b'\n'}
+[134.020163] (inspire_bridge) StdoutLine: {'line': b'Installed /home/s/test_ws/build/inspire_bridge\n'}
+[134.020191] (inspire_bridge) StdoutLine: {'line': b'running symlink_data\n'}
+[134.036971] (inspire_bridge) CommandEnded: {'returncode': 0}
+[134.069002] (-) TimerEvent: {}
+[134.169215] (-) TimerEvent: {}
+[134.211739] (inspire_bridge) JobEnded: {'identifier': 'inspire_bridge', 'rc': 0}
+[134.316186] (-) TimerEvent: {}
+[134.416497] (-) TimerEvent: {}
+[134.420972] (inspire) StdoutLine: {'line': b'[100%] Built target hand\n'}
+[134.430100] (inspire) CommandEnded: {'returncode': 0}
+[134.516755] (-) TimerEvent: {}
+[134.539587] (inspire) JobProgress: {'identifier': 'inspire', 'progress': 'install'}
+[134.539632] (inspire) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/s/test_ws/build/inspire'], 'cwd': '/home/s/test_ws/build/inspire', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('HTTPS_PROXY', 'http://127.0.0.1:7897/'), ('no_proxy', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,::1'), ('LANGUAGE', 'zh_CN:en'), ('USER', 's'), ('LC_TIME', 'zh_CN.UTF-8'), ('all_proxy', 'socks://127.0.0.1:7897/'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/s/test_ws/install/inspire_interfaces/lib:/home/s/Qt/6.10.1/gcc_64/lib:/home/s/moveit2_ws/install/robotiq_driver/lib:/home/s/moveit2_ws/install/serial/lib:/home/s/moveit2_ws/install/moveit_visual_tools/lib:/home/s/moveit2_ws/install/rviz_visual_tools/lib:/home/s/moveit2_ws/install/moveit_task_constructor_demo/lib:/home/s/moveit2_ws/install/moveit_task_constructor_visualization/lib:/home/s/moveit2_ws/install/moveit_task_constructor_capabilities/lib:/home/s/moveit2_ws/install/moveit_task_constructor_core/lib:/home/s/moveit2_ws/install/rviz_marker_tools/lib:/home/s/moveit2_ws/install/robotiq_controllers/lib:/home/s/moveit2_ws/install/pilz_industrial_motion_planner_testutils/lib:/home/s/moveit2_ws/install/pilz_industrial_motion_planner/lib:/home/s/moveit2_ws/install/moveit_task_constructor_msgs/lib:/home/s/moveit2_ws/install/moveit_ros_control_interface/lib:/home/s/moveit2_ws/install/moveit_simple_controller_manager/lib:/home/s/moveit2_ws/install/moveit_setup_assistant/lib:/home/s/moveit2_ws/install/moveit_setup_srdf_plugins/lib:/home/s/moveit2_ws/install/moveit_setup_core_plugins/lib:/home/s/moveit2_ws/install/moveit_setup_controllers/lib:/home/s/moveit2_ws/install/moveit_setup_app_plugins/lib:/home/s/moveit2_ws/install/moveit_setup_framework/lib:/home/s/moveit2_ws/install/moveit_servo/lib:/home/s/moveit2_ws/install/moveit_ros_trajectory_cache/lib:/home/s/moveit2_ws/install/moveit_ros_visualization/lib:/home/s/moveit2_ws/install/moveit_py/lib:/home/s/moveit2_ws/install/moveit_hybrid_planning/lib:/home/s/moveit2_ws/install/moveit_ros_planning_interface/lib:/home/s/moveit2_ws/install/moveit_ros_benchmarks/lib:/home/s/moveit2_ws/install/moveit_ros_warehouse/lib:/home/s/moveit2_ws/install/moveit_ros_robot_interaction/lib:/home/s/moveit2_ws/install/moveit_ros_perception/lib:/home/s/moveit2_ws/install/moveit_ros_move_group/lib:/home/s/moveit2_ws/install/moveit_planners_ompl/lib:/home/s/moveit2_ws/install/moveit_kinematics/lib:/home/s/moveit2_ws/install/moveit_ros_planning/lib:/home/s/moveit2_ws/install/moveit_ros_occupancy_map_monitor/lib:/home/s/moveit2_ws/install/moveit_resources_prbt_ikfast_manipulator_plugin/lib:/home/s/moveit2_ws/install/moveit_planners_stomp/lib:/home/s/moveit2_ws/install/moveit_planners_chomp/lib:/home/s/moveit2_ws/install/chomp_motion_planner/lib:/home/s/moveit2_ws/install/moveit_core/lib:/home/s/moveit2_ws/install/moveit_msgs/lib:/home/s/moveit2_ws/install/kortex_driver/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/s'), ('CONDA_SHLVL', '0'), ('DESKTOP_SESSION', 'ubuntu'), ('NO_PROXY', 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,::1'), ('NVM_BIN', '/home/s/.nvm/versions/node/v24.11.1/bin'), ('NVM_INC', '/home/s/.nvm/versions/node/v24.11.1/include/node'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '1515'), ('QML2_IMPORT_PATH', '/home/s/Qt/6.10.1/gcc_64/qml:'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=cfcd7b7a2899a43bd6196fc66928fdda'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/s/miniconda'), ('NVM_DIR', '/home/s/.nvm'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('https_proxy', 'http://127.0.0.1:7897/'), ('COLCON_PREFIX_PATH', '/home/s/moveit2_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 's'), ('QT610_HOME', '/home/s/Qt/6.10.1/gcc_64'), ('ALL_PROXY', 'socks://127.0.0.1:7897/'), ('http_proxy', 'http://127.0.0.1:7897/'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 's'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/s/Qt/6.10.1/gcc_64/bin:/home/s/.nvm/versions/node/v24.11.1/bin:/home/s/moveit2_ws/install/moveit_core/bin:/home/s/miniconda/condabin:/opt/ros/humble/bin:/home/s/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/WP:@/tmp/.ICE-unix/1515,unix/WP:/tmp/.ICE-unix/1515'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/97babe6e_18c7_40f9_b0ab_6e76572dcc29'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.55SWG3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.141'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/s/test_ws/install/inspire_interfaces:/home/s/moveit2_ws/install/robotiq_hardware_tests:/home/s/moveit2_ws/install/robotiq_driver:/home/s/moveit2_ws/install/serial:/home/s/moveit2_ws/install/moveit2_tutorials:/home/s/moveit2_ws/install/moveit_visual_tools:/home/s/moveit2_ws/install/rviz_visual_tools:/home/s/moveit2_ws/install/moveit_task_constructor_demo:/home/s/moveit2_ws/install/moveit_task_constructor_visualization:/home/s/moveit2_ws/install/moveit_task_constructor_capabilities:/home/s/moveit2_ws/install/moveit_task_constructor_core:/home/s/moveit2_ws/install/rviz_marker_tools:/home/s/moveit2_ws/install/kortex_bringup:/home/s/moveit2_ws/install/kinova_gen3_lite_moveit_config:/home/s/moveit2_ws/install/kinova_gen3_7dof_robotiq_2f_85_moveit_config:/home/s/moveit2_ws/install/kinova_gen3_6dof_robotiq_2f_85_moveit_config:/home/s/moveit2_ws/install/kortex_description:/home/s/moveit2_ws/install/robotiq_description:/home/s/moveit2_ws/install/robotiq_controllers:/home/s/moveit2_ws/install/pilz_industrial_motion_planner_testutils:/home/s/moveit2_ws/install/moveit_runtime:/home/s/moveit2_ws/install/moveit:/home/s/moveit2_ws/install/moveit_planners:/home/s/moveit2_ws/install/pilz_industrial_motion_planner:/home/s/moveit2_ws/install/moveit_task_constructor_msgs:/home/s/moveit2_ws/install/moveit_ros_control_interface:/home/s/moveit2_ws/install/moveit_plugins:/home/s/moveit2_ws/install/moveit_simple_controller_manager:/home/s/moveit2_ws/install/moveit_setup_assistant:/home/s/moveit2_ws/install/moveit_setup_srdf_plugins:/home/s/moveit2_ws/install/moveit_setup_core_plugins:/home/s/moveit2_ws/install/moveit_setup_controllers:/home/s/moveit2_ws/install/moveit_setup_app_plugins:/home/s/moveit2_ws/install/moveit_setup_framework:/home/s/moveit2_ws/install/moveit_servo:/home/s/moveit2_ws/install/moveit_ros_trajectory_cache:/home/s/moveit2_ws/install/moveit_ros:/home/s/moveit2_ws/install/moveit_ros_visualization:/home/s/moveit2_ws/install/moveit_py:/home/s/moveit2_ws/install/moveit_hybrid_planning:/home/s/moveit2_ws/install/moveit_ros_planning_interface:/home/s/moveit2_ws/install/moveit_ros_benchmarks:/home/s/moveit2_ws/install/moveit_ros_warehouse:/home/s/moveit2_ws/install/moveit_ros_robot_interaction:/home/s/moveit2_ws/install/moveit_ros_perception:/home/s/moveit2_ws/install/moveit_resources_prbt_pg70_support:/home/s/moveit2_ws/install/moveit_resources_prbt_moveit_config:/home/s/moveit2_ws/install/moveit_ros_move_group:/home/s/moveit2_ws/install/moveit_planners_ompl:/home/s/moveit2_ws/install/moveit_kinematics:/home/s/moveit2_ws/install/moveit_ros_planning:/home/s/moveit2_ws/install/moveit_ros_occupancy_map_monitor:/home/s/moveit2_ws/install/moveit_resources_prbt_support:/home/s/moveit2_ws/install/moveit_resources_prbt_ikfast_manipulator_plugin:/home/s/moveit2_ws/install/moveit_resources:/home/s/moveit2_ws/install/moveit_resources_pr2_description:/home/s/moveit2_ws/install/moveit_resources_panda_moveit_config:/home/s/moveit2_ws/install/dual_arm_panda_moveit_config:/home/s/moveit2_ws/install/moveit_resources_panda_description:/home/s/moveit2_ws/install/moveit_resources_fanuc_moveit_config:/home/s/moveit2_ws/install/moveit_resources_fanuc_description:/home/s/moveit2_ws/install/moveit_planners_stomp:/home/s/moveit2_ws/install/moveit_planners_chomp:/home/s/moveit2_ws/install/chomp_motion_planner:/home/s/moveit2_ws/install/moveit_core:/home/s/moveit2_ws/install/moveit_msgs:/home/s/moveit2_ws/install/moveit_configs_utils:/home/s/moveit2_ws/install/moveit_common:/home/s/moveit2_ws/install/kortex_driver:/home/s/moveit2_ws/install/kortex_api:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/s/miniconda/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CMAKE_MODULE_PATH', '/home/s/moveit2_ws/install/moveit_task_constructor_core/share/moveit_task_constructor_core/cmake'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('_CONDA_EXE', '/home/s/miniconda/bin/conda'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/s/test_ws/build/inspire'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/s/miniconda/bin/conda'), ('CLUTTER_IM_MODULE', 'fcitx'), ('NVM_CD_FLAGS', ''), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=cfcd7b7a2899a43bd6196fc66928fdda'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/s/test_ws/install/inspire_interfaces/local/lib/python3.10/dist-packages:/home/s/moveit2_ws/install/moveit_task_constructor_core/local/lib/python3.10/dist-packages:/home/s/moveit2_ws/install/moveit_task_constructor_msgs/local/lib/python3.10/dist-packages:/home/s/moveit2_ws/install/moveit_py/local/lib/python3.10/dist-packages:/home/s/moveit2_ws/install/moveit_msgs/local/lib/python3.10/dist-packages:/home/s/moveit2_ws/install/moveit_configs_utils/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:7897/'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('FFMPEG_BIN', '/usr/bin/ffmpeg'), ('LC_PAPER', 'zh_CN.UTF-8'), ('QT_PLUGIN_PATH', '/home/s/Qt/6.10.1/gcc_64/plugins:'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/s/test_ws/install/inspire_interfaces:/home/s/Qt/6.10.1/gcc_64/lib/cmake:/home/s/moveit2_ws/install/robotiq_hardware_tests:/home/s/moveit2_ws/install/robotiq_driver:/home/s/moveit2_ws/install/serial:/home/s/moveit2_ws/install/moveit2_tutorials:/home/s/moveit2_ws/install/moveit_visual_tools:/home/s/moveit2_ws/install/rviz_visual_tools:/home/s/moveit2_ws/install/moveit_task_constructor_demo:/home/s/moveit2_ws/install/moveit_task_constructor_visualization:/home/s/moveit2_ws/install/moveit_task_constructor_capabilities:/home/s/moveit2_ws/install/moveit_task_constructor_core:/home/s/moveit2_ws/install/moveit_configs_utils:/opt/ros/humble:/home/s/moveit2_ws/install/rviz_marker_tools:/home/s/moveit2_ws/install/kortex_bringup:/home/s/moveit2_ws/install/kinova_gen3_lite_moveit_config:/home/s/moveit2_ws/install/kinova_gen3_7dof_robotiq_2f_85_moveit_config:/home/s/moveit2_ws/install/kinova_gen3_6dof_robotiq_2f_85_moveit_config:/home/s/moveit2_ws/install/kortex_description:/home/s/moveit2_ws/install/robotiq_description:/home/s/moveit2_ws/install/robotiq_controllers:/home/s/moveit2_ws/install/pilz_industrial_motion_planner_testutils:/home/s/moveit2_ws/install/moveit_runtime:/home/s/moveit2_ws/install/moveit:/home/s/moveit2_ws/install/moveit_planners:/home/s/moveit2_ws/install/pilz_industrial_motion_planner:/home/s/moveit2_ws/install/moveit_task_constructor_msgs:/home/s/moveit2_ws/install/moveit_ros_control_interface:/home/s/moveit2_ws/install/moveit_plugins:/home/s/moveit2_ws/install/moveit_simple_controller_manager:/home/s/moveit2_ws/install/moveit_setup_assistant:/home/s/moveit2_ws/install/moveit_setup_srdf_plugins:/home/s/moveit2_ws/install/moveit_setup_core_plugins:/home/s/moveit2_ws/install/moveit_setup_controllers:/home/s/moveit2_ws/install/moveit_setup_app_plugins:/home/s/moveit2_ws/install/moveit_setup_framework:/home/s/moveit2_ws/install/moveit_servo:/home/s/moveit2_ws/install/moveit_ros_trajectory_cache:/home/s/moveit2_ws/install/moveit_ros:/home/s/moveit2_ws/install/moveit_ros_visualization:/home/s/moveit2_ws/install/moveit_py:/home/s/moveit2_ws/install/moveit_hybrid_planning:/home/s/moveit2_ws/install/moveit_ros_planning_interface:/home/s/moveit2_ws/install/moveit_ros_benchmarks:/home/s/moveit2_ws/install/moveit_ros_warehouse:/home/s/moveit2_ws/install/moveit_ros_robot_interaction:/home/s/moveit2_ws/install/moveit_ros_perception:/home/s/moveit2_ws/install/moveit_resources_prbt_pg70_support:/home/s/moveit2_ws/install/moveit_resources_prbt_moveit_config:/home/s/moveit2_ws/install/moveit_ros_move_group:/home/s/moveit2_ws/install/moveit_planners_ompl:/home/s/moveit2_ws/install/moveit_kinematics:/home/s/moveit2_ws/install/moveit_ros_planning:/home/s/moveit2_ws/install/moveit_ros_occupancy_map_monitor:/home/s/moveit2_ws/install/moveit_resources_prbt_support:/home/s/moveit2_ws/install/moveit_resources_prbt_ikfast_manipulator_plugin:/home/s/moveit2_ws/install/moveit_resources:/home/s/moveit2_ws/install/moveit_resources_pr2_description:/home/s/moveit2_ws/install/moveit_resources_panda_moveit_config:/home/s/moveit2_ws/install/dual_arm_panda_moveit_config:/home/s/moveit2_ws/install/moveit_resources_panda_description:/home/s/moveit2_ws/install/moveit_resources_fanuc_moveit_config:/home/s/moveit2_ws/install/moveit_resources_fanuc_description:/home/s/moveit2_ws/install/moveit_planners_stomp:/home/s/moveit2_ws/install/moveit_planners_chomp:/home/s/moveit2_ws/install/chomp_motion_planner:/home/s/moveit2_ws/install/moveit_core:/home/s/moveit2_ws/install/moveit_msgs:/home/s/moveit2_ws/install/moveit_common:/home/s/moveit2_ws/install/kortex_driver:/home/s/moveit2_ws/install/kortex_api')]), 'shell': False}
+[134.583313] (inspire) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[134.611261] (inspire) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[134.616809] (-) TimerEvent: {}
+[134.659402] (inspire) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire/lib/inspire/hand\n'}
+[134.659524] (inspire) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire/share/ament_index/resource_index/package_run_dependencies/inspire\n'}
+[134.659578] (inspire) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire/share/ament_index/resource_index/parent_prefix_path/inspire\n'}
+[134.659686] (inspire) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire/share/inspire/environment/ament_prefix_path.sh\n'}
+[134.659926] (inspire) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire/share/inspire/environment/ament_prefix_path.dsv\n'}
+[134.660095] (inspire) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire/share/inspire/environment/path.sh\n'}
+[134.660150] (inspire) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire/share/inspire/environment/path.dsv\n'}
+[134.660226] (inspire) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire/share/inspire/local_setup.bash\n'}
+[134.660255] (inspire) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire/share/inspire/local_setup.sh\n'}
+[134.660293] (inspire) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire/share/inspire/local_setup.zsh\n'}
+[134.660348] (inspire) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire/share/inspire/local_setup.dsv\n'}
+[134.660395] (inspire) StdoutLine: {'line': b'-- Symlinking: /home/s/test_ws/install/inspire/share/inspire/package.dsv\n'}
+[134.669275] (inspire) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire/share/ament_index/resource_index/packages/inspire\n'}
+[134.669379] (inspire) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire/share/inspire/cmake/inspireConfig.cmake\n'}
+[134.669413] (inspire) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire/share/inspire/cmake/inspireConfig-version.cmake\n'}
+[134.669449] (inspire) StdoutLine: {'line': b'-- Up-to-date symlink: /home/s/test_ws/install/inspire/share/inspire/package.xml\n'}
+[134.670545] (inspire) CommandEnded: {'returncode': 0}
+[134.716994] (-) TimerEvent: {}
+[134.817205] (-) TimerEvent: {}
+[134.818811] (inspire) JobEnded: {'identifier': 'inspire', 'rc': 0}
+[134.885086] (-) EventReactorShutdown: {}

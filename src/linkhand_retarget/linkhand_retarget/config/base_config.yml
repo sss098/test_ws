@@ -1,5 +1,5 @@
 udp:
-  ip: 192.168.101.144
+  ip: 172.24.9.172
   port: 7000
   serverport: 5551
 humanset:

@@ -1,0 +1,24 @@
+[0.542s] Invoking command in '/home/s/test_ws/build/linkhand_retarget': PYTHONPATH=/home/s/test_ws/build/linkhand_retarget/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/s/test_ws/install/linkhand_retarget/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/s/test_ws/build/linkhand_retarget/build --no-deps symlink_data
+[0.696s] running develop
+[0.796s] running egg_info
+[0.796s] creating linkhand_retarget.egg-info
+[0.796s] writing linkhand_retarget.egg-info/PKG-INFO
+[0.796s] writing dependency_links to linkhand_retarget.egg-info/dependency_links.txt
+[0.796s] writing entry points to linkhand_retarget.egg-info/entry_points.txt
+[0.796s] writing requirements to linkhand_retarget.egg-info/requires.txt
+[0.796s] writing top-level names to linkhand_retarget.egg-info/top_level.txt
+[0.796s] writing manifest file 'linkhand_retarget.egg-info/SOURCES.txt'
+[0.802s] reading manifest file 'linkhand_retarget.egg-info/SOURCES.txt'
+[0.804s] writing manifest file 'linkhand_retarget.egg-info/SOURCES.txt'
+[0.805s] running build_ext
+[0.805s] Creating /home/s/test_ws/install/linkhand_retarget/lib/python3.10/site-packages/linkhand-retarget.egg-link (link to .)
+[0.805s] Installing handretarget_node script to /home/s/test_ws/install/linkhand_retarget/lib/linkhand_retarget
+[0.806s] 
+[0.806s] Installed /home/s/test_ws/build/linkhand_retarget
+[0.806s] running symlink_data
+[0.806s] creating /home/s/test_ws/install/linkhand_retarget/share/ament_index
+[0.806s] creating /home/s/test_ws/install/linkhand_retarget/share/ament_index/resource_index
+[0.806s] creating /home/s/test_ws/install/linkhand_retarget/share/ament_index/resource_index/packages
+[0.806s] symbolically linking /home/s/test_ws/build/linkhand_retarget/resource/linkhand_retarget -> /home/s/test_ws/install/linkhand_retarget/share/ament_index/resource_index/packages
+[0.806s] symbolically linking /home/s/test_ws/build/linkhand_retarget/package.xml -> /home/s/test_ws/install/linkhand_retarget/share/linkhand_retarget
+[0.823s] Invoked command in '/home/s/test_ws/build/linkhand_retarget' returned '0': PYTHONPATH=/home/s/test_ws/build/linkhand_retarget/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/s/test_ws/install/linkhand_retarget/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/s/test_ws/build/linkhand_retarget/build --no-deps symlink_data

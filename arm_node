@@ -1,0 +1,29 @@
+新增了 4 个话题（类型都用标准消息）：
+      - /right_arm/ee_position：geometry_msgs/msg/Point，字段 x,y,z 为右臂末端位置（单位按厂家 API，通常是米）
+      - /right_arm/ee_rpy：geometry_msgs/msg/Vector3，字段 x=rx, y=ry, z=rz（弧度）
+      - /left_arm/ee_position：geometry_msgs/msg/Point，左臂末端位置
+      - /left_arm/ee_rpy：geometry_msgs/msg/Vector3，左臂末端 RPY
+  - 发布数据的逻辑：
+      - 在左右臂控制线程 arm_control_thread_left / arm_control_thread_right 里，每次下发 rm_movep_follow(pos) 后：
+          - 调用 robot.rm_get_current_arm_state()
+          - 取返回字典里的 state["pose"]（这是 rm_current_arm_state_t.to_dictionary() 定义的 [x, y, z, rx, ry, rz]）
+          - 把 x,y,z 填到 Point 里，把 rx,ry,rz 填到 Vector3 里，并通过上面四个话题发布
+
+  你要查看这两个机械臂末端位姿，只需要：
+
+  1. 启动你现在用的这个动捕+机械臂控制节点（linkhand_teleop 里的 arm_control.py，通常是 ros2 run linkhand_teleop arm_control 之类的命令）。
+  2. 在另一个终端 echo 话题，例如：
+
+     ros2 topic echo /right_arm/ee_position
+     ros2 topic echo /right_arm/ee_rpy
+
+     ros2 topic echo /left_arm/ee_position
+     ros2 topic echo /left_arm/ee_rpy
+
+  这样你就能实时看到两个机械臂末端的 xyz 和 rpy（来自控制器的反馈，而不是仅仅目标指令）。
+
+  如果你依然想在 arm_node.cpp 里“再发一次”，推荐做法是：
+  在 C++ 里写一个节点，订阅上面这些话题，然后按你需要的格式（比如合成 6 维数组、再转成 PoseStamped 等）重发布即可，不需要在 C++ 里直接碰 Robotic_Arm 的 Python API。
+
+  如果你希望我顺便给出一个最小的 arm_node.cpp 示例（订阅 /right_arm/ee_position + /right_arm/ee_rpy 然后打 log 或再发布），我可以再帮你写一份。
+

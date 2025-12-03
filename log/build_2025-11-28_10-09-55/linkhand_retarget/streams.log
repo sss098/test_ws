@@ -1,0 +1,17 @@
+[91.441s] Invoking command in '/home/s/test_ws/build/linkhand_retarget': PYTHONPATH=/home/s/test_ws/build/linkhand_retarget/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/s/test_ws/install/linkhand_retarget/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/s/test_ws/build/linkhand_retarget/build --no-deps symlink_data
+[107.442s] running develop
+[108.137s] running egg_info
+[108.137s] writing linkhand_retarget.egg-info/PKG-INFO
+[108.202s] writing dependency_links to linkhand_retarget.egg-info/dependency_links.txt
+[108.202s] writing entry points to linkhand_retarget.egg-info/entry_points.txt
+[108.202s] writing requirements to linkhand_retarget.egg-info/requires.txt
+[108.203s] writing top-level names to linkhand_retarget.egg-info/top_level.txt
+[108.209s] reading manifest file 'linkhand_retarget.egg-info/SOURCES.txt'
+[108.455s] writing manifest file 'linkhand_retarget.egg-info/SOURCES.txt'
+[108.578s] running build_ext
+[108.578s] Creating /home/s/test_ws/install/linkhand_retarget/lib/python3.10/site-packages/linkhand-retarget.egg-link (link to .)
+[108.635s] Installing handretarget_node script to /home/s/test_ws/install/linkhand_retarget/lib/linkhand_retarget
+[108.635s] 
+[108.635s] Installed /home/s/test_ws/build/linkhand_retarget
+[108.635s] running symlink_data
+[112.136s] Invoked command in '/home/s/test_ws/build/linkhand_retarget' returned '0': PYTHONPATH=/home/s/test_ws/build/linkhand_retarget/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/s/test_ws/install/linkhand_retarget/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/s/test_ws/build/linkhand_retarget/build --no-deps symlink_data

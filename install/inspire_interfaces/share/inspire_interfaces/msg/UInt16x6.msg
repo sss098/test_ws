@@ -1,1 +1,1 @@
-uint16[6] data
+/home/s/test_ws/src/inspire_interfaces/msg/UInt16x6.msg

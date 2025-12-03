@@ -78,11 +78,16 @@ class HandBridgeNode(Node):
         if len(msg.position) >= 6:
             # 将 0-255 映射到 0-1000（固定长度数组不能 append，直接整体赋值）
             mapped = []
-            for i in range(6):
+            for i in reversed(range(6)):
                 val = float(msg.position[i])
                 val = max(0.0, min(255.0, val))
                 mapped_val = int((val / 255.0) * 1000.0)
                 mapped.append(max(0, min(1000, mapped_val)))
+            mapped[5] = 0
+            mapped[4] = mapped[4]*3
+            mapped[0] = mapped[3]
+            mapped[1] = mapped[3]
+            mapped[2] = mapped[3]
             result.data = mapped
         else:
             self.get_logger().warn(f'Insufficient joint data: {len(msg.position)}/6, padding with zeros')

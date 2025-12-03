@@ -4,6 +4,7 @@ from .drivers.vdmocapsdk_nodelist import *
 from Robotic_Arm.rm_robot_interface import *
 import rclpy
 from rclpy.node import Node
+from geometry_msgs.msg import Point, Vector3
 import math
 import numpy as np
 import threading
@@ -11,7 +12,7 @@ import time
 import copy
 # 全局变量
 global_index = 0
-global_dst_ip = "192.168.101.58"    # 广播 IP 请根据广播设置自行修改
+global_dst_ip = "172.24.9.172"    # 广播 IP 请根据广播设置自行修改
 global_dst_port = 7001  # 广播端口请根据广播设置自行修改
 global_local_port = 0
 global_world_space = 0
@@ -575,6 +576,28 @@ def arm_control_thread_left(arm_side, robot, handle, stop_event, node):
                     last_pos = transformed_pos
                     last_quat = transformed_quat
                     last_command_time = time.time()
+
+                    # 发布当前机械臂末端位姿（来自机械臂反馈）
+                    try:
+                        ret, current_state = robot.rm_get_current_arm_state()
+                        if ret == 0 and 'pose' in current_state:
+                            pose = current_state['pose']  # [x, y, z, rx, ry, rz]
+                            pos_msg = Point(x=pose[0], y=pose[1], z=pose[2])
+                            rpy_msg = Vector3(rx=pose[3], ry=pose[4], rz=pose[5])
+                            if arm_side == "left":
+                                node.left_ee_pos_pub.publish(pos_msg)
+                                node.left_ee_rpy_pub.publish(rpy_msg)
+                            else:
+                                node.right_ee_pos_pub.publish(pos_msg)
+                                node.right_ee_rpy_pub.publish(rpy_msg)
+                        else:
+                            node.get_logger().debug(
+                                f"{arm_side} arm rm_get_current_arm_state failed: {ret}"
+                            )
+                    except Exception as e:
+                        node.get_logger().warn(
+                            f"{arm_side} arm state publish error: {e}"
+                        )
                 
             except Exception as e:
                 node.get_logger().error(f"Error in {arm_side} arm control: {str(e)}")
@@ -670,6 +693,28 @@ def arm_control_thread_right(arm_side, robot, handle, stop_event, node):
                     last_pos = transformed_pos
                     last_quat = transformed_quat
                     last_command_time = time.time()
+
+                    # 发布当前机械臂末端位姿（来自机械臂反馈）
+                    try:
+                        ret, current_state = robot.rm_get_current_arm_state()
+                        if ret == 0 and 'pose' in current_state:
+                            pose = current_state['pose']  # [x, y, z, rx, ry, rz]
+                            pos_msg = Point(x=pose[0], y=pose[1], z=pose[2])
+                            rpy_msg = Vector3(rx=pose[3], ry=pose[4], rz=pose[5])
+                            if arm_side == "right":
+                                node.right_ee_pos_pub.publish(pos_msg)
+                                node.right_ee_rpy_pub.publish(rpy_msg)
+                            else:
+                                node.left_ee_pos_pub.publish(pos_msg)
+                                node.left_ee_rpy_pub.publish(rpy_msg)
+                        else:
+                            node.get_logger().debug(
+                                f"{arm_side} arm rm_get_current_arm_state failed: {ret}"
+                            )
+                    except Exception as e:
+                        node.get_logger().warn(
+                            f"{arm_side} arm state publish error: {e}"
+                        )
                 
             except Exception as e:
                 node.get_logger().error(f"Error in {arm_side} arm control: {str(e)}")
@@ -746,6 +791,20 @@ class MocapRmNode(Node):
         self.handle_right = None
         self.handle_left = None
         self.stop_event = threading.Event()
+        
+        # 末端位姿发布器（位置 xyz 与姿态 rpy）
+        self.right_ee_pos_pub = self.create_publisher(
+            Point, 'right_arm/ee_position', 10
+        )
+        self.right_ee_rpy_pub = self.create_publisher(
+            Vector3, 'right_arm/ee_rpy', 10
+        )
+        self.left_ee_pos_pub = self.create_publisher(
+            Point, 'left_arm/ee_position', 10
+        )
+        self.left_ee_rpy_pub = self.create_publisher(
+            Vector3, 'left_arm/ee_rpy', 10
+        )
         
     def main(self):
         global running

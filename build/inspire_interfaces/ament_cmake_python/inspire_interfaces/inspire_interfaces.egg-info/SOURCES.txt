@@ -4,3 +4,5 @@ inspire_interfaces.egg-info/PKG-INFO
 inspire_interfaces.egg-info/SOURCES.txt
 inspire_interfaces.egg-info/dependency_links.txt
 inspire_interfaces.egg-info/top_level.txt
+inspire_interfaces/msg/__init__.py
+inspire_interfaces/msg/_u_int16x6.py

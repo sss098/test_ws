@@ -1,0 +1,233 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-3b3bf82ef7c260ca9755.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				},
+				{
+					"build" : "inspire_interfaces__py",
+					"jsonFile" : "directory-inspire_interfaces__py-09a0cf4446e57e305f4f.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/s/test_ws/build/inspire_interfaces/inspire_interfaces__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "inspire_interfaces",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_inspire_interfaces_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_inspire_interfaces_egg-d92331e50355980327ab.json",
+					"name" : "ament_cmake_python_build_inspire_interfaces_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_symlink_inspire_interfaces::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_symlink_inspire_interfaces-706b6f3bb5c7220c76a7.json",
+					"name" : "ament_cmake_python_symlink_inspire_interfaces",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "inspire_interfaces::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-inspire_interfaces-8bd72b2076e963f39da4.json",
+					"name" : "inspire_interfaces",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "inspire_interfaces__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-inspire_interfaces__cpp-c316b1390e1d071b98f2.json",
+					"name" : "inspire_interfaces__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "inspire_interfaces__py::@f8dccdca7c5b5bf07635",
+					"jsonFile" : "target-inspire_interfaces__py-8cb247b4caafd56af769.json",
+					"name" : "inspire_interfaces__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "inspire_interfaces__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-inspire_interfaces__rosidl_generator_c-e631d04f2d6d84eb7589.json",
+					"name" : "inspire_interfaces__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "inspire_interfaces__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-inspire_interfaces__rosidl_generator_py-c21f6d2eca93561beb84.json",
+					"name" : "inspire_interfaces__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "inspire_interfaces__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-inspire_interfaces__rosidl_typesupport_c-f4f6f4ac7929b9d30cdb.json",
+					"name" : "inspire_interfaces__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "inspire_interfaces__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-inspire_interfaces__rosidl_typesupport_c__pyext-8c52e68da67cddac0c18.json",
+					"name" : "inspire_interfaces__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "inspire_interfaces__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-inspire_interfaces__rosidl_typesupport_cpp-bbe6e92705154b585070.json",
+					"name" : "inspire_interfaces__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "inspire_interfaces__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-inspire_interfaces__rosidl_typesupport_fastrtps_c-84c4b35e2fa9c4cb42f7.json",
+					"name" : "inspire_interfaces__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "inspire_interfaces__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-inspire_interfaces__rosidl_typesupport_fastrtps_c__pyext-9be77ba6539a62d44095.json",
+					"name" : "inspire_interfaces__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "inspire_interfaces__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-inspire_interfaces__rosidl_typesupport_fastrtps_cpp-1f498136dd6aaa636c31.json",
+					"name" : "inspire_interfaces__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "inspire_interfaces__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-inspire_interfaces__rosidl_typesupport_introspection_c-bae7fdc2716e787e0d02.json",
+					"name" : "inspire_interfaces__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "inspire_interfaces__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-inspire_interfaces__rosidl_typesupport_introspection_c__pyext-25b06f00f43a6acda192.json",
+					"name" : "inspire_interfaces__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "inspire_interfaces__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-inspire_interfaces__rosidl_typesupport_introspection_cpp-b91a2984b60a86891723.json",
+					"name" : "inspire_interfaces__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "inspire_interfaces_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-inspire_interfaces_uninstall-b2467a7125ca7a699c21.json",
+					"name" : "inspire_interfaces_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-880085a2bc5ba303e998.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/s/test_ws/build/inspire_interfaces",
+		"source" : "/home/s/test_ws/src/inspire_interfaces"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

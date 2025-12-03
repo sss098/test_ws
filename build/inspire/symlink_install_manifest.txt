@@ -1,0 +1,16 @@
+/home/s/test_ws/install/inspire/lib/inspire/hand
+/home/s/test_ws/install/inspire/share/ament_index/resource_index/package_run_dependencies/inspire
+/home/s/test_ws/install/inspire/share/ament_index/resource_index/parent_prefix_path/inspire
+/home/s/test_ws/install/inspire/share/inspire/environment/ament_prefix_path.sh
+/home/s/test_ws/install/inspire/share/inspire/environment/ament_prefix_path.dsv
+/home/s/test_ws/install/inspire/share/inspire/environment/path.sh
+/home/s/test_ws/install/inspire/share/inspire/environment/path.dsv
+/home/s/test_ws/install/inspire/share/inspire/local_setup.bash
+/home/s/test_ws/install/inspire/share/inspire/local_setup.sh
+/home/s/test_ws/install/inspire/share/inspire/local_setup.zsh
+/home/s/test_ws/install/inspire/share/inspire/local_setup.dsv
+/home/s/test_ws/install/inspire/share/inspire/package.dsv
+/home/s/test_ws/install/inspire/share/ament_index/resource_index/packages/inspire
+/home/s/test_ws/install/inspire/share/inspire/cmake/inspireConfig.cmake
+/home/s/test_ws/install/inspire/share/inspire/cmake/inspireConfig-version.cmake
+/home/s/test_ws/install/inspire/share/inspire/package.xml

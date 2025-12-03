@@ -1,13 +1,1 @@
-// generated from rosidl_adapter/resource/msg.idl.em
-// with input from inspire_interfaces/msg/UInt16x6.msg
-// generated code does not contain a copyright notice
-
-
-module inspire_interfaces {
-  module msg {
-    typedef uint16 uint16__6[6];
-    struct UInt16x6 {
-      uint16__6 data;
-    };
-  };
-};
+/home/s/test_ws/build/inspire_interfaces/rosidl_adapter/inspire_interfaces/msg/UInt16x6.idl

@@ -1,1 +1,1 @@
-from inspire_interfaces.msg._u_int16x6 import UInt16x6  # noqa: F401
+/home/s/test_ws/build/inspire_interfaces/rosidl_generator_py/inspire_interfaces/msg/__init__.py

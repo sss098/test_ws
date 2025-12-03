@@ -1,2 +1,1 @@
-source;share/inspire/environment/ament_prefix_path.sh
-source;share/inspire/environment/path.sh
+/home/s/test_ws/build/inspire/ament_cmake_environment_hooks/local_setup.dsv

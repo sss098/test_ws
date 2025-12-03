@@ -1,0 +1,15 @@
+running develop
+running egg_info
+writing linkhand_retarget.egg-info/PKG-INFO
+writing dependency_links to linkhand_retarget.egg-info/dependency_links.txt
+writing entry points to linkhand_retarget.egg-info/entry_points.txt
+writing requirements to linkhand_retarget.egg-info/requires.txt
+writing top-level names to linkhand_retarget.egg-info/top_level.txt
+reading manifest file 'linkhand_retarget.egg-info/SOURCES.txt'
+writing manifest file 'linkhand_retarget.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/s/test_ws/install/linkhand_retarget/lib/python3.10/site-packages/linkhand-retarget.egg-link (link to .)
+Installing handretarget_node script to /home/s/test_ws/install/linkhand_retarget/lib/linkhand_retarget
+
+Installed /home/s/test_ws/build/linkhand_retarget
+running symlink_data

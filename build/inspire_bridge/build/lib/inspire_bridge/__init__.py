@@ -1,2 +1,0 @@
-# Inspire bridge package
-

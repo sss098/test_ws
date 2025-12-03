@@ -1,0 +1,27 @@
+[0.536s] Invoking command in '/home/s/test_ws/build/linkhand_teleop': PYTHONPATH=/home/s/test_ws/build/linkhand_teleop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/s/test_ws/install/linkhand_teleop/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/s/test_ws/build/linkhand_teleop/build --no-deps symlink_data
+[0.688s] running develop
+[0.804s] running egg_info
+[0.804s] creating linkhand_teleop.egg-info
+[0.805s] writing linkhand_teleop.egg-info/PKG-INFO
+[0.805s] writing dependency_links to linkhand_teleop.egg-info/dependency_links.txt
+[0.805s] writing entry points to linkhand_teleop.egg-info/entry_points.txt
+[0.805s] writing requirements to linkhand_teleop.egg-info/requires.txt
+[0.805s] writing top-level names to linkhand_teleop.egg-info/top_level.txt
+[0.805s] writing manifest file 'linkhand_teleop.egg-info/SOURCES.txt'
+[0.806s] reading manifest file 'linkhand_teleop.egg-info/SOURCES.txt'
+[0.806s] writing manifest file 'linkhand_teleop.egg-info/SOURCES.txt'
+[0.807s] running build_ext
+[0.807s] Creating /home/s/test_ws/install/linkhand_teleop/lib/python3.10/site-packages/linkhand-teleop.egg-link (link to .)
+[0.808s] Installing arm_control_node script to /home/s/test_ws/install/linkhand_teleop/lib/linkhand_teleop
+[0.808s] Installing hand_control_node script to /home/s/test_ws/install/linkhand_teleop/lib/linkhand_teleop
+[0.808s] 
+[0.808s] Installed /home/s/test_ws/build/linkhand_teleop
+[0.808s] running symlink_data
+[0.808s] creating /home/s/test_ws/install/linkhand_teleop/share/ament_index
+[0.808s] creating /home/s/test_ws/install/linkhand_teleop/share/ament_index/resource_index
+[0.808s] creating /home/s/test_ws/install/linkhand_teleop/share/ament_index/resource_index/packages
+[0.808s] symbolically linking /home/s/test_ws/build/linkhand_teleop/resource/linkhand_teleop -> /home/s/test_ws/install/linkhand_teleop/share/ament_index/resource_index/packages
+[0.808s] symbolically linking /home/s/test_ws/build/linkhand_teleop/package.xml -> /home/s/test_ws/install/linkhand_teleop/share/linkhand_teleop
+[0.808s] creating /home/s/test_ws/install/linkhand_teleop/share/linkhand_teleop/launch
+[0.808s] symbolically linking /home/s/test_ws/build/linkhand_teleop/launch/retarget_teleop.launch.py -> /home/s/test_ws/install/linkhand_teleop/share/linkhand_teleop/launch
+[0.828s] Invoked command in '/home/s/test_ws/build/linkhand_teleop' returned '0': PYTHONPATH=/home/s/test_ws/build/linkhand_teleop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/s/test_ws/install/linkhand_teleop/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/s/test_ws/build/linkhand_teleop/build --no-deps symlink_data

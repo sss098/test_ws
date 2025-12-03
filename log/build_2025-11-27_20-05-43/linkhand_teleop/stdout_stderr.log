@@ -1,0 +1,25 @@
+running develop
+running egg_info
+creating linkhand_teleop.egg-info
+writing linkhand_teleop.egg-info/PKG-INFO
+writing dependency_links to linkhand_teleop.egg-info/dependency_links.txt
+writing entry points to linkhand_teleop.egg-info/entry_points.txt
+writing requirements to linkhand_teleop.egg-info/requires.txt
+writing top-level names to linkhand_teleop.egg-info/top_level.txt
+writing manifest file 'linkhand_teleop.egg-info/SOURCES.txt'
+reading manifest file 'linkhand_teleop.egg-info/SOURCES.txt'
+writing manifest file 'linkhand_teleop.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/s/test_ws/install/linkhand_teleop/lib/python3.10/site-packages/linkhand-teleop.egg-link (link to .)
+Installing arm_control_node script to /home/s/test_ws/install/linkhand_teleop/lib/linkhand_teleop
+Installing hand_control_node script to /home/s/test_ws/install/linkhand_teleop/lib/linkhand_teleop
+
+Installed /home/s/test_ws/build/linkhand_teleop
+running symlink_data
+creating /home/s/test_ws/install/linkhand_teleop/share/ament_index
+creating /home/s/test_ws/install/linkhand_teleop/share/ament_index/resource_index
+creating /home/s/test_ws/install/linkhand_teleop/share/ament_index/resource_index/packages
+symbolically linking /home/s/test_ws/build/linkhand_teleop/resource/linkhand_teleop -> /home/s/test_ws/install/linkhand_teleop/share/ament_index/resource_index/packages
+symbolically linking /home/s/test_ws/build/linkhand_teleop/package.xml -> /home/s/test_ws/install/linkhand_teleop/share/linkhand_teleop
+creating /home/s/test_ws/install/linkhand_teleop/share/linkhand_teleop/launch
+symbolically linking /home/s/test_ws/build/linkhand_teleop/launch/retarget_teleop.launch.py -> /home/s/test_ws/install/linkhand_teleop/share/linkhand_teleop/launch

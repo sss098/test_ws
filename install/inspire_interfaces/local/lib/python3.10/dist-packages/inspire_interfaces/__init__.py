@@ -1,0 +1,1 @@
+/home/s/test_ws/build/inspire_interfaces/rosidl_generator_py/inspire_interfaces/__init__.py

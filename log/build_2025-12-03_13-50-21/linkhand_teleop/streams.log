@@ -1,0 +1,18 @@
+[0.616s] Invoking command in '/home/s/test_ws/build/linkhand_teleop': PYTHONPATH=/home/s/test_ws/build/linkhand_teleop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/s/test_ws/install/linkhand_teleop/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/s/test_ws/build/linkhand_teleop/build --no-deps symlink_data
+[0.780s] running develop
+[0.886s] running egg_info
+[0.886s] writing linkhand_teleop.egg-info/PKG-INFO
+[0.886s] writing dependency_links to linkhand_teleop.egg-info/dependency_links.txt
+[0.886s] writing entry points to linkhand_teleop.egg-info/entry_points.txt
+[0.886s] writing requirements to linkhand_teleop.egg-info/requires.txt
+[0.886s] writing top-level names to linkhand_teleop.egg-info/top_level.txt
+[0.887s] reading manifest file 'linkhand_teleop.egg-info/SOURCES.txt'
+[0.888s] writing manifest file 'linkhand_teleop.egg-info/SOURCES.txt'
+[0.888s] running build_ext
+[0.889s] Creating /home/s/test_ws/install/linkhand_teleop/lib/python3.10/site-packages/linkhand-teleop.egg-link (link to .)
+[0.889s] Installing arm_control_node script to /home/s/test_ws/install/linkhand_teleop/lib/linkhand_teleop
+[0.889s] Installing hand_control_node script to /home/s/test_ws/install/linkhand_teleop/lib/linkhand_teleop
+[0.889s] 
+[0.889s] Installed /home/s/test_ws/build/linkhand_teleop
+[0.889s] running symlink_data
+[0.907s] Invoked command in '/home/s/test_ws/build/linkhand_teleop' returned '0': PYTHONPATH=/home/s/test_ws/build/linkhand_teleop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/s/test_ws/install/linkhand_teleop/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/s/test_ws/build/linkhand_teleop/build --no-deps symlink_data
