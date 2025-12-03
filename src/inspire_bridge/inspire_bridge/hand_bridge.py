@@ -85,9 +85,9 @@ class HandBridgeNode(Node):
                 mapped.append(max(0, min(1000, mapped_val)))
             mapped[5] = 0
             mapped[4] = mapped[4]*3
-            mapped[0] = mapped[3]
-            mapped[1] = mapped[3]
-            mapped[2] = mapped[3]
+            mapped[0] = mapped[2]
+            mapped[1] = mapped[2]
+            mapped[3] = mapped[2]
             result.data = mapped
         else:
             self.get_logger().warn(f'Insufficient joint data: {len(msg.position)}/6, padding with zeros')

@@ -107,7 +107,7 @@ namespace inspire
 
                 if (angles.size() > 4) {
                     // 对应 hand_bridge.py 里的 mapped[3] 和 mapped[4]
-                    msg.name.push_back(fmt::format("{}/{}/joint_{}", get_namespace(), get_name(), 3));
+                    msg.name.push_back(fmt::format("{}/{}/joint_{}", get_namespace(), get_name(), 2));
                     msg.position.push_back(angles[3]);
 
                     msg.name.push_back(fmt::format("{}/{}/joint_{}", get_namespace(), get_name(), 4));

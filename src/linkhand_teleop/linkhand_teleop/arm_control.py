@@ -583,7 +583,7 @@ def arm_control_thread_left(arm_side, robot, handle, stop_event, node):
                         if ret == 0 and 'pose' in current_state:
                             pose = current_state['pose']  # [x, y, z, rx, ry, rz]
                             pos_msg = Point(x=pose[0], y=pose[1], z=pose[2])
-                            rpy_msg = Vector3(rx=pose[3], ry=pose[4], rz=pose[5])
+                            rpy_msg = Vector3(x=pose[3], y=pose[4], z=pose[5])
                             if arm_side == "left":
                                 node.left_ee_pos_pub.publish(pos_msg)
                                 node.left_ee_rpy_pub.publish(rpy_msg)
@@ -700,7 +700,7 @@ def arm_control_thread_right(arm_side, robot, handle, stop_event, node):
                         if ret == 0 and 'pose' in current_state:
                             pose = current_state['pose']  # [x, y, z, rx, ry, rz]
                             pos_msg = Point(x=pose[0], y=pose[1], z=pose[2])
-                            rpy_msg = Vector3(rx=pose[3], ry=pose[4], rz=pose[5])
+                            rpy_msg = Vector3(x=pose[3], y=pose[4], z=pose[5])
                             if arm_side == "right":
                                 node.right_ee_pos_pub.publish(pos_msg)
                                 node.right_ee_rpy_pub.publish(rpy_msg)
