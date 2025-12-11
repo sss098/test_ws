@@ -88,6 +88,14 @@ class HandBridgeNode(Node):
             mapped[0] = mapped[2]
             mapped[1] = mapped[2]
             mapped[3] = mapped[2]
+            # max_val = max(mapped[0], mapped[1], mapped[2], mapped[3])
+
+            # # 将最大值赋给所有四个指头
+            # mapped[0] = max_val
+            # mapped[1] = max_val
+            # mapped[2] = max_val
+            # mapped[3] = max_val
+
             result.data = mapped
         else:
             self.get_logger().warn(f'Insufficient joint data: {len(msg.position)}/6, padding with zeros')

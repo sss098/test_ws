@@ -20,7 +20,7 @@ ros2 launch linkhand_teleop retarget_teleop.launch.py \
     run_arm_control:=true \
     left_hand_port:=/dev/ttyUSB0 \
     right_hand_port:=/dev/ttyUSB1 \
-    udp_ip:=192.168.101.58
+    udp_ip:=192.168.100.60
 ```
 
 ### 仅手部控制（旧 485 协议）
